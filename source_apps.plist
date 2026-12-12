@@ -8,17 +8,17 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b3/yqzd_pvt_v1.0.16_b3.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b3/yqzd_pvt_v1.0.16_b3.ipa</string>
 			<key>name</key>
 			<string>遗弃之地(私服版)</string>
 			<key>size</key>

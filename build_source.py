@@ -17,22 +17,24 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "2",                 # CFBundleVersion（bump 1→2，弹窗修复版）
+        "build": "3",                 # CFBundleVersion（bump 2→3，闪退修复版）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
                  "全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，"
                  "资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗"
-                 "（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。"
+                 "（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；"
+                 "build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b3/yqzd_pvt_v1.0.16_b3.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b3/yqzd_pvt_v1.0.16_b3.ipa",
         "size": "36MB",
-        "size_bytes": 37786950,
-        "changelog": ("v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——"
-                      "四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags "
-                      "code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；"
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。"),
+        "size_bytes": 37786951,
+        "changelog": ("v1.0.16 build 3（2026-12-13）：修复 build 2 启动闪退（.ips 定位：SCNetworkReachability "
+                      "code-cave x30(lr) 未保存→死循环+栈破坏→str 写只读 __TEXT 保护故障；build 3 cave "
+                      "保存/恢复 x29+x30，栈平衡，str 写栈不写 __TEXT）；保留 build 2 四层弹窗修复"
+                      "（28 URL 指私服/SCNetworkReachability 恒可达/HTAF 恒可达/JS 假在线）；"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=3，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
@@ -85,7 +87,7 @@ APPS = [
     {
         "name": "DeepSeek Harness",
         "version": "0.2.0",          # CFBundleShortVersionString
-        "build": "2",                 # CFBundleVersion（bump 1→2，弹窗修复版）                 # CFBundleVersion
+        "build": "3",                 # CFBundleVersion（bump 2→3，闪退修复版）                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
@@ -103,7 +105,7 @@ APPS = [
     {
         "name": "AstrBot 控制台",
         "version": "0.1.0",          # CFBundleShortVersionString
-        "build": "2",                 # CFBundleVersion（bump 1→2，弹窗修复版）                 # CFBundleVersion
+        "build": "3",                 # CFBundleVersion（bump 2→3，闪退修复版）                 # CFBundleVersion
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
