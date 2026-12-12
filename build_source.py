@@ -15,30 +15,30 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地",
-        "version": "0.1.12",          # IPA 内 CFBundleShortVersionString（官方游戏版本 v1.0.7）
-        "bid": "com.hortor.yqzd",
-        "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——"
-                 "AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring "
-                 "3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；"
-                 "含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。"
-                 "arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
-        "size": "146MB",
-        "size_bytes": 153033132,
-        "changelog": ("v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager "
-                      "机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；"
-                      "含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。"),
+        "name": "遗弃之地(私服版)",
+        "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
+        "build": "1",
+        "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
+        "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
+        "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
+                 "全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，"
+                 "资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa",
+        "size": "36MB",
+        "size_bytes": 37787027,
+        "changelog": ("v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——"
+                      "结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。"
+                      "CFBundleVersion=1，后续私服版更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
-        "min_os": "12.0",
+        "min_os": "13.0",
     },
     # ================= 分类：游戏（续） =================
     {
         "name": "晴空农场物语",
-        "version": "2.0.0 (build 7)",  # CFBundleShortVersionString 2.0.0 + CFBundleVersion=7（bump，区别于闪退 v5/v6 的 build 1）
+        "version": "2.0.0",          # CFBundleShortVersionString
+        "build": "7",                 # CFBundleVersion（bump 过，区别于闪退 v5/v6 的 1）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
         "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退"
@@ -61,7 +61,8 @@ APPS = [
 
     {
         "name": "亡灵杀手：夏侯惇",
-        "version": "3.3.0.5",        # CFBundleShortVersionString（build 41）
+        "version": "3.3.0.5",        # CFBundleShortVersionString
+        "build": "41",                 # CFBundleVersion
         "bid": "com.nhncorp.skundeadck",
         "icon": f"{PAGES_BASE}/icons/us-icon-120.png",
         "desc": ("亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。"
@@ -80,7 +81,8 @@ APPS = [
     # ================= 分类：工具 =================
     {
         "name": "DeepSeek Harness",
-        "version": "0.2.0",          # CFBundleShortVersionString（CFBundleVersion=1）
+        "version": "0.2.0",          # CFBundleShortVersionString
+        "build": "1",                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
@@ -97,7 +99,8 @@ APPS = [
     },
     {
         "name": "AstrBot 控制台",
-        "version": "0.1.0",          # CFBundleShortVersionString（CFBundleVersion=1）
+        "version": "0.1.0",          # CFBundleShortVersionString
+        "build": "1",                 # CFBundleVersion
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
@@ -139,6 +142,7 @@ def app_entry(a):
         "name": a["name"], "title": a["name"], "appName": a["name"],
         # 版本
         "version": a["version"], "versionName": a["version"],
+        "build": a.get("build", ""), "buildVersion": a.get("build", ""),
         # Bundle ID（大小写别名全覆盖）
         "bundleIdentifier": a["bid"], "bundleId": a["bid"], "bundleid": a["bid"],
         "bundleID": a["bid"], "identifier": a["bid"],

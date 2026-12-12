@@ -8,41 +8,45 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>appSize</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleIdentifier</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleid</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>desc</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>fileSize</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -50,45 +54,45 @@
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>identifier</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>minOSVersion</key>
-			<string>12.0</string>
+			<string>13.0</string>
 			<key>minimumOSVersion</key>
-			<string>12.0</string>
+			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>size</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>sizeText</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>update</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>updateDescription</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>version</key>
-			<string>0.1.12</string>
+			<string>1.0.16</string>
 			<key>versionName</key>
-			<string>0.1.12</string>
+			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -101,6 +105,10 @@
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>7</string>
+			<key>buildVersion</key>
+			<string>7</string>
 			<key>bundleID</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>bundleId</key>
@@ -170,9 +178,9 @@
 			<key>url</key>
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
 			<key>version</key>
-			<string>2.0.0 (build 7)</string>
+			<string>2.0.0</string>
 			<key>versionName</key>
-			<string>2.0.0 (build 7)</string>
+			<string>2.0.0</string>
 			<key>whatsNew</key>
 			<string>v7 robust：彻底修复闪退（.ips 定位：非法方向值断言；双方向字段静态初值+运行时钉死 4，覆盖所有读取路径）+真横屏+1326 条简中；CFBundleVersion bump 至 7；取代 v6/v5/v4/v3/v2/v1 旧版。</string>
 		</dict>
@@ -187,6 +195,10 @@
 			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>41</string>
+			<key>buildVersion</key>
+			<string>41</string>
 			<key>bundleID</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>bundleId</key>
@@ -273,6 +285,10 @@
 			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -359,6 +375,10 @@
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>bundleId</key>
@@ -441,41 +461,45 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>appSize</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleIdentifier</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleid</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>desc</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>fileSize</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -483,45 +507,45 @@
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>identifier</key>
-			<string>com.hortor.yqzd</string>
+			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>minOSVersion</key>
-			<string>12.0</string>
+			<string>13.0</string>
 			<key>minimumOSVersion</key>
-			<string>12.0</string>
+			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>size</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>sizeText</key>
-			<string>146MB</string>
+			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring 3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
-			<string>遗弃之地</string>
+			<string>遗弃之地(私服版)</string>
 			<key>update</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>updateDescription</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
 			<key>version</key>
-			<string>0.1.12</string>
+			<string>1.0.16</string>
 			<key>versionName</key>
-			<string>0.1.12</string>
+			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager 机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。</string>
+			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -534,6 +558,10 @@
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>7</string>
+			<key>buildVersion</key>
+			<string>7</string>
 			<key>bundleID</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>bundleId</key>
@@ -603,9 +631,9 @@
 			<key>url</key>
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
 			<key>version</key>
-			<string>2.0.0 (build 7)</string>
+			<string>2.0.0</string>
 			<key>versionName</key>
-			<string>2.0.0 (build 7)</string>
+			<string>2.0.0</string>
 			<key>whatsNew</key>
 			<string>v7 robust：彻底修复闪退（.ips 定位：非法方向值断言；双方向字段静态初值+运行时钉死 4，覆盖所有读取路径）+真横屏+1326 条简中；CFBundleVersion bump 至 7；取代 v6/v5/v4/v3/v2/v1 旧版。</string>
 		</dict>
@@ -620,6 +648,10 @@
 			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>41</string>
+			<key>buildVersion</key>
+			<string>41</string>
 			<key>bundleID</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>bundleId</key>
@@ -706,6 +738,10 @@
 			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>online.xkit.harness</string>
 			<key>bundleId</key>
@@ -792,6 +828,10 @@
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>bundleId</key>
