@@ -98,7 +98,7 @@
 			<key>appSize</key>
 			<string>13MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -112,23 +112,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>fileSize</key>
 			<string>13MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconURL</key>
@@ -138,11 +138,11 @@
 			<key>identifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>minOSVersion</key>
 			<string>7.0</string>
 			<key>minimumOSVersion</key>
@@ -150,31 +150,31 @@
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>size</key>
 			<string>13MB</string>
 			<key>sizeText</key>
 			<string>13MB</string>
 			<key>summary</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
 			<string>晴空农场物语</string>
 			<key>update</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>updateDescription</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>version</key>
 			<string>2.0.0</string>
 			<key>versionName</key>
 			<string>2.0.0</string>
 			<key>whatsNew</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -531,7 +531,7 @@
 			<key>appSize</key>
 			<string>13MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -545,23 +545,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>fileSize</key>
 			<string>13MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconURL</key>
@@ -571,11 +571,11 @@
 			<key>identifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>minOSVersion</key>
 			<string>7.0</string>
 			<key>minimumOSVersion</key>
@@ -583,31 +583,31 @@
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>size</key>
 			<string>13MB</string>
 			<key>sizeText</key>
 			<string>13MB</string>
 			<key>summary</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制 LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
 			<string>晴空农场物语</string>
 			<key>update</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>updateDescription</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa</string>
 			<key>version</key>
 			<string>2.0.0</string>
 			<key>versionName</key>
 			<string>2.0.0</string>
 			<key>whatsNew</key>
-			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
+			<string>v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；取代 v2/v1 旧版。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

@@ -38,15 +38,15 @@ APPS = [
         "version": "2.0.0",          # CFBundleShortVersionString（CFBundleVersion=1）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复"
-                 "（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）"
-                 "+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制"
+                 " LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；"
+                 "1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa",
         "size": "13MB",
-        "size_bytes": 13443735,
-        "changelog": ("v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复"
-                      "+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。"),
+        "size_bytes": 13443244,
+        "changelog": ("v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；"
+                      "取代 v2/v1 旧版。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
