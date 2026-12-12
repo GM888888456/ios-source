@@ -354,7 +354,7 @@
 			<key>appName</key>
 			<string>AstrBot 控制台</string>
 			<key>appSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>appUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
@@ -380,7 +380,7 @@
 			<key>downloadUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>ghProxyUrl</key>
 			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubProxyUrl</key>
@@ -414,9 +414,9 @@
 			<key>releaseNotes</key>
 			<string>v0.1.0：源内首个版本。</string>
 			<key>size</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>sizeText</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>summary</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
@@ -787,7 +787,7 @@
 			<key>appName</key>
 			<string>AstrBot 控制台</string>
 			<key>appSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>appUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
@@ -813,7 +813,7 @@
 			<key>downloadUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>ghProxyUrl</key>
 			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubProxyUrl</key>
@@ -847,9 +847,9 @@
 			<key>releaseNotes</key>
 			<string>v0.1.0：源内首个版本。</string>
 			<key>size</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>sizeText</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>summary</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
