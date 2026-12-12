@@ -12,13 +12,13 @@
 			<key>description</key>
 			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa</string>
 			<key>name</key>
 			<string>遗弃之地</string>
 			<key>size</key>
@@ -80,21 +80,21 @@
 			<key>bundleIdentifier</key>
 			<string>online.xkit.harness</string>
 			<key>desc</key>
-			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>description</key>
-			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>size</key>
-			<string>310KB</string>
+			<string>309KB</string>
 			<key>version</key>
 			<string>0.2.0</string>
 			<key>versionName</key>
@@ -104,21 +104,21 @@
 			<key>bundleIdentifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>desc</key>
-			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>description</key>
-			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>name</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>size</key>
-			<string>126KB</string>
+			<string>127KB</string>
 			<key>version</key>
 			<string>0.1.0</string>
 			<key>versionName</key>
