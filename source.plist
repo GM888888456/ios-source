@@ -268,9 +268,9 @@
 			<key>appName</key>
 			<string>DeepSeek Harness</string>
 			<key>appSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -284,23 +284,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>desc</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>fileSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -310,11 +310,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -322,41 +322,41 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>size</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>sizeText</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>summary</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>updateDescription</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>version</key>
 			<string>0.2.0</string>
 			<key>versionName</key>
 			<string>0.2.0</string>
 			<key>whatsNew</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>appName</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>appSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -370,23 +370,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>desc</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>fileSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>iconURL</key>
@@ -396,43 +396,43 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
 			<string>17.0</string>
 			<key>name</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>size</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>sizeText</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>summary</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>update</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>updateDescription</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>version</key>
 			<string>0.1.0</string>
 			<key>versionName</key>
 			<string>0.1.0</string>
 			<key>whatsNew</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 		</dict>
 	</array>
 	<key>apps</key>
@@ -701,9 +701,9 @@
 			<key>appName</key>
 			<string>DeepSeek Harness</string>
 			<key>appSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -717,23 +717,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>desc</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>fileSize</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -743,11 +743,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -755,41 +755,41 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>size</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>sizeText</key>
-			<string>309KB</string>
+			<string>310KB</string>
 			<key>summary</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>updateDescription</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa</string>
 			<key>version</key>
 			<string>0.2.0</string>
 			<key>versionName</key>
 			<string>0.2.0</string>
 			<key>whatsNew</key>
-			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<string>ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>appName</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>appSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -803,23 +803,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>desc</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>fileSize</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>iconURL</key>
@@ -829,43 +829,43 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
 			<string>17.0</string>
 			<key>name</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>size</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>sizeText</key>
-			<string>127KB</string>
+			<string>126KB</string>
 			<key>summary</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
-			<string>AstrBot 控制台</string>
+			<string>Astrbot iOS</string>
 			<key>update</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>updateDescription</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa</string>
 			<key>version</key>
 			<string>0.1.0</string>
 			<key>versionName</key>
 			<string>0.1.0</string>
 			<key>whatsNew</key>
-			<string>v0.1.0：源内首个版本。</string>
+			<string>ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 		</dict>
 	</array>
 	<key>name</key>
