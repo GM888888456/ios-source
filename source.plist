@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appList</key>
+	<array>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>appName</key>
+			<string>遗弃之地</string>
+			<key>appSize</key>
+			<string>146MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>bundleID</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleId</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleIdentifier</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleid</key>
+			<string>com.hortor.yqzd</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>desc</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>description</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>fileSize</key>
+			<string>146MB</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.hortor.yqzd</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>minOSVersion</key>
+			<string>12.0</string>
+			<key>minimumOSVersion</key>
+			<string>12.0</string>
+			<key>name</key>
+			<string>遗弃之地</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>size</key>
+			<string>146MB</string>
+			<key>sizeText</key>
+			<string>146MB</string>
+			<key>summary</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>title</key>
+			<string>遗弃之地</string>
+			<key>update</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>updateDescription</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>version</key>
+			<string>0.1.12</string>
+			<key>versionName</key>
+			<string>0.1.12</string>
+			<key>whatsNew</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+		</dict>
+	</array>
+	<key>apps</key>
+	<array>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>appName</key>
+			<string>遗弃之地</string>
+			<key>appSize</key>
+			<string>146MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>bundleID</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleId</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleIdentifier</key>
+			<string>com.hortor.yqzd</string>
+			<key>bundleid</key>
+			<string>com.hortor.yqzd</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>desc</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>description</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>fileSize</key>
+			<string>146MB</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.hortor.yqzd</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>minOSVersion</key>
+			<string>12.0</string>
+			<key>minimumOSVersion</key>
+			<string>12.0</string>
+			<key>name</key>
+			<string>遗弃之地</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>size</key>
+			<string>146MB</string>
+			<key>sizeText</key>
+			<string>146MB</string>
+			<key>summary</key>
+			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>title</key>
+			<string>遗弃之地</string>
+			<key>update</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>updateDescription</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>version</key>
+			<string>0.1.12</string>
+			<key>versionName</key>
+			<string>0.1.12</string>
+			<key>whatsNew</key>
+			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
+		</dict>
+	</array>
+	<key>name</key>
+	<string>GM888888456 游戏源</string>
+	<key>title</key>
+	<string>GM888888456 游戏源</string>
+	<key>updateDate</key>
+	<string>2026-12-12</string>
+</dict>
+</plist>
