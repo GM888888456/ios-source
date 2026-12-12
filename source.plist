@@ -12,13 +12,13 @@
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>1</string>
+			<string>2</string>
 			<key>buildVersion</key>
-			<string>1</string>
+			<string>2</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>desc</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,11 +56,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -68,31 +68,31 @@
 			<key>name</key>
 			<string>遗弃之地(私服版)</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
 			<string>遗弃之地(私服版)</string>
 			<key>update</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>updateDescription</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -282,7 +282,7 @@
 			<key>appSize</key>
 			<string>309KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -300,23 +300,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>desc</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>fileSize</key>
 			<string>309KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -326,11 +326,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -338,11 +338,11 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>size</key>
 			<string>309KB</string>
 			<key>sizeText</key>
@@ -352,27 +352,27 @@
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>updateDescription</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>version</key>
-			<string>0.3.0</string>
+			<string>0.2.0</string>
 			<key>versionName</key>
-			<string>0.3.0</string>
+			<string>0.2.0</string>
 			<key>whatsNew</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>appName</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>appSize</key>
 			<string>126KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -390,23 +390,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>desc</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>description</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
 			<string>126KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>iconURL</key>
@@ -416,43 +416,43 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
 			<string>17.0</string>
 			<key>name</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>size</key>
 			<string>126KB</string>
 			<key>sizeText</key>
 			<string>126KB</string>
 			<key>summary</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>update</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>updateDescription</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>version</key>
-			<string>0.2.0</string>
+			<string>0.1.0</string>
 			<key>versionName</key>
-			<string>0.2.0</string>
+			<string>0.1.0</string>
 			<key>whatsNew</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 		</dict>
 	</array>
 	<key>apps</key>
@@ -465,13 +465,13 @@
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>1</string>
+			<string>2</string>
 			<key>buildVersion</key>
-			<string>1</string>
+			<string>2</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -483,23 +483,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>desc</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -509,11 +509,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -521,31 +521,31 @@
 			<key>name</key>
 			<string>遗弃之地(私服版)</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>title</key>
 			<string>遗弃之地(私服版)</string>
 			<key>update</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>updateDescription</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16/yqzd_pvt_v1.0.16.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b2/yqzd_pvt_v1.0.16_b2.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>v1.0.16（私服版，2026-12-12 源内首发）：瘦客户端连 103.149.93.127:8443 私服——结算/抽卡/商店全在私服算；全功能+账号密码登录+GM 聊天指令；取代离线版 v7（用户定替换不并存）。CFBundleVersion=1，后续私服版更新递增。</string>
+			<string>v1.0.16 build 2（2026-12-13）：修复 build 1 的「当前未接入互联网」弹窗——四层修复（AppSDK 28 处 *.hortorgames.com URL 指私服/SCNetworkReachabilityGetFlags code-cave 恒可达/HTAFNetworkReachabilityManager 恒可达/main bundle JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=2，后续更新递增。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -735,7 +735,7 @@
 			<key>appSize</key>
 			<string>309KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -753,23 +753,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>desc</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>fileSize</key>
 			<string>309KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -779,11 +779,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -791,11 +791,11 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>size</key>
 			<string>309KB</string>
 			<key>sizeText</key>
@@ -805,27 +805,27 @@
 			<key>title</key>
 			<string>DeepSeek Harness</string>
 			<key>update</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>updateDescription</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>version</key>
-			<string>0.3.0</string>
+			<string>0.2.0</string>
 			<key>versionName</key>
-			<string>0.3.0</string>
+			<string>0.2.0</string>
 			<key>whatsNew</key>
-			<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>appName</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>appSize</key>
 			<string>126KB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -843,23 +843,23 @@
 			<key>category</key>
 			<string>工具</string>
 			<key>changelog</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>desc</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>description</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
 			<string>126KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 			<key>iconURL</key>
@@ -869,43 +869,43 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
 			<string>17.0</string>
 			<key>name</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>size</key>
 			<string>126KB</string>
 			<key>sizeText</key>
 			<string>126KB</string>
 			<key>summary</key>
-			<string>Astrbot iOS：AstrBot 移动薄壳客户端；多连接管理/钥匙串存储/每连接独立网站数据/外观同步/全屏 WKWebView 承载。arm64，iOS 17+。</string>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>title</key>
-			<string>Astrbot iOS</string>
+			<string>AstrBot 控制台</string>
 			<key>update</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>updateDescription</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>version</key>
-			<string>0.2.0</string>
+			<string>0.1.0</string>
 			<key>versionName</key>
-			<string>0.2.0</string>
+			<string>0.1.0</string>
 			<key>whatsNew</key>
-			<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
+			<string>v0.1.0：源内首个版本。</string>
 		</dict>
 	</array>
 	<key>name</key>
@@ -913,6 +913,6 @@
 	<key>title</key>
 	<string>GM888888456 游戏源</string>
 	<key>updateDate</key>
-	<string>2026-12-12</string>
+	<string>2026-12-13</string>
 </dict>
 </plist>
