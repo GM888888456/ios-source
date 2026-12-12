@@ -1,10 +1,22 @@
 # GM888888456 iOS 游戏源（全能签 / 轻松签）
 
-在 **全能签** 或 **轻松签** 里「添加源」，填下面这个 URL：
+在 **全能签** 或 **轻松签** 里「添加源」，**优先填这个（JSON，对齐真实公开源 schema）**：
 
 ```
-https://gm888888456.github.io/ios-source/source.plist
+https://gm888888456.github.io/ios-source/source.json
 ```
+
+若仍报「添加失败」，按顺序逐个试下面的变体（结构不同，IPA/图标相同）：
+
+| 顺序 | URL | 结构 | 说明 |
+|---|---|---|---|
+| 1 | `source.json` | 顶层 dict + `apps` | ESign schema JSON（挖自 634 应用公开源，README 明说轻松签/全能签格式）+ 全能签方言别名键 |
+| 2 | `source_qnq.json` | 顶层 dict + `apps` | 全能签自建源 `appstore.json` 方言逐字对齐（bundleId/downUrl/icon/minIos/type="4"） |
+| 3 | `source_apps.plist` | 顶层 dict + `apps` | plist 干净标准键 |
+| 4 | `source.plist` | 顶层 dict + `apps`+`appList` | plist 全别名版（最初版） |
+| 5 | `source_list.plist` | 顶层 dict + `list`/`data`/`source`/`items` | plist 包装键变体 |
+| 6 | `source_array.plist` | 顶层直接数组 | plist 裸数组 |
+| 7 | `source_itms.plist` | `items`→`assets`/`metadata` | itms-services 企业分发清单（OTA 安装用，非源格式） |
 
 ## 添加源步骤
 
