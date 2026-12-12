@@ -47,6 +47,7 @@ def esign_app(a):
         # 全能签自建方言别名（qnq-source appstore.json）
         "bundleId": a["bid"], "icon": a["icon"], "downUrl": a["ipa"],
         "minIos": a.get("min_os", ""),
+        "githubProxyUrl": a.get("proxy", ""), "ghProxyUrl": a.get("proxy", ""),
     }
 
 
@@ -57,6 +58,7 @@ def qnq_app(a):
         "versionDate": DATE_ISO, "versionDescription": a.get("changelog", ""),
         "bundleId": a["bid"], "icon": a["icon"], "downUrl": a["ipa"],
         "minIos": a.get("min_os", ""),
+        "githubProxyUrl": a.get("proxy", ""), "ghProxyUrl": a.get("proxy", ""),
     }
 
 

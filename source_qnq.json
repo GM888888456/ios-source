@@ -11,7 +11,9 @@
             "bundleId": "com.hortor.yqzd",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
-            "minIos": "12.0"
+            "minIos": "12.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa"
         },
         {
             "name": "晴空农场物语",
@@ -22,7 +24,9 @@
             "bundleId": "com.kairosoft.gm103E",
             "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
             "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
-            "minIos": "7.0"
+            "minIos": "7.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa"
         },
         {
             "name": "亡灵杀手：夏侯惇",
@@ -33,7 +37,9 @@
             "bundleId": "com.nhncorp.skundeadck",
             "icon": "https://gm888888456.github.io/ios-source/icons/us-icon-120.png",
             "downUrl": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
-            "minIos": "13.0"
+            "minIos": "13.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa"
         },
         {
             "name": "DeepSeek Harness",
@@ -44,7 +50,9 @@
             "bundleId": "online.xkit.harness",
             "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
             "downUrl": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-            "minIos": "17.0"
+            "minIos": "17.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa"
         },
         {
             "name": "AstrBot 控制台",
@@ -55,7 +63,9 @@
             "bundleId": "com.shaobo.astrbotconsole",
             "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
             "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-            "minIos": "17.0"
+            "minIos": "17.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa"
         }
     ],
     "news": [
