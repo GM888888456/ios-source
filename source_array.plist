@@ -28,6 +28,30 @@
 	</dict>
 	<dict>
 		<key>bundleIdentifier</key>
+		<string>com.kairosoft.gm103E</string>
+		<key>desc</key>
+		<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v5：修复 v4 闪退——5 处机器码 patch 精简为最小子集 2 处（跳板强制横屏值+处理器写生效方向字段），移除可能引发闪退的查询/权限 patch；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+		<key>description</key>
+		<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v5：修复 v4 闪退——5 处机器码 patch 精简为最小子集 2 处（跳板强制横屏值+处理器写生效方向字段），移除可能引发闪退的查询/权限 patch；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa</string>
+		<key>name</key>
+		<string>晴空农场物语</string>
+		<key>size</key>
+		<string>13MB</string>
+		<key>version</key>
+		<string>2.0.0</string>
+		<key>versionName</key>
+		<string>2.0.0</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
 		<string>com.nhncorp.skundeadck</string>
 		<key>desc</key>
 		<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>

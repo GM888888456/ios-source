@@ -41,19 +41,19 @@ APPS = [
         "version": "2.0.0",          # CFBundleShortVersionString（CFBundleVersion=1）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v4：5 处机器码 patch 直接钉死"
-                 "生效方向字段+旋转权限全开（v3 的 set_orientation 写的是请求字段、未传导到渲染）；"
-                 "1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v4/PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v4/PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa",
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v5：修复 v4 闪退——"
+                 "5 处机器码 patch 精简为最小子集 2 处（跳板强制横屏值+处理器写生效方向字段），"
+                 "移除可能引发闪退的查询/权限 patch；1326 条界面串简中。"
+                 "arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
         "size": "13MB",
-        "size_bytes": 13442869,
-        "changelog": ("v4：真横屏修复 v2（直接强制生效方向字段，v3 方案未传导到渲染层）+1326 条简中；"
-                      "取代 v3/v2/v1 旧版。"),
+        "size_bytes": 13442881,
+        "changelog": ("v5：修复 v4 闪退（机器码 patch 精简为最小子集）+真横屏+1326 条简中；"
+                      "取代 v4/v3/v2/v1 旧版。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
-        "delisted": True,            # v4 闪退下架；v5 验证后上架时删除本行
     },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 

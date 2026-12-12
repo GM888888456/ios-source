@@ -29,6 +29,28 @@
       "minIos": "12.0"
     },
     {
+      "name": "晴空农场物语",
+      "bundleIdentifier": "com.kairosoft.gm103E",
+      "developerName": "GM888888456",
+      "version": "2.0.0",
+      "versionDate": "2026-12-12T21:00:00+08:00",
+      "versionDescription": "v5：修复 v4 闪退（机器码 patch 精简为最小子集）+真横屏+1326 条简中；取代 v4/v3/v2/v1 旧版。",
+      "downloadURL": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+      "githubURL": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+      "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+      "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+      "localizedDescription": "晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v5：修复 v4 闪退——5 处机器码 patch 精简为最小子集 2 处（跳板强制横屏值+处理器写生效方向字段），移除可能引发闪退的查询/权限 patch；1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。",
+      "iconURL": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
+      "tintColor": "E74C3C",
+      "isLanZouCloud": 0,
+      "size": 13442881,
+      "type": 1,
+      "bundleId": "com.kairosoft.gm103E",
+      "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
+      "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+      "minIos": "7.0"
+    },
+    {
       "name": "亡灵杀手：夏侯惇",
       "bundleIdentifier": "com.nhncorp.skundeadck",
       "developerName": "GM888888456",
