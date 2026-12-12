@@ -10,7 +10,7 @@
             "versionDescription": "v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。",
             "bundleId": "com.hortor.yqzd",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
+            "downUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
             "minIos": "12.0"
         },
         {
@@ -21,14 +21,47 @@
             "versionDescription": "v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。",
             "bundleId": "com.kairosoft.gm103E",
             "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+            "downUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
             "minIos": "7.0"
+        },
+        {
+            "name": "亡灵杀手：夏侯惇",
+            "type": "4",
+            "version": "3.3.0.5",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。",
+            "bundleId": "com.nhncorp.skundeadck",
+            "icon": "https://gm888888456.github.io/ios-source/icons/us-icon-120.png",
+            "downUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
+            "minIos": "13.0"
+        },
+        {
+            "name": "DeepSeek Harness",
+            "type": "4",
+            "version": "0.2.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
+            "bundleId": "online.xkit.harness",
+            "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+            "downUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+            "minIos": "17.0"
+        },
+        {
+            "name": "AstrBot 控制台",
+            "type": "4",
+            "version": "0.1.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v0.1.0：源内首个版本。",
+            "bundleId": "com.shaobo.astrbotconsole",
+            "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
+            "downUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+            "minIos": "17.0"
         }
     ],
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 0.1.12；晴空农场物语 2.0.0",
+            "content": "遗弃之地 0.1.12；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]

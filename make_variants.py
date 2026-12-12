@@ -39,7 +39,8 @@ def esign_app(a):
         "developerName": a.get("author", ""),
         "version": a["version"], "versionDate": DATE_ISO,
         "versionDescription": a.get("changelog", ""),
-        "downloadURL": a["ipa"], "localizedDescription": a["desc"],
+        "downloadURL": a["ipa"], "githubURL": a.get("github", ""),
+        "localizedDescription": a["desc"],
         "iconURL": a["icon"], "tintColor": TINT, "isLanZouCloud": 0,
         "size": a.get("size_bytes", 0), "type": 1,
         # 全能签自建方言别名（qnq-source appstore.json）
