@@ -32,17 +32,17 @@
 			<key>bundleIdentifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>size</key>
@@ -155,17 +155,17 @@
 			<key>bundleIdentifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>size</key>
@@ -278,17 +278,17 @@
 			<key>bundleIdentifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>size</key>
@@ -403,17 +403,17 @@
 			<key>bundleIdentifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>desc</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>description</key>
-			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>size</key>

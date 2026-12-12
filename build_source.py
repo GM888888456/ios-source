@@ -38,21 +38,21 @@ APPS = [
     {
         "name": "晴空农场物语",
         "version": "2.0.0",          # CFBundleShortVersionString
-        "build": "7",                 # CFBundleVersion（bump 过，区别于闪退 v5/v6 的 1）
+        "build": "8",                 # CFBundleVersion（bump 7→8）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退"
-                 "（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）"
-                 "静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+"
-                 "生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。"
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走"
+                 "独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；"
+                 "v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。"
+                 "1326 条简中保留。CFBundleVersion bump 至 8。"
                  "arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa",
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
         "size": "13MB",
-        "size_bytes": 13443742,
-        "changelog": ("v7 robust：彻底修复闪退（.ips 定位：非法方向值断言；双方向字段静态初值+运行时钉死 4，"
-                      "覆盖所有读取路径）+真横屏+1326 条简中；CFBundleVersion bump 至 7；"
-                      "取代 v6/v5/v4/v3/v2/v1 旧版。"),
+        "size_bytes": 13443249,
+        "changelog": ("v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+"
+                      "静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；"
+                      "取代 v7/v6/v5/v4/v3/v2/v1 旧版。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
