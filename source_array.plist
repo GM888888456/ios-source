@@ -78,49 +78,49 @@
 		<key>bundleIdentifier</key>
 		<string>online.xkit.harness</string>
 		<key>desc</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+		<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 		<key>description</key>
-		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+		<string>0.3.0（2026-12-12）：显示名 DeepSeek Harness；半透明背景图标；移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+		<string>https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-11/DeepSeek-Harness.ipa</string>
 		<key>name</key>
 		<string>DeepSeek Harness</string>
 		<key>size</key>
 		<string>309KB</string>
 		<key>version</key>
-		<string>0.2.0</string>
+		<string>0.3.0</string>
 		<key>versionName</key>
-		<string>0.2.0</string>
+		<string>0.3.0</string>
 	</dict>
 	<dict>
 		<key>bundleIdentifier</key>
 		<string>com.shaobo.astrbotconsole</string>
 		<key>desc</key>
-		<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+		<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 		<key>description</key>
-		<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+		<string>0.2.0（2026-12-12）：清除旧预置连接与 active 蓝点；显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1522/Astrbot-iOS.ipa</string>
 		<key>name</key>
 		<string>AstrBot 控制台</string>
 		<key>size</key>
 		<string>126KB</string>
 		<key>version</key>
-		<string>0.1.0</string>
+		<string>0.2.0</string>
 		<key>versionName</key>
-		<string>0.1.0</string>
+		<string>0.2.0</string>
 	</dict>
 </array>
 </plist>
