@@ -54,6 +54,7 @@ APPS = [
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
+        "delisted": True,            # v6 断言已修但静态初值残留隐患下架；robust 版（bump 版本）验证后删除本行上架
     },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 

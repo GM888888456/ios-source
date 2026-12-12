@@ -16,19 +16,6 @@
             "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa"
         },
         {
-            "name": "晴空农场物语",
-            "type": "4",
-            "version": "2.0.0",
-            "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "v6：修复闪退（崩溃日志定位：非法方向值断言，双字段一致化）+真横屏+1326 条简中；取代 v5/v4/v3/v2/v1 旧版。",
-            "bundleId": "com.kairosoft.gm103E",
-            "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
-            "minIos": "7.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa"
-        },
-        {
             "name": "亡灵杀手：夏侯惇",
             "type": "4",
             "version": "3.3.0.5",
@@ -71,7 +58,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 0.1.12；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 0.1.12；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]
