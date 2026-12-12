@@ -38,23 +38,24 @@ APPS = [
     # ================= 分类：游戏（续） =================
     {
         "name": "晴空农场物语",
-        "version": "2.0.0",          # CFBundleShortVersionString（CFBundleVersion=1）
+        "version": "2.0.0 (build 7)",  # CFBundleShortVersionString 2.0.0 + CFBundleVersion=7（bump，区别于闪退 v5/v6 的 build 1）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v6：修复闪退——崩溃日志定位"
-                 "NSAssert 非法方向值（UnityAppController 读请求字段=0 Unknown 即断言）；v6 令生效/请求"
-                 "双字段一致=4（均合法）并移除冗余 patch；1326 条界面串简中。"
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v7 robust：彻底修复闪退"
+                 "（.ips 定位 NSAssert「Bad UIInterfaceOrientation provided」）——双方向字段（生效+请求）"
+                 "静态初值与运行时均钉死为合法值 4，覆盖所有读取路径；真横屏（强制 LandscapeRight+"
+                 "生效字段强制，原生渲染直读）+1326 条简中。CFBundleVersion bump 至 7。"
                  "arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v7/PocketHarvest_v2.0.0_zh_landscape_v7_arm64.ipa",
         "size": "13MB",
-        "size_bytes": 13443737,
-        "changelog": ("v6：修复闪退（崩溃日志定位：非法方向值断言，双字段一致化）+真横屏+1326 条简中；"
-                      "取代 v5/v4/v3/v2/v1 旧版。"),
+        "size_bytes": 13443742,
+        "changelog": ("v7 robust：彻底修复闪退（.ips 定位：非法方向值断言；双方向字段静态初值+运行时钉死 4，"
+                      "覆盖所有读取路径）+真横屏+1326 条简中；CFBundleVersion bump 至 7；"
+                      "取代 v6/v5/v4/v3/v2/v1 旧版。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
-        "delisted": True,            # v6 断言已修但静态初值残留隐患下架；robust 版（bump 版本）验证后删除本行上架
     },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 
