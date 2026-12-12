@@ -37,7 +37,7 @@ def esign_app(a):
     return {
         "name": a["name"], "bundleIdentifier": a["bid"],
         "developerName": a.get("author", ""),
-        "version": a["version"], "versionDate": DATE_ISO,
+        "version": a["version"], "build": a.get("build", ""), "versionDate": DATE_ISO,
         "versionDescription": a.get("changelog", ""),
         "downloadURL": a["ipa"], "githubURL": a["ipa"],
         "githubProxyUrl": a.get("proxy", ""), "ghProxyUrl": a.get("proxy", ""),
