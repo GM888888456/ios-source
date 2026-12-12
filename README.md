@@ -31,13 +31,13 @@ https://gm888888456.github.io/ios-source/source.json
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
 | 遗弃之地（离线魔改 v6）· 游戏 | 0.1.12（官方 v1.0.7 基础） | com.hortor.yqzd | 146MB | [yqzd_mod_v6.ipa](https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa) |
-| 晴空农场（简中+真横屏 v2）· 游戏 | 2.0.0 | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa) |
+| 晴空农场（简中+真横屏 v3）· 游戏 | 2.0.0 | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa) |
 | 亡灵杀手：夏侯惇（arm64 移植）· 游戏 | 3.3.0.5 | com.nhncorp.skundeadck | 66MB | [UndeadSlayer_ios_port.ipa](https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa) |
 | DeepSeek Harness（复刻版）· 工具 | 0.2.0 | online.xkit.harness | 309KB | [DeepHarness-0.2.0.ipa](https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa) |
 | AstrBot 控制台 · 工具 | 0.1.0 | com.shaobo.astrbotconsole | 127KB | [AstrBotConsole-0.1.0.ipa](https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa) |
 
 > 遗弃之地 v6：纯单机全功能，网络门拆除，离线免登录可玩；含限定兑换62条/批量兑换/库存/鬼仆资源本地化/本地结算。iOS 12+，arm64。
-> 晴空农场 v2：机器码级横屏修复（游戏内容真正横屏填满）+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（运行时仍竖屏）。arm64，ldid 重签。
+> 晴空农场 v3：真横屏修复（强制横屏方向 LandscapeRight；v2 的 AutoRotation 方案无效）+1326 条界面串简中；取代 v2/v1 旧版。arm64，ldid 重签。
 > ⚠ 亡灵杀手：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试或等修复。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 无法安装，不收录。
 
 ## 下载链接说明
