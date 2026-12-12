@@ -20,13 +20,13 @@
             "type": "4",
             "version": "2.0.0",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "v5：修复 v4 闪退（机器码 patch 精简为最小子集）+真横屏+1326 条简中；取代 v4/v3/v2/v1 旧版。",
+            "versionDescription": "v6：修复闪退（崩溃日志定位：非法方向值断言，双字段一致化）+真横屏+1326 条简中；取代 v5/v4/v3/v2/v1 旧版。",
             "bundleId": "com.kairosoft.gm103E",
             "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
+            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
             "minIos": "7.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v5/PocketHarvest_v2.0.0_zh_landscape_v5_arm64.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v6/PocketHarvest_v2.0.0_zh_landscape_v6_arm64.ipa"
         },
         {
             "name": "亡灵杀手：夏侯惇",
