@@ -12,12 +12,23 @@
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
             "minIos": "12.0"
+        },
+        {
+            "name": "晴空农场物语",
+            "type": "4",
+            "version": "2.0.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。",
+            "bundleId": "com.kairosoft.gm103E",
+            "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+            "minIos": "7.0"
         }
     ],
     "news": [
         {
-            "title": "遗弃之地 v6 离线魔改版上架",
-            "content": "v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。",
+            "title": "源更新",
+            "content": "遗弃之地 0.1.12；晴空农场物语 2.0.0",
             "time": "2026-12-12"
         }
     ]

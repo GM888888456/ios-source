@@ -31,8 +31,10 @@ https://gm888888456.github.io/ios-source/source.json
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
 | 遗弃之地（离线魔改 v6） | 0.1.12（官方 v1.0.7 基础） | com.hortor.yqzd | 146MB | [yqzd_mod_v6.ipa](https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa) |
+| 晴空农场物语（简中+真横屏 v2） | 2.0.0 | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa) |
 
 > 遗弃之地 v6：纯单机全功能，网络门拆除，离线免登录可玩；含限定兑换62条/批量兑换/库存/鬼仆资源本地化/本地结算。iOS 12+，arm64。
+> 晴空农场 v2：机器码级横屏修复（游戏内容真正横屏填满）+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（运行时仍竖屏）。arm64，ldid 重签。
 
 ## 字段说明
 
@@ -42,7 +44,7 @@ https://gm888888456.github.io/ios-source/source.json
 
 ## 规划清单（陆续追加）
 
-- **游戏**：遗弃之地 v6（已挂）· 晴空农场（横屏+全汉化修好后加）· 亡灵杀手（install-fail 待修）
+- **游戏**：遗弃之地 v6（已挂）· 晴空农场物语 v2（已挂）· 亡灵杀手（install-fail 待修）
 - **工具**：DeepSeek Harness · AstrBot iOS
 
 ## 更新方式

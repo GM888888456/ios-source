@@ -22,26 +22,31 @@ APPS = [
                  "arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
         "size": "146MB",
+        "size_bytes": 153033386,
         "changelog": ("v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；"
                       "含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "12.0",
     },
-    # ↓ 追加示例（晴空农场修好后取消注释并填直链）：
-    # {
-    #     "name": "晴空农场物语",
-    #     "version": "<CFBundleShortVersionString>",
-    #     "bid": "com.kairosoft.gm103E",
-    #     "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-    #     "desc": "...",
-    #     "ipa": "<release 直链>",
-    #     "size": "13MB",
-    #     "changelog": "...",
-    #     "author": "GM888888456",
-    #     "category": "游戏",
-    #     "min_os": "11.0",
-    # },
+    # ================= 分类：游戏（续） =================
+    {
+        "name": "晴空农场物语",
+        "version": "2.0.0",          # CFBundleShortVersionString（CFBundleVersion=1）
+        "bid": "com.kairosoft.gm103E",
+        "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复"
+                 "（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）"
+                 "+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+        "size": "13MB",
+        "size_bytes": 13443735,
+        "changelog": ("v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复"
+                      "+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。"),
+        "author": "GM888888456",
+        "category": "游戏",
+        "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
+    },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 
     # ================= 分类：工具 =================
