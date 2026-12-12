@@ -40,10 +40,11 @@ https://gm888888456.github.io/ios-source/source.json
 > 晴空农场 v2：机器码级横屏修复（游戏内容真正横屏填满）+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（运行时仍竖屏）。arm64，ldid 重签。
 > ⚠ 亡灵杀手：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试或等修复。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 无法安装，不收录。
 
-## 下载加速（ghproxy）
+## 下载链接说明
 
-源内所有 `downloadUrl`/`downUrl` 走 `https://gh-proxy.com/<GitHub 直链>` 代理（实测国内 200 且字节一致），
-加速国内下载；`githubUrl`/`githubURL` 别名键保留 GitHub 原始直链，代理不通时可回退。
+源内主 `downloadUrl`/`downloadURL`/`downUrl` = **GitHub 原始直链**（有代理的用户走代理直连 github.com 更快）；
+`githubProxyUrl`/`ghProxyUrl` 别名字段保留 `https://gh-proxy.com/<直链>` 代理链接（实测国内 200 且字节一致），
+供未开代理或直链不通时回退。
 
 ## 字段说明
 

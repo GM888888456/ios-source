@@ -12,7 +12,7 @@
 			<key>appSize</key>
 			<string>146MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -32,11 +32,15 @@
 			<key>description</key>
 			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>fileSize</key>
 			<string>146MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>icon</key>
@@ -48,11 +52,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -60,7 +64,7 @@
 			<key>name</key>
 			<string>遗弃之地</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -78,7 +82,7 @@
 			<key>updateDescription</key>
 			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>version</key>
 			<string>0.1.12</string>
 			<key>versionName</key>
@@ -94,7 +98,7 @@
 			<key>appSize</key>
 			<string>13MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -114,11 +118,15 @@
 			<key>description</key>
 			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>fileSize</key>
 			<string>13MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>icon</key>
@@ -130,11 +138,11 @@
 			<key>identifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>minOSVersion</key>
 			<string>7.0</string>
 			<key>minimumOSVersion</key>
@@ -142,7 +150,7 @@
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -160,7 +168,7 @@
 			<key>updateDescription</key>
 			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>version</key>
 			<string>2.0.0</string>
 			<key>versionName</key>
@@ -176,7 +184,7 @@
 			<key>appSize</key>
 			<string>66MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -196,11 +204,15 @@
 			<key>description</key>
 			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>fileSize</key>
 			<string>66MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>icon</key>
@@ -212,11 +224,11 @@
 			<key>identifier</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -224,7 +236,7 @@
 			<key>name</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -242,7 +254,7 @@
 			<key>updateDescription</key>
 			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>version</key>
 			<string>3.3.0.5</string>
 			<key>versionName</key>
@@ -258,7 +270,7 @@
 			<key>appSize</key>
 			<string>309KB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -278,11 +290,15 @@
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>fileSize</key>
 			<string>309KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>icon</key>
@@ -294,11 +310,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -306,7 +322,7 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -324,7 +340,7 @@
 			<key>updateDescription</key>
 			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>version</key>
 			<string>0.2.0</string>
 			<key>versionName</key>
@@ -340,7 +356,7 @@
 			<key>appSize</key>
 			<string>127KB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -360,11 +376,15 @@
 			<key>description</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
 			<string>127KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>icon</key>
@@ -376,11 +396,11 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -388,7 +408,7 @@
 			<key>name</key>
 			<string>AstrBot 控制台</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -406,7 +426,7 @@
 			<key>updateDescription</key>
 			<string>v0.1.0：源内首个版本。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>version</key>
 			<string>0.1.0</string>
 			<key>versionName</key>
@@ -425,7 +445,7 @@
 			<key>appSize</key>
 			<string>146MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -445,11 +465,15 @@
 			<key>description</key>
 			<string>遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>fileSize</key>
 			<string>146MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>icon</key>
@@ -461,11 +485,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -473,7 +497,7 @@
 			<key>name</key>
 			<string>遗弃之地</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -491,7 +515,7 @@
 			<key>updateDescription</key>
 			<string>v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa</string>
 			<key>version</key>
 			<string>0.1.12</string>
 			<key>versionName</key>
@@ -507,7 +531,7 @@
 			<key>appSize</key>
 			<string>13MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -527,11 +551,15 @@
 			<key>description</key>
 			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>fileSize</key>
 			<string>13MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>icon</key>
@@ -543,11 +571,11 @@
 			<key>identifier</key>
 			<string>com.kairosoft.gm103E</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>minOSVersion</key>
 			<string>7.0</string>
 			<key>minimumOSVersion</key>
@@ -555,7 +583,7 @@
 			<key>name</key>
 			<string>晴空农场物语</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -573,7 +601,7 @@
 			<key>updateDescription</key>
 			<string>v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复+1326 条界面串简中；取代旧 v2.0.0-zh-landscape（仅改 plist、运行时仍竖屏）。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa</string>
 			<key>version</key>
 			<string>2.0.0</string>
 			<key>versionName</key>
@@ -589,7 +617,7 @@
 			<key>appSize</key>
 			<string>66MB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -609,11 +637,15 @@
 			<key>description</key>
 			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>fileSize</key>
 			<string>66MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>icon</key>
@@ -625,11 +657,11 @@
 			<key>identifier</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -637,7 +669,7 @@
 			<key>name</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -655,7 +687,7 @@
 			<key>updateDescription</key>
 			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
 			<key>version</key>
 			<string>3.3.0.5</string>
 			<key>versionName</key>
@@ -671,7 +703,7 @@
 			<key>appSize</key>
 			<string>309KB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -691,11 +723,15 @@
 			<key>description</key>
 			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>fileSize</key>
 			<string>309KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>icon</key>
@@ -707,11 +743,11 @@
 			<key>identifier</key>
 			<string>online.xkit.harness</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -719,7 +755,7 @@
 			<key>name</key>
 			<string>DeepSeek Harness</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -737,7 +773,7 @@
 			<key>updateDescription</key>
 			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
 			<key>version</key>
 			<string>0.2.0</string>
 			<key>versionName</key>
@@ -753,7 +789,7 @@
 			<key>appSize</key>
 			<string>127KB</string>
 			<key>appUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>bundleID</key>
@@ -773,11 +809,15 @@
 			<key>description</key>
 			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
 			<key>downloadURL</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>fileSize</key>
 			<string>127KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>githubUrl</key>
 			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>icon</key>
@@ -789,11 +829,11 @@
 			<key>identifier</key>
 			<string>com.shaobo.astrbotconsole</string>
 			<key>installUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipa</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>minOSVersion</key>
 			<string>17.0</string>
 			<key>minimumOSVersion</key>
@@ -801,7 +841,7 @@
 			<key>name</key>
 			<string>AstrBot 控制台</string>
 			<key>packageUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -819,7 +859,7 @@
 			<key>updateDescription</key>
 			<string>v0.1.0：源内首个版本。</string>
 			<key>url</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
 			<key>version</key>
 			<string>0.1.0</string>
 			<key>versionName</key>

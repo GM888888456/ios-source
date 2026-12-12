@@ -22,8 +22,8 @@ APPS = [
         "desc": ("遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，"
                  "离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。"
                  "arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
-        "github": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
         "size": "146MB",
         "size_bytes": 153033386,
         "changelog": ("v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；"
@@ -41,8 +41,8 @@ APPS = [
         "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版：机器码级横屏修复"
                  "（Screen.orientation icall 跳板强制 AutoRotation，游戏内容真正横屏填满）"
                  "+1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
-        "github": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v2/PocketHarvest_v2.0.0_zh_landscape_v2_arm64.ipa",
         "size": "13MB",
         "size_bytes": 13443735,
         "changelog": ("v2.0.0-zh-landscape-v2（2026-12-12）：真横屏版——机器码级横屏修复"
@@ -61,8 +61,8 @@ APPS = [
         "desc": ("亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。"
                  "注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，"
                  "或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。"),
-        "ipa": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
-        "github": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
+        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
         "size": "66MB",
         "size_bytes": 69019172,
         "changelog": ("arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。"
@@ -80,8 +80,8 @@ APPS = [
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"),
-        "ipa": GH_PROXY + "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-        "github": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+        "ipa": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
         "size": "309KB",
         "size_bytes": 316379,
         "changelog": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
@@ -96,8 +96,8 @@ APPS = [
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
                  "管理会话与插件。arm64，iOS 17+。"),
-        "ipa": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-        "github": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
         "size": "127KB",
         "size_bytes": 129699,
         "changelog": "v0.1.0：源内首个版本。",
@@ -137,8 +137,9 @@ def app_entry(a):
         "icon": a["icon"], "iconUrl": a["icon"], "iconURL": a["icon"], "appIcon": a["icon"],
         # 描述
         "desc": a["desc"], "description": a["desc"], "summary": a["desc"],
-        # IPA 直链（键名别名全覆盖；githubUrl 保留原始直链）
-        "githubUrl": a.get("github", ""),
+        # 主键 = GitHub 原始直链；ghproxy 代理保留为别名字段（无代理/直链不通回退）
+        "githubUrl": a["ipa"],
+        "githubProxyUrl": a.get("proxy", ""), "ghProxyUrl": a.get("proxy", ""),
         "ipa": a["ipa"], "downloadUrl": a["ipa"], "downloadURL": a["ipa"],
         "installUrl": a["ipa"], "url": a["ipa"], "packageUrl": a["ipa"],
         "appUrl": a["ipa"], "ipaUrl": a["ipa"],
