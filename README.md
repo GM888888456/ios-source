@@ -28,6 +28,11 @@ https://gm888888456.github.io/ios-source/source.plist
 关键字段均带别名（`name`/`title`/`appName`、`ipa`/`downloadUrl`/`downloadURL`/`installUrl`…），
 兼容不同版本全能签/轻松签的解析键名。
 
+## 规划清单（陆续追加）
+
+- **游戏**：遗弃之地 v6（已挂）· 晴空农场（横屏+全汉化修好后加）· 亡灵杀手（install-fail 待修）
+- **工具**：DeepSeek Harness · AstrBot iOS
+
 ## 更新方式
 
 仓库根目录 `build_source.py` 是源的生成脚本：在 `APPS` 列表里追加应用条目，
