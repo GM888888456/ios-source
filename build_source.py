@@ -22,12 +22,13 @@ APPS = [
         "desc": ("遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，"
                  "离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。"
                  "arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v6/yqzd_mod_v6.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
         "size": "146MB",
-        "size_bytes": 153033386,
-        "changelog": ("v6（2026-12-12）：网络门拆除——5 处假在线修复，启动不再检查网络、不再要求登录；"
-                      "含 v5 全部功能（限定兑换62条/批量/库存/鬼仆资源本地化/本地结算）；基于官方 v1.0.7 制作。"),
+        "size_bytes": 153033132,
+        "changelog": ("v7（2026-12-12）：原生网络门彻底拆除——AppSDK.framework HTAFNetworkReachabilityManager "
+                      "机器码级 patch 3 处（isReachable 恒可达/状态恒 WiFi/阻断监控回调弹窗），不再弹「当前未接入互联网」；"
+                      "含 v6 全部 JS 假在线 + v5 全功能；基于官方 v1.0.7 制作。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "12.0",
@@ -38,15 +39,15 @@ APPS = [
         "version": "2.0.0",          # CFBundleShortVersionString（CFBundleVersion=1）
         "bid": "com.kairosoft.gm103E",
         "icon": f"{PAGES_BASE}/icons/ph-icon-120.png",
-        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v3：横屏修复改为强制"
-                 " LandscapeRight(4)（v2 的 AutoRotation(5) 经逆向确认不强制横屏）；"
+        "desc": ("晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏版 v4：5 处机器码 patch 直接钉死"
+                 "生效方向字段+旋转权限全开（v3 的 set_orientation 写的是请求字段、未传导到渲染）；"
                  "1326 条界面串简中。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa",
+        "ipa": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v4/PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v4/PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa",
         "size": "13MB",
-        "size_bytes": 13443244,
-        "changelog": ("v3：真横屏修复（强制横屏方向，v2 自动旋转方案无效）+1326 条简中；"
-                      "取代 v2/v1 旧版。"),
+        "size_bytes": 13442869,
+        "changelog": ("v4：真横屏修复 v2（直接强制生效方向字段，v3 方案未传导到渲染层）+1326 条简中；"
+                      "取代 v3/v2/v1 旧版。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
@@ -80,29 +81,27 @@ APPS = [
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa",
-        "size": "310KB",
-        "size_bytes": 317479,
-        "changelog": ("ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；"
-                      "移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。"),
+        "ipa": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+        "size": "309KB",
+        "size_bytes": 316379,
+        "changelog": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",
     },
     {
-        "name": "Astrbot iOS",
+        "name": "AstrBot 控制台",
         "version": "0.1.0",          # CFBundleShortVersionString（CFBundleVersion=1）
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
                  "管理会话与插件。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa",
-        "size": "126KB",
-        "size_bytes": 129105,
-        "changelog": ("ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；"
-                      "显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。"),
+        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+        "size": "127KB",
+        "size_bytes": 129699,
+        "changelog": "v0.1.0：源内首个版本。",
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",

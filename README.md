@@ -31,13 +31,13 @@ https://gm888888456.github.io/ios-source/source.json
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
 | 遗弃之地（离线魔改 v7）· 游戏 | 0.1.12（官方 v1.0.7 基础） | com.hortor.yqzd | 146MB | [yqzd_mod_v7.ipa](https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa) |
-| 晴空农场物语（简中+真横屏 v3）· 游戏 | 2.0.0 | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v3/PocketHarvest_v2.0.0_zh_landscape_v3_arm64.ipa) |
+| 晴空农场物语（简中+真横屏 v4）· 游戏 | 2.0.0 | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v4/PocketHarvest_v2.0.0_zh_landscape_v4_arm64.ipa) |
 | 亡灵杀手：夏侯惇（arm64 移植）· 游戏 | 3.3.0.5 | com.nhncorp.skundeadck | 66MB | [UndeadSlayer_ios_port.ipa](https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa) |
 | DeepSeek Harness（复刻版）· 工具 | 0.2.0 | online.xkit.harness | 310KB | [DeepSeek-Harness.ipa](https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa) |
 | Astrbot iOS · 工具 | 0.1.0 | com.shaobo.astrbotconsole | 126KB | [Astrbot-iOS.ipa](https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa) |
 
 > 遗弃之地 v7：纯单机全功能，原生网络门彻底拆除（v6 仍弹"未接入互联网"，v7 机器码级 patch HSDK reachability 3 处）；含 v6 全部功能。iOS 12+，arm64，ldid 重签。
-> 晴空农场物语 v3：真横屏修复（强制横屏方向 LandscapeRight；v2 的 AutoRotation 方案无效）+1326 条界面串简中；取代 v2/v1 旧版。arm64，ldid 重签。
+> 晴空农场物语 v4：真横屏修复 v2（5 处机器码 patch 直接钉死生效方向字段+旋转权限全开；v3 方案未传导到渲染层）+1326 条界面串简中；取代 v3/v2/v1 旧版。arm64，ldid 重签。
 > ⚠ 亡灵杀手：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试或等修复。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 无法安装，不收录。
 
 ## 下载链接说明
@@ -54,7 +54,7 @@ https://gm888888456.github.io/ios-source/source.json
 
 ## 规划清单（陆续追加）
 
-- **游戏**：遗弃之地 v7（已挂）· 晴空农场物语 v3（已挂）· 亡灵杀手（已挂，install-fail 待修）
+- **游戏**：遗弃之地 v7（已挂）· 晴空农场物语 v4（已挂）· 亡灵杀手（已挂，install-fail 待修）
 - **工具**：DeepSeek Harness（已挂）· AstrBot 控制台（已挂）
 
 ## 更新方式
