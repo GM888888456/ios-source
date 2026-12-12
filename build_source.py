@@ -80,27 +80,29 @@ APPS = [
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
                  "多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。"
                  "一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-        "size": "309KB",
-        "size_bytes": 316379,
-        "changelog": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
+        "ipa": "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa",
+        "size": "310KB",
+        "size_bytes": 317479,
+        "changelog": ("ipa-build-9（2026-12-12）：显示名改 DeepSeek Harness；半透明背景图标；"
+                      "移除悬浮死控件（左缘滑动返回）；修复连接测试区本地化。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",
     },
     {
-        "name": "AstrBot 控制台",
+        "name": "Astrbot iOS",
         "version": "0.1.0",          # CFBundleShortVersionString（CFBundleVersion=1）
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
                  "管理会话与插件。arm64，iOS 17+。"),
-        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-        "size": "127KB",
-        "size_bytes": 129699,
-        "changelog": "v0.1.0：源内首个版本。",
+        "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa",
+        "size": "126KB",
+        "size_bytes": 129105,
+        "changelog": ("ipa-20261212-1441（2026-12-12）：清除旧预置连接与 active 蓝点；"
+                      "显示名 Astrbot iOS；官方 AstrBot 图标；左缘滑动回连接管理。"),
         "author": "GM888888456",
         "category": "工具",
         "min_os": "17.0",
