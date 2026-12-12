@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "4",                 # CFBundleVersion（bump 3→4，GDT 广告 SDK 闪退修复版）
+        "build": "5",                 # CFBundleVersion（bump 4→5，弹窗根因第五条原生路径修复版）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -26,17 +26,22 @@ APPS = [
                  "（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；"
                  "build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）；"
                  "build 4 修复 build 3 GDT 广告 SDK 闪退（+[GDTAction start]→ret 短路启动链 + "
-                 "-[GDTActionRSAHelper encrypt:]→return nil 中和 RSA 崩溃点）。"
+                 "-[GDTActionRSAHelper encrypt:]→return nil 中和 RSA 崩溃点）；"
+                 "build 5 修复 build 4 弹窗根因（第五条原生路径 0xffea10：currentNetworkStatus/"
+                 "currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；cave 强制 34 调用者恒可达）。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b4/yqzd_pvt_v1.0.16_b4.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b4/yqzd_pvt_v1.0.16_b4.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b5/yqzd_pvt_v1.0.16_b5.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b5/yqzd_pvt_v1.0.16_b5.ipa",
         "size": "36MB",
-        "size_bytes": 37786844,
+        "size_bytes": 37787510,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
                       "保留 build 3 cave x30 修复与 build 2 四层弹窗修复（28 URL 指私服/SCNetworkReachability 恒可达/"
-                      "HTAF 恒可达/JS 假在线）；取代离线版 v7（用户定替换不并存）。CFBundleVersion=4，后续更新递增。"),
+                      "HTAF 恒可达/JS 假在线）；build 5 修弹窗根因：第五条原生路径 0xffea10"
+                      "（currentNetworkStatus/currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；"
+                      "trampoline br x16→cave 强制 w0=1+flags=2，34 调用者恒可达，cave stp x29,x30 栈平衡）；"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=5，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
@@ -89,7 +94,7 @@ APPS = [
     {
         "name": "DeepSeek Harness",
         "version": "0.2.0",          # CFBundleShortVersionString
-        "build": "4",                 # CFBundleVersion（bump 3→4，GDT 广告 SDK 闪退修复版）                 # CFBundleVersion
+        "build": "5",                 # CFBundleVersion（bump 4→5，弹窗根因第五条原生路径修复版）                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
@@ -107,7 +112,7 @@ APPS = [
     {
         "name": "AstrBot 控制台",
         "version": "0.1.0",          # CFBundleShortVersionString
-        "build": "4",                 # CFBundleVersion（bump 3→4，GDT 广告 SDK 闪退修复版）                 # CFBundleVersion
+        "build": "5",                 # CFBundleVersion（bump 4→5，弹窗根因第五条原生路径修复版）                 # CFBundleVersion
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
