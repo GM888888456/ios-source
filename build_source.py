@@ -19,8 +19,10 @@ APPS = [
         "version": "0.1.12",          # IPA 内 CFBundleShortVersionString（官方游戏版本 v1.0.7）
         "bid": "com.hortor.yqzd",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 官方 v1.0.7 离线魔改版（v6）：纯单机全功能，网络门拆除，"
-                 "离线免登录可玩；含 v5 全部功能：限定兑换62条/批量兑换/库存管理/鬼仆资源本地化/本地结算。"
+        "desc": ("遗弃之地 官方 v1.0.7 离线魔改版（v7）：纯单机全功能，原生网络门彻底拆除——"
+                 "AppSDK HTAFNetworkReachabilityManager 的 isReachable/networkReachabilityStatus/startMonitoring "
+                 "3 函数机器码 patch，离线直接进、无「当前未接入互联网」弹窗；"
+                 "含 v6 全部 JS 假在线 + v5 全功能（限定兑换62条/批量兑换1-99/库存99售罄刷新/鬼仆资源本地化/本地结算/假登录）。"
                  "arm64，iOS 12+，ldid 重签，全能签/轻松签签名后即可安装。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/official-mod-v7/yqzd_mod_v7.ipa",
