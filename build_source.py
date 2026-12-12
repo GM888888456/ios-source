@@ -53,6 +53,7 @@ APPS = [
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "7.0",             # 包内 Info.plist MinimumOSVersion 声明值
+        "delisted": True,            # v4 闪退下架；v5 验证后上架时删除本行
     },
     # 亡灵杀手（install-fail 待修，修好后加回，category 游戏）
 
@@ -125,6 +126,9 @@ APPS = [
     # },
     # AstrBot iOS（本地 /root/Astrbot-iOS.ipa / /root/AstrBotConsole.ipa，同上模板）
 ]
+
+# delisted 条目不进源输出（下架开关：删除条目里的 delisted 标志即恢复上架）
+APPS = [a for a in APPS if not a.get("delisted")]
 
 
 def app_entry(a):
