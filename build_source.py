@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "6",                 # CFBundleVersion（bump 5→6，manifest TypeError 卡死修复版）
+        "build": "7",                 # CFBundleVersion（bump 6→7，弹窗门级击杀真根因版）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -30,12 +30,15 @@ APPS = [
                  "build 5 修复 build 4 弹窗根因（第五条原生路径 0xffea10：currentNetworkStatus/"
                  "currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；cave 强制 34 调用者恒可达）；"
                  "build 6 修复 build 5 游戏卡死根因（客户端 JS manifest TypeError：load-manifest.js 加 v.ok 检查+"
-                 "错误 JSON 拒绝；AppSDK 3 处 http 残留官方 host 清零）。"
+                 "错误 JSON 拒绝；AppSDK 3 处 http 残留官方 host 清零）；"
+                 "build 7 弹窗真根因门级击杀——弹窗门是 BTRequestManager 自己的 isReachable@0x7919c"
+                 "（build2-6 patch 的 HTAFNetworkReachabilityManager isReachable@0x82294 是另一个类）；"
+                 "P1 isReachable→恒可达 + P2 viewDidLoad 门 tbnz→b 双保险）。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b6/yqzd_pvt_v1.0.16_b6.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b6/yqzd_pvt_v1.0.16_b6.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b7/yqzd_pvt_v1.0.16_b7.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b7/yqzd_pvt_v1.0.16_b7.ipa",
         "size": "36MB",
-        "size_bytes": 37787188,
+        "size_bytes": 37787208,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
@@ -47,7 +50,12 @@ APPS = [
                       "错误 JSON/非预期结构拒绝；main.js delegate 加 bundleVers 守卫；AppSDK 3 处 http:// 残留官方 "
                       "host 清零，现 AppSDK hortorgames URL 残留=0）；服务器侧配套 manifest 路由 404→200 "
                       '{"bundleVers":{}}（已装 build5 不重装也生效）+ 全量访问日志 + push_message/gmv2 路由；'
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=6，后续更新递增。"),
+                      "build 7 弹窗门级击杀：真根因=BTRequestManager isReachable@0x7919c"
+                      "（HTBaseViewController viewDidLoad 门；build2-6 一直 patch 的是 HTAFNetworkReachabilityManager "
+                      "isReachable@0x82294 另一个类，故五版仍弹）；P1 isReachable@0x7919c→mov w0,#1;ret"
+                      "（覆盖 viewDidLoad/readPlist/upload 三门）+ P2 viewDidLoad 门 0x3d420 tbnz→b"
+                      "（无条件跳过弹窗）；path(b) 已排除（真机会话私服日志零 BTRequestManager 流量）；"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=7，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
@@ -100,7 +108,7 @@ APPS = [
     {
         "name": "DeepSeek Harness",
         "version": "0.2.0",          # CFBundleShortVersionString
-        "build": "6",                 # CFBundleVersion（bump 5→6，manifest TypeError 卡死修复版）                 # CFBundleVersion
+        "build": "7",                 # CFBundleVersion（bump 6→7，弹窗门级击杀真根因版）                 # CFBundleVersion
         "bid": "online.xkit.harness",
         "icon": f"{PAGES_BASE}/icons/dsh-icon-120.png",
         "desc": ("DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；"
@@ -118,7 +126,7 @@ APPS = [
     {
         "name": "AstrBot 控制台",
         "version": "0.1.0",          # CFBundleShortVersionString
-        "build": "6",                 # CFBundleVersion（bump 5→6，manifest TypeError 卡死修复版）                 # CFBundleVersion
+        "build": "7",                 # CFBundleVersion（bump 6→7，弹窗门级击杀真根因版）                 # CFBundleVersion
         "bid": "com.shaobo.astrbotconsole",
         "icon": f"{PAGES_BASE}/icons/astrbot-icon-120.png",
         "desc": ("AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，"
