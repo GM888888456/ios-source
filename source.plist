@@ -276,6 +276,96 @@
 		</dict>
 		<dict>
 			<key>appIcon</key>
+			<string></string>
+			<key>appName</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>appSize</key>
+			<string>16010KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>author</key>
+			<string>Nyasami</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
+			<key>bundleID</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleId</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleIdentifier</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleid</key>
+			<string>nya.asami.ksign</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>desc</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>description</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>fileSize</key>
+			<string>16010KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>icon</key>
+			<string></string>
+			<key>iconURL</key>
+			<string></string>
+			<key>iconUrl</key>
+			<string></string>
+			<key>identifier</key>
+			<string>nya.asami.ksign</string>
+			<key>installUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>minOSVersion</key>
+			<string>16.0</string>
+			<key>minimumOSVersion</key>
+			<string>16.0</string>
+			<key>name</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>packageUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>publisher</key>
+			<string>Nyasami</string>
+			<key>releaseNotes</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>size</key>
+			<string>16010KB</string>
+			<key>sizeText</key>
+			<string>16010KB</string>
+			<key>summary</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>title</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>update</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>updateDescription</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>url</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>version</key>
+			<string>1.6</string>
+			<key>versionName</key>
+			<string>1.6</string>
+			<key>whatsNew</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>appName</key>
 			<string>DeepSeek Harness</string>
@@ -726,6 +816,96 @@
 			<string>3.3.0.5</string>
 			<key>whatsNew</key>
 			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string></string>
+			<key>appName</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>appSize</key>
+			<string>16010KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>author</key>
+			<string>Nyasami</string>
+			<key>build</key>
+			<string>1</string>
+			<key>buildVersion</key>
+			<string>1</string>
+			<key>bundleID</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleId</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleIdentifier</key>
+			<string>nya.asami.ksign</string>
+			<key>bundleid</key>
+			<string>nya.asami.ksign</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>desc</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>description</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>fileSize</key>
+			<string>16010KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>icon</key>
+			<string></string>
+			<key>iconURL</key>
+			<string></string>
+			<key>iconUrl</key>
+			<string></string>
+			<key>identifier</key>
+			<string>nya.asami.ksign</string>
+			<key>installUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>minOSVersion</key>
+			<string>16.0</string>
+			<key>minimumOSVersion</key>
+			<string>16.0</string>
+			<key>name</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>packageUrl</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>publisher</key>
+			<string>Nyasami</string>
+			<key>releaseNotes</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>size</key>
+			<string>16010KB</string>
+			<key>sizeText</key>
+			<string>16010KB</string>
+			<key>summary</key>
+			<string>Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；minOS 16.0，arm64，iOS 27 可装可跑。</string>
+			<key>title</key>
+			<string>Ksign（轻松签系签名工具）</string>
+			<key>update</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>updateDescription</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
+			<key>url</key>
+			<string>https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa</string>
+			<key>version</key>
+			<string>1.6</string>
+			<key>versionName</key>
+			<string>1.6</string>
+			<key>whatsNew</key>
+			<string>v1.6：源内新增（轻松签系签名工具本体）。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

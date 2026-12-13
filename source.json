@@ -120,6 +120,20 @@
       "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
       "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
       "minIos": "17.0"
+    },
+    {
+      "name": "Ksign（轻松签系签名工具）",
+      "bundleIdentifier": "nya.asami.ksign",
+      "developerName": "Nyasami",
+      "version": "1.6",
+      "minIos": "16.0",
+      "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+      "githubURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+      "githubProxyUrl": "https://gh-proxy.com/https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+      "downUrl": "http://103.149.93.127:8090/Ksign-1.6.ipa",
+      "type": "4",
+      "size": "16010KB",
+      "versionDescription": "v1.6：轻松签系签名工具本体（iOS 27 可装）。"
     }
   ]
 }

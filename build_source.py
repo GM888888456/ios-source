@@ -133,6 +133,25 @@ APPS = [
     },
     # ================= 分类：工具 =================
     {
+        "name": "Ksign（轻松签系签名工具）",
+        "version": "1.6",
+        "build": "1",
+        "bid": "nya.asami.ksign",
+        "icon": "",
+        "desc": ("Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；"
+                 "minOS 16.0，arm64，iOS 27 可装可跑。"),
+        "ipa": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+        "proxy": GH_PROXY + "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
+        "mirror": "http://103.149.93.127:8090/Ksign-1.6.ipa",
+        "size": "16010KB",
+        "size_bytes": 16010,
+        "changelog": "v1.6：源内新增（轻松签系签名工具本体）。",
+        "author": "Nyasami",
+        "category": "工具",
+        "min_os": "16.0",
+    },
+
+    {
         "name": "DeepSeek Harness",
         "version": "0.2.0",          # CFBundleShortVersionString
         "build": "8",                 # CFBundleVersion（bump 7→8，P3 源头击杀版）                 # CFBundleVersion
