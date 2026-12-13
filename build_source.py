@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "16",                # CFBundleVersion（bump 14→16，遗弃之地 1.16 A1；build15 跳过=CI artifact 未发 release）
+        "build": "18",                # CFBundleVersion（bump 16→18，ASLR/Block 指针修复；build17-cave 未挂本源，发布于 yqzd-private-server）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -47,13 +47,17 @@ APPS = [
                  "字符串构造改 CFStringCreateWithCString（纯 C 调用免 ObjC 派发）+ 修 block movk 移位潜伏 bug"
                  "（b9/b10 flags/invoke 写坏，点按钮即崩）；build 12-14 字符串崩溃修复与账号密码登录 UI 延续；"
                  "build 16（遗弃之地 1.16 A1）：匿名登录+D1 修复 WS close 循环断根，无 cave 无 SIGKILL，"
-                 "含 D1+C1+C2 修复。"
-                 "arm64，iOS 13+；build 16 未签名包，安装前需重签"
+                 "含 D1+C1+C2 修复；build 17-cave（build16 崩溃修复，发布于 yqzd-private-server，未挂本源，"
+                 "已被 build 18 取代）；build 18（2026-12-13）：修 build17 _Block_copy 崩溃——cave handler "
+                 "block descriptor/invoke 指针硬编码绝对地址（MOVZ/MOVK 静态 VM address，未考虑 ASLR slide，"
+                 "163409.ips 实锤），改 ADRP+ADD PC-relative（slide-safe），AppSDK diff 恰 32 字节（4 slot），"
+                 "UUID 不变。"
+                 "arm64，iOS 13+；build 18 未签名包，安装前需重签"
                  "（全能签/轻松签本地签名即可，见 release RESIGN-GUIDE）。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b16/yqzd_pvt_v1.0.16_b16.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b16/yqzd_pvt_v1.0.16_b16.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa",
         "size": "36MB",
-        "size_bytes": 37762733,
+        "size_bytes": 37704495,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
@@ -88,7 +92,14 @@ APPS = [
                       "私服登录 UI 功能不变；build 11-14 字符串崩溃修复与账号密码登录 UI 延续；"
                       "build 16（遗弃之地 1.16 A1，2026-12-13）：匿名登录+D1 修复 WS close 循环断根，"
                       "无 cave 无 SIGKILL，含 D1+C1+C2 修复；未签名包需重签安装。"
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=16，后续更新递增。"),
+                      "build 17-cave（build16 崩溃修复，发布于 yqzd-private-server，未挂本源）与 build 16 "
+                      "均已被 build 18 取代（superseded）；"
+                      "build 18（2026-12-13）：修 build17 _Block_copy 崩溃——cave handler 的 block "
+                      "descriptor/invoke 指针硬编码绝对地址（MOVZ/MOVK 静态 VM address，未考虑 ASLR slide，"
+                      "163409.ips 实锤：x8=0x15CB970 静态 descriptor 未 slide，AppSDK slide=0x104AEC000），"
+                      "改 ADRP+ADD PC-relative（slide-safe）；AppSDK diff 恰 32 字节（4 slot），UUID 不变；"
+                      "build16 匿名登录+D1 等全部前序修复保持；未签名包需重签安装。"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=18，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
