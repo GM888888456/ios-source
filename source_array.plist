@@ -10,13 +10,13 @@
 		<key>description</key>
 		<string>私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）；build 4 修复 build 3 GDT 广告 SDK 闪退（+[GDTAction start]→ret 短路启动链 + -[GDTActionRSAHelper encrypt:]→return nil 中和 RSA 崩溃点）；build 5 修复 build 4 弹窗根因（第五条原生路径 0xffea10：currentNetworkStatus/currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；cave 强制 34 调用者恒可达）；build 6 修复 build 5 游戏卡死根因（客户端 JS manifest TypeError：load-manifest.js 加 v.ok 检查+错误 JSON 拒绝；AppSDK 3 处 http 残留官方 host 清零）；build 7 弹窗真根因门级击杀——弹窗门是 BTRequestManager 自己的 isReachable@0x7919c（build2-6 patch 的 HTAFNetworkReachabilityManager isReachable@0x82294 是另一个类）；P1 isReachable→恒可达 + P2 viewDidLoad 门 tbnz→b 双保险）；build 8 P3 源头击杀——真机 .ips 实锤弹窗=path(b) HTTP 失败链（POST /sapi/test 404→getCryptParams 3s 超时→计数器≥4→showNoNetworkAlert）；P3 showNoNetworkAlert IMP 0x790a8 首指令→ret（弹窗永不创建，exit 崩溃路径变死代码）；build 9 私服登录 UI——官方 HSDK 登录界面（HTMainLoginVC，微信/Apple 按钮私服环境点了就失败）门替换为私服账号+密码登录（UIAlertController：登录→私服 /ucenter-app-server 认证+进游戏；取消→匿名身份防卡死）；build 10 修复 build9 登录 UI 真机崩溃（.ips：cave 取 NSCF 类双重解引用到 metaclass→+[__NSCFConstantString stringWithUTF8String:] unrecognized selector→SIGABRT；改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正；build 11 修 build10 崩溃（.ips：stringWithUTF8String: 内部 allocWithZone: unrecognized）——字符串构造改 CFStringCreateWithCString（纯 C 调用免 ObjC 派发）+ 修 block movk 移位潜伏 bug（b9/b10 flags/invoke 写坏，点按钮即崩）。arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b11/yqzd_pvt_v1.0.16_b11.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b12/yqzd_pvt_v1.0.16_b12.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b11/yqzd_pvt_v1.0.16_b11.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b12/yqzd_pvt_v1.0.16_b12.ipa</string>
 		<key>name</key>
 		<string>遗弃之地(私服版)</string>
 		<key>size</key>
