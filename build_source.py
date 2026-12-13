@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "8",                 # CFBundleVersion（bump 7→8，P3 源头击杀版）
+        "build": "9",                 # CFBundleVersion（bump 8→9，私服登录 UI 版）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -36,12 +36,15 @@ APPS = [
                  "P1 isReachable→恒可达 + P2 viewDidLoad 门 tbnz→b 双保险）；"
                  "build 8 P3 源头击杀——真机 .ips 实锤弹窗=path(b) HTTP 失败链（POST /sapi/test 404→"
                  "getCryptParams 3s 超时→计数器≥4→showNoNetworkAlert）；P3 showNoNetworkAlert IMP 0x790a8 "
-                 "首指令→ret（弹窗永不创建，exit 崩溃路径变死代码）。"
+                 "首指令→ret（弹窗永不创建，exit 崩溃路径变死代码）；"
+                 "build 9 私服登录 UI——官方 HSDK 登录界面（HTMainLoginVC，微信/Apple 按钮私服环境点了就失败）"
+                 "门替换为私服账号+密码登录（UIAlertController：登录→私服 /ucenter-app-server 认证+进游戏；"
+                 "取消→匿名身份防卡死）。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b8/yqzd_pvt_v1.0.16_b8.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b8/yqzd_pvt_v1.0.16_b8.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b9/yqzd_pvt_v1.0.16_b9.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b9/yqzd_pvt_v1.0.16_b9.ipa",
         "size": "36MB",
-        "size_bytes": 37787283,
+        "size_bytes": 37787962,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
@@ -63,7 +66,13 @@ APPS = [
                       "showNoNetworkAlert；确定按钮 handler=exit 期间 C++ 析构 PAC 失败崩溃）；"
                       "P3 showNoNetworkAlert IMP 0x790a8 首指令→ret（两触发点共用入口，弹窗永不创建）；"
                       "保留 b7 P1/P2；服务器平台代理回源非 200→通用成功兜底；"
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=8，后续更新递增。"),
+                      "build 9 私服登录 UI：官方 HSDK 登录界面（HTMainLoginVC 微信/Apple，私服环境点了就失败）"
+                      "唯一显示门 -[HTLoginUtils pushLoginVCisOutOPen:withHandler:] 0x5e5e8 首指令→b cave，"
+                      "cave 构建 UIAlertController 私服登录（标题「遗弃之地-私服登录」+账号/密码输入框+登录/取消）；"
+                      "登录→GET 私服 /ucenter-app-server/v1/account/login?accountNum=&password=（yqzd-auth token 信封）"
+                      "+原生桥 sendMessage(\"user-visitorlogin\", meta.errCode=0)→JS weakLogin resolve→进游戏；"
+                      "取消→匿名身份（pvt_fake_user）防卡死；官方登录界面永不显示；build6/7/8 patch 全保持。"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=9，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
