@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "9",                 # CFBundleVersion（bump 8→9，私服登录 UI 版）
+        "build": "10",                # CFBundleVersion（bump 9→10，修 build9 登录 UI 崩溃）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -39,12 +39,15 @@ APPS = [
                  "首指令→ret（弹窗永不创建，exit 崩溃路径变死代码）；"
                  "build 9 私服登录 UI——官方 HSDK 登录界面（HTMainLoginVC，微信/Apple 按钮私服环境点了就失败）"
                  "门替换为私服账号+密码登录（UIAlertController：登录→私服 /ucenter-app-server 认证+进游戏；"
-                 "取消→匿名身份防卡死）。"
+                 "取消→匿名身份防卡死）；"
+                 "build 10 修复 build9 登录 UI 真机崩溃（.ips：cave 取 NSCF 类双重解引用到 metaclass→"
+                 "+[__NSCFConstantString stringWithUTF8String:] unrecognized selector→SIGABRT；"
+                 "改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b9/yqzd_pvt_v1.0.16_b9.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b9/yqzd_pvt_v1.0.16_b9.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b10/yqzd_pvt_v1.0.16_b10.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b10/yqzd_pvt_v1.0.16_b10.ipa",
         "size": "36MB",
-        "size_bytes": 37787962,
+        "size_bytes": 37787980,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
@@ -72,7 +75,11 @@ APPS = [
                       "登录→GET 私服 /ucenter-app-server/v1/account/login?accountNum=&password=（yqzd-auth token 信封）"
                       "+原生桥 sendMessage(\"user-visitorlogin\", meta.errCode=0)→JS weakLogin resolve→进游戏；"
                       "取消→匿名身份（pvt_fake_user）防卡死；官方登录界面永不显示；build6/7/8 patch 全保持。"
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=9，后续更新递增。"),
+                      "build 10 修 build9 真机崩溃：.ips 实锤 +[__NSCFConstantString stringWithUTF8String:] "
+                      "unrecognized selector sent to class（cave 取 NSCF 类双重解引用→metaclass→"
+                      "root-metaclass 链无此方法）；修复=单次解引用（类对象→metaclass 超类链达 "
+                      "M(NSString) 命中）+ login fmtClass 加载槽位修正（[sp+0x40]→[sp+0x08]）；"
+                      "私服登录 UI 功能不变。取代离线版 v7（用户定替换不并存）。CFBundleVersion=10，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
