@@ -161,7 +161,7 @@ APPS = [
         "ipa": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
         "size": "126KB",
-        "size_bytes": 129105,
+        "size_bytes": 129460,
         "changelog": "v0.1.0：源内首个版本。",
         "author": "GM888888456",
         "category": "工具",

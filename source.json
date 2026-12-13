@@ -102,14 +102,14 @@
       "name": "AstrBot 控制台",
       "bundleIdentifier": "com.shaobo.astrbotconsole",
       "developerName": "GM888888456",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "build": "8",
       "versionDate": "2026-12-12T21:00:00+08:00",
       "versionDescription": "v0.1.0：源内首个版本。",
-      "downloadURL": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-      "githubURL": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-      "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-      "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+      "downloadURL": "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261213-0115/Astrbot-iOS.ipa",
+      "githubURL": "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261213-0115/Astrbot-iOS.ipa",
+      "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261213-0115/Astrbot-iOS.ipa",
+      "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261213-0115/Astrbot-iOS.ipa",
       "localizedDescription": "AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。",
       "iconURL": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
       "tintColor": "E74C3C",
@@ -118,7 +118,7 @@
       "type": 1,
       "bundleId": "com.shaobo.astrbotconsole",
       "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
-      "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+      "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261213-0115/Astrbot-iOS.ipa",
       "minIos": "17.0"
     }
   ]
