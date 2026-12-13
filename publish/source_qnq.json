@@ -3,17 +3,17 @@
     "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
     "apps": [
         {
-            "name": "遗弃之地 1.16 A16",
+            "name": "遗弃之地 1.16 A17",
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa"
         },
         {
             "name": "晴空农场物语",
@@ -71,7 +71,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 1.16 A16 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 1.16 A17 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]

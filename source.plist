@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>31</string>
+			<string>32</string>
 			<key>buildVersion</key>
-			<string>31</string>
+			<string>32</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>update</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -461,17 +461,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>31</string>
+			<string>32</string>
 			<key>buildVersion</key>
-			<string>31</string>
+			<string>32</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -483,23 +483,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -509,43 +509,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A16</string>
+			<string>遗弃之地 1.16 A17</string>
 			<key>update</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

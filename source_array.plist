@@ -6,19 +6,19 @@
 		<key>bundleIdentifier</key>
 		<string>com.hortor.yqzd.pvt</string>
 		<key>desc</key>
-		<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 		<key>description</key>
-		<string>遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa</string>
 		<key>name</key>
-		<string>遗弃之地 1.16 A16</string>
+		<string>遗弃之地 1.16 A17</string>
 		<key>size</key>
 		<string>36MB</string>
 		<key>version</key>

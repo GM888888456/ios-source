@@ -20,21 +20,20 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A16",
+        "name": "遗弃之地 1.16 A17",
         "version": "1.0.16",
-        "build": "31",
+        "build": "32",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；"
-                 "自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
-                 "sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
+        "desc": ("遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；"
+                 "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
+                 "sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
         "size": "36MB",
-        "size_bytes": 37698317,
-        "changelog": ("build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）"
-                      "+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；"
-                      "未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698300,
+        "changelog": ("build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；"
+                      "未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
