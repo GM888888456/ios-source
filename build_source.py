@@ -20,25 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A9",
+        "name": "遗弃之地 1.16 A10",
         "version": "1.0.16",
-        "build": "24",
+        "build": "25",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A9（build24）：修 build23 乱码+闪退——CFString UTF-16 中文（乱码修复），"
-                 "NSURLSession dataTask 真方法（闪退修复）；自动登录+注册链路；基于 build22 中文 UI。"
-                 "连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；"
-                 "sha256 870c69e8fbb59d8ffd7b008320ada3c38d587ecc334c4d61f175a3a76e0d793f；"
-                 "CFBundleVersion=24；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b24/yqzd_pvt_v1.0.16_b24.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b24/yqzd_pvt_v1.0.16_b24.ipa",
+        "desc": ("遗弃之地 1.16 A10（build25）：修 pvt_send ucenter GET params dictionary 坏指针（objects 数组被丢弃→传 NSDictionary class，3词轮转修复）；"
+                 "自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
+                 "sha256 4c7ceeeaaa259eb00b349cbcb38a8423d559525c8f543b9d130e4a39e16fc38d；CFBundleVersion=25；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b25/yqzd_pvt_v1.0.16_b25.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b25/yqzd_pvt_v1.0.16_b25.ipa",
         "size": "36MB",
-        "size_bytes": 37697004,
-        "changelog": ("build24（遗弃之地 1.16 A9，2026-12-13）：修 build23 乱码+闪退——"
-                      "CFString UTF-16 中文（乱码修复），NSURLSession dataTask 真方法（闪退修复）；"
-                      "自动登录+注册链路；未签名包需重签安装；"
-                      "sha256 870c69e8fbb59d8ffd7b008320ada3c38d587ecc334c4d61f175a3a76e0d793f；"
-                      "CFBundleVersion=24；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37697014,
+        "changelog": ("build25（遗弃之地 1.16 A10，2026-12-13）：修 pvt_send ucenter GET params dictionary 坏指针（objects 数组被丢弃→传 NSDictionary class，3词轮转修复）；"
+                      "自动登录+注册链路+中文UI；未签名包需重签安装；"
+                      "sha256 4c7ceeeaaa259eb00b349cbcb38a8423d559525c8f543b9d130e4a39e16fc38d；CFBundleVersion=25；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
