@@ -1,0 +1,918 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appList</key>
+	<array>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>appName</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>appSize</key>
+			<string>36MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>20</string>
+			<key>buildVersion</key>
+			<string>20</string>
+			<key>bundleID</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleId</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleIdentifier</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleid</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>desc</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>description</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>fileSize</key>
+			<string>36MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>minOSVersion</key>
+			<string>13.0</string>
+			<key>minimumOSVersion</key>
+			<string>13.0</string>
+			<key>name</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>size</key>
+			<string>36MB</string>
+			<key>sizeText</key>
+			<string>36MB</string>
+			<key>summary</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>title</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>update</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>updateDescription</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>version</key>
+			<string>1.0.16</string>
+			<key>versionName</key>
+			<string>1.0.16</string>
+			<key>whatsNew</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>appName</key>
+			<string>晴空农场物语</string>
+			<key>appSize</key>
+			<string>13MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleId</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleIdentifier</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleid</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>desc</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>description</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>fileSize</key>
+			<string>13MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>minOSVersion</key>
+			<string>7.0</string>
+			<key>minimumOSVersion</key>
+			<string>7.0</string>
+			<key>name</key>
+			<string>晴空农场物语</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>size</key>
+			<string>13MB</string>
+			<key>sizeText</key>
+			<string>13MB</string>
+			<key>summary</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>title</key>
+			<string>晴空农场物语</string>
+			<key>update</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>updateDescription</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>version</key>
+			<string>2.0.0</string>
+			<key>versionName</key>
+			<string>2.0.0</string>
+			<key>whatsNew</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>appName</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>appSize</key>
+			<string>66MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>41</string>
+			<key>buildVersion</key>
+			<string>41</string>
+			<key>bundleID</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleId</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleIdentifier</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleid</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>desc</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>description</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>fileSize</key>
+			<string>66MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>minOSVersion</key>
+			<string>13.0</string>
+			<key>minimumOSVersion</key>
+			<string>13.0</string>
+			<key>name</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>size</key>
+			<string>66MB</string>
+			<key>sizeText</key>
+			<string>66MB</string>
+			<key>summary</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>title</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>update</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>updateDescription</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>version</key>
+			<string>3.3.0.5</string>
+			<key>versionName</key>
+			<string>3.3.0.5</string>
+			<key>whatsNew</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>appName</key>
+			<string>DeepSeek Harness</string>
+			<key>appSize</key>
+			<string>309KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>online.xkit.harness</string>
+			<key>bundleId</key>
+			<string>online.xkit.harness</string>
+			<key>bundleIdentifier</key>
+			<string>online.xkit.harness</string>
+			<key>bundleid</key>
+			<string>online.xkit.harness</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>desc</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>description</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>fileSize</key>
+			<string>309KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>identifier</key>
+			<string>online.xkit.harness</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>minOSVersion</key>
+			<string>17.0</string>
+			<key>minimumOSVersion</key>
+			<string>17.0</string>
+			<key>name</key>
+			<string>DeepSeek Harness</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>size</key>
+			<string>309KB</string>
+			<key>sizeText</key>
+			<string>309KB</string>
+			<key>summary</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>title</key>
+			<string>DeepSeek Harness</string>
+			<key>update</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>updateDescription</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>version</key>
+			<string>0.2.0</string>
+			<key>versionName</key>
+			<string>0.2.0</string>
+			<key>whatsNew</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>appName</key>
+			<string>AstrBot 控制台</string>
+			<key>appSize</key>
+			<string>126KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleId</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleIdentifier</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleid</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>desc</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>description</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>fileSize</key>
+			<string>126KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>minOSVersion</key>
+			<string>17.0</string>
+			<key>minimumOSVersion</key>
+			<string>17.0</string>
+			<key>name</key>
+			<string>AstrBot 控制台</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>size</key>
+			<string>126KB</string>
+			<key>sizeText</key>
+			<string>126KB</string>
+			<key>summary</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>title</key>
+			<string>AstrBot 控制台</string>
+			<key>update</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>updateDescription</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>version</key>
+			<string>0.1.0</string>
+			<key>versionName</key>
+			<string>0.1.0</string>
+			<key>whatsNew</key>
+			<string>v0.1.0：源内首个版本。</string>
+		</dict>
+	</array>
+	<key>apps</key>
+	<array>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>appName</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>appSize</key>
+			<string>36MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>20</string>
+			<key>buildVersion</key>
+			<string>20</string>
+			<key>bundleID</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleId</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleIdentifier</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>bundleid</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>desc</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>description</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>fileSize</key>
+			<string>36MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.hortor.yqzd.pvt</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>minOSVersion</key>
+			<string>13.0</string>
+			<key>minimumOSVersion</key>
+			<string>13.0</string>
+			<key>name</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>size</key>
+			<string>36MB</string>
+			<key>sizeText</key>
+			<string>36MB</string>
+			<key>summary</key>
+			<string>遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>title</key>
+			<string>遗弃之地 1.16 A5</string>
+			<key>update</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>updateDescription</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa</string>
+			<key>version</key>
+			<string>1.0.16</string>
+			<key>versionName</key>
+			<string>1.0.16</string>
+			<key>whatsNew</key>
+			<string>build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>appName</key>
+			<string>晴空农场物语</string>
+			<key>appSize</key>
+			<string>13MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleId</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleIdentifier</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>bundleid</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>desc</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>description</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>fileSize</key>
+			<string>13MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.kairosoft.gm103E</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>minOSVersion</key>
+			<string>7.0</string>
+			<key>minimumOSVersion</key>
+			<string>7.0</string>
+			<key>name</key>
+			<string>晴空农场物语</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>size</key>
+			<string>13MB</string>
+			<key>sizeText</key>
+			<string>13MB</string>
+			<key>summary</key>
+			<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+			<key>title</key>
+			<string>晴空农场物语</string>
+			<key>update</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>updateDescription</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+			<key>version</key>
+			<string>2.0.0</string>
+			<key>versionName</key>
+			<string>2.0.0</string>
+			<key>whatsNew</key>
+			<string>v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>appName</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>appSize</key>
+			<string>66MB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>41</string>
+			<key>buildVersion</key>
+			<string>41</string>
+			<key>bundleID</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleId</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleIdentifier</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>bundleid</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>category</key>
+			<string>游戏</string>
+			<key>changelog</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>desc</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>description</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>fileSize</key>
+			<string>66MB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.nhncorp.skundeadck</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>minOSVersion</key>
+			<string>13.0</string>
+			<key>minimumOSVersion</key>
+			<string>13.0</string>
+			<key>name</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>size</key>
+			<string>66MB</string>
+			<key>sizeText</key>
+			<string>66MB</string>
+			<key>summary</key>
+			<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+			<key>title</key>
+			<string>亡灵杀手：夏侯惇</string>
+			<key>update</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>updateDescription</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+			<key>version</key>
+			<string>3.3.0.5</string>
+			<key>versionName</key>
+			<string>3.3.0.5</string>
+			<key>whatsNew</key>
+			<string>arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>appName</key>
+			<string>DeepSeek Harness</string>
+			<key>appSize</key>
+			<string>309KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>online.xkit.harness</string>
+			<key>bundleId</key>
+			<string>online.xkit.harness</string>
+			<key>bundleIdentifier</key>
+			<string>online.xkit.harness</string>
+			<key>bundleid</key>
+			<string>online.xkit.harness</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>desc</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>description</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>fileSize</key>
+			<string>309KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>identifier</key>
+			<string>online.xkit.harness</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>minOSVersion</key>
+			<string>17.0</string>
+			<key>minimumOSVersion</key>
+			<string>17.0</string>
+			<key>name</key>
+			<string>DeepSeek Harness</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>size</key>
+			<string>309KB</string>
+			<key>sizeText</key>
+			<string>309KB</string>
+			<key>summary</key>
+			<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+			<key>title</key>
+			<string>DeepSeek Harness</string>
+			<key>update</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>updateDescription</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+			<key>version</key>
+			<string>0.2.0</string>
+			<key>versionName</key>
+			<string>0.2.0</string>
+			<key>whatsNew</key>
+			<string>v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。</string>
+		</dict>
+		<dict>
+			<key>appIcon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>appName</key>
+			<string>AstrBot 控制台</string>
+			<key>appSize</key>
+			<string>126KB</string>
+			<key>appUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>author</key>
+			<string>GM888888456</string>
+			<key>build</key>
+			<string>8</string>
+			<key>buildVersion</key>
+			<string>8</string>
+			<key>bundleID</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleId</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleIdentifier</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>bundleid</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>category</key>
+			<string>工具</string>
+			<key>changelog</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>desc</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>description</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>downloadURL</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>downloadUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>fileSize</key>
+			<string>126KB</string>
+			<key>ghProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubProxyUrl</key>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>githubUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>iconURL</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+			<key>identifier</key>
+			<string>com.shaobo.astrbotconsole</string>
+			<key>installUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>ipa</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>ipaUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>minOSVersion</key>
+			<string>17.0</string>
+			<key>minimumOSVersion</key>
+			<string>17.0</string>
+			<key>name</key>
+			<string>AstrBot 控制台</string>
+			<key>packageUrl</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>publisher</key>
+			<string>GM888888456</string>
+			<key>releaseNotes</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>size</key>
+			<string>126KB</string>
+			<key>sizeText</key>
+			<string>126KB</string>
+			<key>summary</key>
+			<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+			<key>title</key>
+			<string>AstrBot 控制台</string>
+			<key>update</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>updateDescription</key>
+			<string>v0.1.0：源内首个版本。</string>
+			<key>url</key>
+			<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+			<key>version</key>
+			<string>0.1.0</string>
+			<key>versionName</key>
+			<string>0.1.0</string>
+			<key>whatsNew</key>
+			<string>v0.1.0：源内首个版本。</string>
+		</dict>
+	</array>
+	<key>name</key>
+	<string>GM888888456 游戏源</string>
+	<key>title</key>
+	<string>GM888888456 游戏源</string>
+	<key>updateDate</key>
+	<string>2026-12-13</string>
+</dict>
+</plist>

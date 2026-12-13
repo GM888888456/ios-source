@@ -16,31 +16,31 @@ GH_PROXY = "https://gh-proxy.com/"
 # （只保留当前 build 信息），不累积追加历史。
 # A? 编号映射（用户定）：build16=A1，build17-cave=A2，build18=A3；name 体现当前编号
 # （如「遗弃之地 1.16 A4」），version/build 字段同步 CFBundleShortVersionString/CFBundleVersion。
-# 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4。
+# 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5。
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A4",
+        "name": "遗弃之地 1.16 A5",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "19",                # CFBundleVersion（bump 18→19，KSCrash __bss 重叠修复；A? 映射 b16=A1/b17-cave=A2/b18=A3/b19=A4；b18/A3 superseded）
+        "build": "20",                # CFBundleVersion（build20：cave SP修复；A? 映射 b19=A4/b20=A5；b19/A4 superseded）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
-        "desc": ("遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss "
-                 "空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→"
-                 "strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；"
-                 "连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；"
-                 "未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；"
-                 "CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa",
+        "desc": ("遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，"
+                 "修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；"
+                 "build20 第一次完整放行 cave UI 流程，解锁私服登录界面；"
+                 "连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；"
+                 "未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；"
+                 "CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa",
         "size": "36MB",
-        "size_bytes": 37704509,
-        "changelog": ("build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString "
-                      "结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) "
-                      "二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；"
-                      "修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；"
-                      "sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；"
-                      "CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37704495,
+        "changelog": ("build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，"
+                      "修 build13-19 SP 高32位零扩展；"
+                      "build20 第一次完整放行 cave UI 流程，解锁私服登录界面；"
+                      "未签名包需重签安装；"
+                      "sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；"
+                      "CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
