@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "10",                # CFBundleVersion（bump 9→10，修 build9 登录 UI 崩溃）
+        "build": "11",                # CFBundleVersion（bump 10→11，修 build10 字符串崩溃 + block movk 潜伏 bug）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -42,12 +42,15 @@ APPS = [
                  "取消→匿名身份防卡死）；"
                  "build 10 修复 build9 登录 UI 真机崩溃（.ips：cave 取 NSCF 类双重解引用到 metaclass→"
                  "+[__NSCFConstantString stringWithUTF8String:] unrecognized selector→SIGABRT；"
-                 "改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正。"
+                 "改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正；"
+                 "build 11 修 build10 崩溃（.ips：stringWithUTF8String: 内部 allocWithZone: unrecognized）——"
+                 "字符串构造改 CFStringCreateWithCString（纯 C 调用免 ObjC 派发）+ 修 block movk 移位潜伏 bug"
+                 "（b9/b10 flags/invoke 写坏，点按钮即崩）。"
                  "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b10/yqzd_pvt_v1.0.16_b10.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b10/yqzd_pvt_v1.0.16_b10.ipa",
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b11/yqzd_pvt_v1.0.16_b11.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b11/yqzd_pvt_v1.0.16_b11.ipa",
         "size": "36MB",
-        "size_bytes": 37787980,
+        "size_bytes": 37788055,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
