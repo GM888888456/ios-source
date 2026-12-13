@@ -3,14 +3,14 @@
     "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
     "apps": [
         {
-            "name": "遗弃之地 1.16 A5",
+            "name": "遗弃之地 1.16 A6",
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
             "versionDescription": "build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，修 build13-19 SP 高32位零扩展；build20 第一次完整放行 cave UI 流程，解锁私服登录界面；未签名包需重签安装；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa",
             "minIos": "13.0",
             "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa",
             "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa"
@@ -71,7 +71,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 1.16 A5 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 1.16 A6 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]

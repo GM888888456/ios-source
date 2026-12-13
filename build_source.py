@@ -16,25 +16,25 @@ GH_PROXY = "https://gh-proxy.com/"
 # （只保留当前 build 信息），不累积追加历史。
 # A? 编号映射（用户定）：build16=A1，build17-cave=A2，build18=A3；name 体现当前编号
 # （如「遗弃之地 1.16 A4」），version/build 字段同步 CFBundleShortVersionString/CFBundleVersion。
-# 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5。
+# 当前映射：build16=A1，build17-cave=A2，build18=A3（superseded），build19=A4（superseded），build20=A5（superseded），build21=A6。
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A5",
+        "name": "遗弃之地 1.16 A6",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "20",                # CFBundleVersion（build20：cave SP修复；A? 映射 b19=A4/b20=A5；b19/A4 superseded）
+        "build": "21",                # CFBundleVersion（build21：登录崩溃修复+中文UI；A? 映射 b20=A5/b21=A6；b20/A5 superseded）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
-        "desc": ("遗弃之地 1.16 A5（build20）：cave SP 修复——4处 cave 尾声 add wsp(32位 sf=0)→add sp(64位 sf=1)，"
-                 "修 build13-19 SP 高32位零扩展→SP 破坏→EXC_BAD_ACCESS；"
-                 "build20 第一次完整放行 cave UI 流程，解锁私服登录界面；"
+        "desc": ("遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），"
+                 "cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；"
+                 "build21 修复点击登录崩溃，实现真实登录流程；"
                  "连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；"
-                 "未签名包，安装前需重签；sha256 8117992b0b52f3083b85877d6e33cb7fd92d55213810006c035a77f56ca0d830；"
-                 "CFBundleVersion=20；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b20/yqzd_pvt_v1.0.16_b20.ipa",
+                 "未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；"
+                 "CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa",
         "size": "36MB",
-        "size_bytes": 37704495,
+        "size_bytes": 37704570,
         "changelog": ("build20（遗弃之地 1.16 A5，2026-12-13）：cave SP 修复——4处尾声 add wsp→add sp，"
                       "修 build13-19 SP 高32位零扩展；"
                       "build20 第一次完整放行 cave UI 流程，解锁私服登录界面；"
