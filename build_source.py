@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A11",
+        "name": "遗弃之地 1.16 A12",
         "version": "1.0.16",
-        "build": "26",
+        "build": "27",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；"
+        "desc": ("遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；"
                  "自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
-                 "sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa",
+                 "sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa",
         "size": "36MB",
-        "size_bytes": 37696966,
-        "changelog": ("build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，"
-                      "cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；"
-                      "未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37697101,
+        "changelog": ("build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）"
+                      "+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；"
+                      "未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",

@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>26</string>
+			<string>27</string>
 			<key>buildVersion</key>
-			<string>26</string>
+			<string>27</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>update</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -461,17 +461,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>26</string>
+			<string>27</string>
 			<key>buildVersion</key>
-			<string>26</string>
+			<string>27</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -483,23 +483,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -509,43 +509,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A11（build26）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A11</string>
+			<string>遗弃之地 1.16 A12</string>
 			<key>update</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b26/yqzd_pvt_v1.0.16_b26.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build26（遗弃之地 1.16 A11，2026-12-13）：根治 0x1f8cd68——dictionaryWithObjects 要 C 数组(const id[])，cave 包 NSArray 再传致 SMObjNil 读坏字段，改直接传 C 数组；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 6d5d54dc3861ceb3ae6ac492fffd72458542b4758fcde281d1671fa81c5a2267；CFBundleVersion=26；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
