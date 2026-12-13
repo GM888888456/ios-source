@@ -12,94 +12,31 @@ PAGES_BASE = "https://gm888888456.github.io/ios-source"
 # 国内下载加速代理（实测 gh-proxy.com 200+字节一致）；github 字段保留原始直链作别名
 GH_PROXY = "https://gh-proxy.com/"
 
+# 更新约定（用户定 2026-12-13）：每次新 build，desc/changelog 删掉旧的、输入新的
+# （只保留当前 build 信息），不累积追加历史。
+# A? 编号映射（用户定）：build16=A1，build17-cave=A2，build18=A3；name 体现当前编号
+# （如「遗弃之地 1.16 A3」），version/build 字段同步 CFBundleShortVersionString/CFBundleVersion。
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地(私服版)",
+        "name": "遗弃之地 1.16 A3",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
         "build": "18",                # CFBundleVersion（bump 16→18，ASLR/Block 指针修复；build17-cave 未挂本源，发布于 yqzd-private-server）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
-        "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
-                 "全功能+账号密码登录(可绑手机/邮箱)+GM 聊天指令 /gold /item /pet /book /maxlevel /all /who，"
-                 "资源私服下发，与官方共存。需私服可达。build 2 修复连接前原生网络门弹窗"
-                 "（四层：AppSDK 28 URL 指私服/SCNetworkReachability 恒可达/HTAF manager 恒可达/JS 假在线）；"
-                 "build 3 修复 build 2 启动闪退（code-cave lr 未保存→死循环+栈破坏→写只读 __TEXT 保护故障）；"
-                 "build 4 修复 build 3 GDT 广告 SDK 闪退（+[GDTAction start]→ret 短路启动链 + "
-                 "-[GDTActionRSAHelper encrypt:]→return nil 中和 RSA 崩溃点）；"
-                 "build 5 修复 build 4 弹窗根因（第五条原生路径 0xffea10：currentNetworkStatus/"
-                 "currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；cave 强制 34 调用者恒可达）；"
-                 "build 6 修复 build 5 游戏卡死根因（客户端 JS manifest TypeError：load-manifest.js 加 v.ok 检查+"
-                 "错误 JSON 拒绝；AppSDK 3 处 http 残留官方 host 清零）；"
-                 "build 7 弹窗真根因门级击杀——弹窗门是 BTRequestManager 自己的 isReachable@0x7919c"
-                 "（build2-6 patch 的 HTAFNetworkReachabilityManager isReachable@0x82294 是另一个类）；"
-                 "P1 isReachable→恒可达 + P2 viewDidLoad 门 tbnz→b 双保险）；"
-                 "build 8 P3 源头击杀——真机 .ips 实锤弹窗=path(b) HTTP 失败链（POST /sapi/test 404→"
-                 "getCryptParams 3s 超时→计数器≥4→showNoNetworkAlert）；P3 showNoNetworkAlert IMP 0x790a8 "
-                 "首指令→ret（弹窗永不创建，exit 崩溃路径变死代码）；"
-                 "build 9 私服登录 UI——官方 HSDK 登录界面（HTMainLoginVC，微信/Apple 按钮私服环境点了就失败）"
-                 "门替换为私服账号+密码登录（UIAlertController：登录→私服 /ucenter-app-server 认证+进游戏；"
-                 "取消→匿名身份防卡死）；"
-                 "build 10 修复 build9 登录 UI 真机崩溃（.ips：cave 取 NSCF 类双重解引用到 metaclass→"
-                 "+[__NSCFConstantString stringWithUTF8String:] unrecognized selector→SIGABRT；"
-                 "改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正；"
-                 "build 11 修 build10 崩溃（.ips：stringWithUTF8String: 内部 allocWithZone: unrecognized）——"
-                 "字符串构造改 CFStringCreateWithCString（纯 C 调用免 ObjC 派发）+ 修 block movk 移位潜伏 bug"
-                 "（b9/b10 flags/invoke 写坏，点按钮即崩）；build 12-14 字符串崩溃修复与账号密码登录 UI 延续；"
-                 "build 16（遗弃之地 1.16 A1）：匿名登录+D1 修复 WS close 循环断根，无 cave 无 SIGKILL，"
-                 "含 D1+C1+C2 修复；build 17-cave（build16 崩溃修复，发布于 yqzd-private-server，未挂本源，"
-                 "已被 build 18 取代）；build 18（2026-12-13）：修 build17 _Block_copy 崩溃——cave handler "
-                 "block descriptor/invoke 指针硬编码绝对地址（MOVZ/MOVK 静态 VM address，未考虑 ASLR slide，"
-                 "163409.ips 实锤），改 ADRP+ADD PC-relative（slide-safe），AppSDK diff 恰 32 字节（4 slot），"
-                 "UUID 不变。"
-                 "arm64，iOS 13+；build 18 未签名包，安装前需重签"
-                 "（全能签/轻松签本地签名即可，见 release RESIGN-GUIDE）。"),
+        "desc": ("遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），"
+                 "修 build17 _Block_copy 崩溃（163409.ips 实锤）；"
+                 "连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；"
+                 "未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；"
+                 "CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa",
         "size": "36MB",
         "size_bytes": 37704495,
-        "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
-                      "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
-                      "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
-                      "保留 build 3 cave x30 修复与 build 2 四层弹窗修复（28 URL 指私服/SCNetworkReachability 恒可达/"
-                      "HTAF 恒可达/JS 假在线）；build 5 修弹窗根因：第五条原生路径 0xffea10"
-                      "（currentNetworkStatus/currentReachabilityStatus 取 reachability flags，w0==0→不可达→弹窗；"
-                      "trampoline br x16→cave 强制 w0=1+flags=2，34 调用者恒可达，cave stp x29,x30 栈平衡）；"
-                      "build 6 修游戏卡死根因（client JS manifest TypeError：hortor/load-manifest.js 加 v.ok 检查+"
-                      "错误 JSON/非预期结构拒绝；main.js delegate 加 bundleVers 守卫；AppSDK 3 处 http:// 残留官方 "
-                      "host 清零，现 AppSDK hortorgames URL 残留=0）；服务器侧配套 manifest 路由 404→200 "
-                      '{"bundleVers":{}}（已装 build5 不重装也生效）+ 全量访问日志 + push_message/gmv2 路由；'
-                      "build 7 弹窗门级击杀：真根因=BTRequestManager isReachable@0x7919c"
-                      "（HTBaseViewController viewDidLoad 门；build2-6 一直 patch 的是 HTAFNetworkReachabilityManager "
-                      "isReachable@0x82294 另一个类，故五版仍弹）；P1 isReachable@0x7919c→mov w0,#1;ret"
-                      "（覆盖 viewDidLoad/readPlist/upload 三门）+ P2 viewDidLoad 门 0x3d420 tbnz→b"
-                      "（无条件跳过弹窗）；path(b) 已排除（真机会话私服日志零 BTRequestManager 流量）；"
-                      "build 8 P3 源头击杀：真机 .ips 实锤弹窗=path(b) HTTP 失败链"
-                      "（POST /sapi/test 404→getCryptParams/tryGetCryt 3s 超时→计数器≥4→performSelector "
-                      "showNoNetworkAlert；确定按钮 handler=exit 期间 C++ 析构 PAC 失败崩溃）；"
-                      "P3 showNoNetworkAlert IMP 0x790a8 首指令→ret（两触发点共用入口，弹窗永不创建）；"
-                      "保留 b7 P1/P2；服务器平台代理回源非 200→通用成功兜底；"
-                      "build 9 私服登录 UI：官方 HSDK 登录界面（HTMainLoginVC 微信/Apple，私服环境点了就失败）"
-                      "唯一显示门 -[HTLoginUtils pushLoginVCisOutOPen:withHandler:] 0x5e5e8 首指令→b cave，"
-                      "cave 构建 UIAlertController 私服登录（标题「遗弃之地-私服登录」+账号/密码输入框+登录/取消）；"
-                      "登录→GET 私服 /ucenter-app-server/v1/account/login?accountNum=&password=（yqzd-auth token 信封）"
-                      "+原生桥 sendMessage(\"user-visitorlogin\", meta.errCode=0)→JS weakLogin resolve→进游戏；"
-                      "取消→匿名身份（pvt_fake_user）防卡死；官方登录界面永不显示；build6/7/8 patch 全保持。"
-                      "build 10 修 build9 真机崩溃：.ips 实锤 +[__NSCFConstantString stringWithUTF8String:] "
-                      "unrecognized selector sent to class（cave 取 NSCF 类双重解引用→metaclass→"
-                      "root-metaclass 链无此方法）；修复=单次解引用（类对象→metaclass 超类链达 "
-                      "M(NSString) 命中）+ login fmtClass 加载槽位修正（[sp+0x40]→[sp+0x08]）；"
-                      "私服登录 UI 功能不变；build 11-14 字符串崩溃修复与账号密码登录 UI 延续；"
-                      "build 16（遗弃之地 1.16 A1，2026-12-13）：匿名登录+D1 修复 WS close 循环断根，"
-                      "无 cave 无 SIGKILL，含 D1+C1+C2 修复；未签名包需重签安装。"
-                      "build 17-cave（build16 崩溃修复，发布于 yqzd-private-server，未挂本源）与 build 16 "
-                      "均已被 build 18 取代（superseded）；"
-                      "build 18（2026-12-13）：修 build17 _Block_copy 崩溃——cave handler 的 block "
-                      "descriptor/invoke 指针硬编码绝对地址（MOVZ/MOVK 静态 VM address，未考虑 ASLR slide，"
-                      "163409.ips 实锤：x8=0x15CB970 静态 descriptor 未 slide，AppSDK slide=0x104AEC000），"
-                      "改 ADRP+ADD PC-relative（slide-safe）；AppSDK diff 恰 32 字节（4 slot），UUID 不变；"
-                      "build16 匿名登录+D1 等全部前序修复保持；未签名包需重签安装。"
-                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=18，后续更新递增。"),
+        "changelog": ("build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD "
+                      "PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；"
+                      "未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；"
+                      "CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
