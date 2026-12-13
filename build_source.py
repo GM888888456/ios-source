@@ -17,7 +17,7 @@ APPS = [
     {
         "name": "遗弃之地(私服版)",
         "version": "1.0.16",          # CFBundleShortVersionString（mod 专用；CFBundleVersion=1，后续私服版更新递增）
-        "build": "14",                # CFBundleVersion（bump 13→14，账号密码登录 UI；build13 SIGKILL 系资源加载期终止，非登录 cave）
+        "build": "16",                # CFBundleVersion（bump 14→16，遗弃之地 1.16 A1；build15 跳过=CI artifact 未发 release）
         "bid": "com.hortor.yqzd.pvt",  # 与官方 com.hortor.yqzd 不同号，手机可同装共存
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",  # 私服包内图标与官方版字节相同（md5 b889f862…）
         "desc": ("私服版——连 103.149.93.127:8443 私服（Node.js，结算/抽卡/商店全在私服算），"
@@ -45,12 +45,15 @@ APPS = [
                  "改单次解引用=类对象，metaclass 链达 NSString 命中）+ login fmtClass 槽位修正；"
                  "build 11 修 build10 崩溃（.ips：stringWithUTF8String: 内部 allocWithZone: unrecognized）——"
                  "字符串构造改 CFStringCreateWithCString（纯 C 调用免 ObjC 派发）+ 修 block movk 移位潜伏 bug"
-                 "（b9/b10 flags/invoke 写坏，点按钮即崩）。"
-                 "arm64，iOS 13+，ldid 重签，全能签/轻松签签名后即可安装。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b14/yqzd_pvt_v1.0.16_b14.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b14/yqzd_pvt_v1.0.16_b14.ipa",
+                 "（b9/b10 flags/invoke 写坏，点按钮即崩）；build 12-14 字符串崩溃修复与账号密码登录 UI 延续；"
+                 "build 16（遗弃之地 1.16 A1）：匿名登录+D1 修复 WS close 循环断根，无 cave 无 SIGKILL，"
+                 "含 D1+C1+C2 修复。"
+                 "arm64，iOS 13+；build 16 未签名包，安装前需重签"
+                 "（全能签/轻松签本地签名即可，见 release RESIGN-GUIDE）。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b16/yqzd_pvt_v1.0.16_b16.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b16/yqzd_pvt_v1.0.16_b16.ipa",
         "size": "36MB",
-        "size_bytes": 37788015,
+        "size_bytes": 37762733,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
@@ -82,7 +85,10 @@ APPS = [
                       "unrecognized selector sent to class（cave 取 NSCF 类双重解引用→metaclass→"
                       "root-metaclass 链无此方法）；修复=单次解引用（类对象→metaclass 超类链达 "
                       "M(NSString) 命中）+ login fmtClass 加载槽位修正（[sp+0x40]→[sp+0x08]）；"
-                      "私服登录 UI 功能不变。取代离线版 v7（用户定替换不并存）。CFBundleVersion=10，后续更新递增。"),
+                      "私服登录 UI 功能不变；build 11-14 字符串崩溃修复与账号密码登录 UI 延续；"
+                      "build 16（遗弃之地 1.16 A1，2026-12-13）：匿名登录+D1 修复 WS close 循环断根，"
+                      "无 cave 无 SIGKILL，含 D1+C1+C2 修复；未签名包需重签安装。"
+                      "取代离线版 v7（用户定替换不并存）。CFBundleVersion=16，后续更新递增。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
@@ -132,25 +138,6 @@ APPS = [
         "min_os": "13.0",
     },
     # ================= 分类：工具 =================
-    {
-        "name": "Ksign（轻松签系签名工具）",
-        "version": "1.6",
-        "build": "1",
-        "bid": "nya.asami.ksign",
-        "icon": "",
-        "desc": ("Ksign：Esign（轻松签）系清洁版签名工具，导入 ipa→证书签名→安装；"
-                 "minOS 16.0，arm64，iOS 27 可装可跑。"),
-        "ipa": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
-        "proxy": GH_PROXY + "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa",
-        "mirror": "http://103.149.93.127:8090/Ksign-1.6.ipa",
-        "size": "16010KB",
-        "size_bytes": 16010,
-        "changelog": "v1.6：源内新增（轻松签系签名工具本体）。",
-        "author": "Nyasami",
-        "category": "工具",
-        "min_os": "16.0",
-    },
-
     {
         "name": "DeepSeek Harness",
         "version": "0.2.0",          # CFBundleShortVersionString

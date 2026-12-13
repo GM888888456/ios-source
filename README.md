@@ -30,13 +30,13 @@ https://gm888888456.github.io/ios-source/source.json
 
 | 应用 | 版本 | Bundle ID | 大小 | IPA |
 |---|---|---|---|---|
-| 遗弃之地(私服版) · 游戏 | 1.0.16 (build 8) | com.hortor.yqzd.pvt | 36MB | [yqzd_pvt_v1.0.16_b8.ipa](https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b8/yqzd_pvt_v1.0.16_b8.ipa) |
+| 遗弃之地(私服版) 1.16 A1 · 游戏 | 1.0.16 (build 16 · 未签名需重签) | com.hortor.yqzd.pvt | 36MB | [yqzd_pvt_v1.0.16_b16.ipa](https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b16/yqzd_pvt_v1.0.16_b16.ipa) |
 | 晴空农场物语（简中+真横屏 v8）· 游戏 | 2.0.0 (build 8) | com.kairosoft.gm103E | 13MB | [PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa](https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa) |
 | 亡灵杀手：夏侯惇（arm64 移植）· 游戏 | 3.3.0.5 | com.nhncorp.skundeadck | 66MB | [UndeadSlayer_ios_port.ipa](https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa) |
 | DeepSeek Harness（复刻版）· 工具 | 0.2.0 | online.xkit.harness | 310KB | [DeepSeek-Harness.ipa](https://github.com/GM888888456/DeepSeek-Harness/releases/download/ipa-build-9/DeepSeek-Harness.ipa) |
 | Astrbot iOS · 工具 | 0.1.0 | com.shaobo.astrbotconsole | 126KB | [Astrbot-iOS.ipa](https://github.com/GM888888456/Astrbot-iOS/releases/download/ipa-20261212-1441/Astrbot-iOS.ipa) |
 
-> 遗弃之地(私服版) v1.0.16：瘦客户端连 103.149.93.127:8443 私服（结算/抽卡/商店全在私服算）+全功能+账号密码登录+GM 聊天指令；资源私服下发，与官方共存（bid 不同号）；需私服可达。取代离线版 v7（用户定替换不并存）。build 2 修复 build 1 的连接前网络门弹窗（四层）；build 3 修复 build 2 启动闪退（code-cave lr 未保存→栈破坏+写只读段）；build 4 修复 build 3 GDT 广告 SDK 闪退（启动链短路+RSA 中和）；build 5 修复弹窗根因（第五条原生路径 0xffea10，34 调用者恒可达）；build 6 修复游戏卡死根因（client JS manifest TypeError + AppSDK http 残留清零）；build 7 弹窗门级击杀（真根因 BTRequestManager isReachable@0x7919c 双 patch）；build 8 P3 源头击杀（showNoNetworkAlert→ret，弹窗永不创建）。iOS 13+，arm64。
+> 遗弃之地(私服版) v1.0.16：瘦客户端连 103.149.93.127:8443 私服（结算/抽卡/商店全在私服算）+全功能+账号密码登录+GM 聊天指令；资源私服下发，与官方共存（bid 不同号）；需私服可达。取代离线版 v7（用户定替换不并存）。build 2 修复 build 1 的连接前网络门弹窗（四层）；build 3 修复 build 2 启动闪退（code-cave lr 未保存→栈破坏+写只读段）；build 4 修复 build 3 GDT 广告 SDK 闪退（启动链短路+RSA 中和）；build 5 修复弹窗根因（第五条原生路径 0xffea10，34 调用者恒可达）；build 6 修复游戏卡死根因（client JS manifest TypeError + AppSDK http 残留清零）；build 7 弹窗门级击杀（真根因 BTRequestManager isReachable@0x7919c 双 patch）；build 8 P3 源头击杀（showNoNetworkAlert→ret，弹窗永不创建）；build 16（遗弃之地 1.16 A1）：匿名登录+D1 修复 WS close 循环断根，无 cave 无 SIGKILL（含 D1+C1+C2 修复）；未签名包需重签安装。iOS 13+，arm64。
 > 晴空农场物语 v8：横屏对因修复（真旋转走独立配置机制 CheckScreenRotation/CONFIG_ORIENTATION；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条界面串简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。arm64，ldid 重签。
 > ⚠ 亡灵杀手：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试或等修复。官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 无法安装，不收录。
 
@@ -54,7 +54,7 @@ https://gm888888456.github.io/ios-source/source.json
 
 ## 规划清单（陆续追加）
 
-- **游戏**：遗弃之地(私服版) v1.0.16 build 8（已挂）· 晴空农场物语 v8（已挂）· 亡灵杀手（已挂，install-fail 待修）
+- **游戏**：遗弃之地(私服版) 1.16 A1 / build 16（已挂）· 晴空农场物语 v8（已挂）· 亡灵杀手（已挂，install-fail 待修）
 - **工具**：DeepSeek Harness（已挂）· AstrBot 控制台（已挂）
 
 ## 更新方式
