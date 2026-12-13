@@ -6,19 +6,19 @@
 		<key>bundleIdentifier</key>
 		<string>com.hortor.yqzd.pvt</string>
 		<key>desc</key>
-		<string>遗弃之地 1.16 A14（build29）：修点登录闪退+message乱码——pwd校验提前到SAVECREDS前+SAVECREDS栈偏移回正+message UTF-16修对；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 ecdbe55ef46ca0216d65586759d40796e1ab7a1412543a312dd0158e6c92a834；CFBundleVersion=29；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A15（build30）：定点修登录链（3处实锤bug：PVT_DONE覆盖URL格式串搬零区+参数序取NSData+PVT_SAN空串返回nil）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 b6a28b2dd1baa843b272a1c01fb0d01fb2b2018ab5fc4163d477b64dba7d5012；CFBundleVersion=30；BundleID com.hortor.yqzd.pvt。</string>
 		<key>description</key>
-		<string>遗弃之地 1.16 A14（build29）：修点登录闪退+message乱码——pwd校验提前到SAVECREDS前+SAVECREDS栈偏移回正+message UTF-16修对；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 ecdbe55ef46ca0216d65586759d40796e1ab7a1412543a312dd0158e6c92a834；CFBundleVersion=29；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A15（build30）：定点修登录链（3处实锤bug：PVT_DONE覆盖URL格式串搬零区+参数序取NSData+PVT_SAN空串返回nil）；自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；sha256 b6a28b2dd1baa843b272a1c01fb0d01fb2b2018ab5fc4163d477b64dba7d5012；CFBundleVersion=30；BundleID com.hortor.yqzd.pvt。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b29/yqzd_pvt_v1.0.16_b29.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b30/yqzd_pvt_v1.0.16_b30.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b29/yqzd_pvt_v1.0.16_b29.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b30/yqzd_pvt_v1.0.16_b30.ipa</string>
 		<key>name</key>
-		<string>遗弃之地 1.16 A14</string>
+		<string>遗弃之地 1.16 A15</string>
 		<key>size</key>
 		<string>36MB</string>
 		<key>version</key>
