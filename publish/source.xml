@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>21</string>
+			<string>23</string>
 			<key>buildVersion</key>
-			<string>21</string>
+			<string>23</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>update</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -461,17 +461,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>21</string>
+			<string>23</string>
 			<key>buildVersion</key>
-			<string>21</string>
+			<string>23</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -483,23 +483,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -509,43 +509,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A6（build21）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 使用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；build21 修复点击登录崩溃，实现真实登录流程；连 103.149.93.127:8443 私服：全功能+账号密码登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A8（build23）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据，有凭据直接登录跳过 UI，登录后自动保存；pvt_login_invoke ucenter GET + pvt_send 全链路；基于 build22（中文 UI + 登录框显示修复）。连 103.149.93.127:8443 私服，与官方共存，需私服可达；未签名包，安装前需重签；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A6</string>
+			<string>遗弃之地 1.16 A8</string>
 			<key>update</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b21/yqzd_pvt_v1.0.16_b21.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b23/yqzd_pvt_v1.0.16_b23.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build21（遗弃之地 1.16 A6，2026-12-13）：登录崩溃修复+中文 UI——pvt_login_invoke NSString allocWithZone 崩溃修复（fmtClass 用 __NSCFString→NSString 类直接加载），cave UI 全中文化（遗弃之地、登录、账号、密码、取消）；未签名包需重签安装；sha256 acf2cc4a5a82fd13306cc6969898a0936acec73448ba17b183c6162c74c9a0cc；CFBundleVersion=21；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build23（遗弃之地 1.16 A8，2026-12-13）：自动登录 + 注册登录全链路——NSUserDefaults 存凭据自动登录（有凭据跳过 UI），登录后保存；pvt_login_invoke ucenter GET + pvt_send 全链路修复；基于 build22 中文 UI；未签名包需重签安装；sha256 9b96c3024eded5520eb85d1c839cfc2e0b928b08050721e054b5b2e00cad298b；CFBundleVersion=23；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
