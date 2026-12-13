@@ -50,7 +50,7 @@ APPS = [
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b13/yqzd_pvt_v1.0.16_b13.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b13/yqzd_pvt_v1.0.16_b13.ipa",
         "size": "36MB",
-        "size_bytes": 37787972,
+        "size_bytes": 37788014,
         "changelog": ("v1.0.16 build 4（2026-12-13）：修复 build 3 GDT 广点通广告 SDK 启动闪退"
                       "（.ips：-[GDTActionRSAHelper encrypt:] 无效 secretKey 调 SecKeyGetBlockSize raise NSException "
                       "未捕获 abort；patch +[GDTAction start]→ret 短路启动链 + encrypt:→return nil 中和崩溃点）；"
