@@ -20,20 +20,20 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A17",
+        "name": "遗弃之地 1.16 A18",
         "version": "1.0.16",
-        "build": "32",
+        "build": "33",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A17（build32）：诊断修复（DIAG NSLog stub 0xFFE878 _CMTimeMake→0xFFED10 _NSLog），Console 搜 B31 看崩溃前最后一步；tf0根因+自动登录+中文UI；"
-                 "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
-                 "sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b32/yqzd_pvt_v1.0.16_b32.ipa",
+        "desc": ("遗弃之地 1.16 A18（build33 · 私服版）：服务端阶段标记（cave 每步 GET /debug/boot?stage=b33-*，读 server.log 看最后一步）；cave 账号密码登录+私服；"
+                 "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；"
+                 "sha256 52132c5cd95086291976dc97fa5a75e46c21d9b67e487143b7bedd648a341cb0；CFBundleVersion=33；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b33/yqzd_pvt_v1.0.16_b33.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b33/yqzd_pvt_v1.0.16_b33.ipa",
         "size": "36MB",
-        "size_bytes": 37698300,
-        "changelog": ("build32（遗弃之地 1.16 A17，2026-12-14）：诊断修复（DIAG NSLog stub 0xFFE878→0xFFED10，Console 搜 B31 看崩溃前最后一步）；tf0根因+自动登录+中文UI；"
-                      "未签名包需重签安装；sha256 72449bde094c290a0234890defcef738df90c9b934641d08fe9c554c009e82cf；CFBundleVersion=32；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698487,
+        "changelog": ("build33（遗弃之地 1.16 A18，2026-12-14）：服务端阶段标记（cave 每步 fire-and-forget GET /debug/boot?stage=b33-*，lead 读 server.log 看崩溃前最后一步）；"
+                      "cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 52132c5cd95086291976dc97fa5a75e46c21d9b67e487143b7bedd648a341cb0；CFBundleVersion=33；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
