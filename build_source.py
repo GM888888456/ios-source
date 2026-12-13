@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A12",
+        "name": "遗弃之地 1.16 A13",
         "version": "1.0.16",
-        "build": "27",
+        "build": "28",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A12（build27）：修 URL 值错（去 KVC textFields，建框存指针）+ 0xcbe6d4 崩溃（pvt_send receiver NOP）+ 注册文案（手机号或英文数字注册）；"
+        "desc": ("遗弃之地 1.16 A13（build28）：根治登录崩溃+卡100%——TFHELPER retain textFields+PVT_SAN 校验+SAVECREDS 偏移修正+PVT_DONE 真 completionHandler（token 真投递）+pvt_send x5=0；"
                  "自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
-                 "sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b27/yqzd_pvt_v1.0.16_b27.ipa",
+                 "sha256 f5820249812c1cb49ecf0c942bd724f46c9bc0340b08bc4763d15438b09fcd5a；CFBundleVersion=28；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b28/yqzd_pvt_v1.0.16_b28.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b28/yqzd_pvt_v1.0.16_b28.ipa",
         "size": "36MB",
-        "size_bytes": 37697101,
-        "changelog": ("build27（遗弃之地 1.16 A12，2026-12-13）：修 URL 值错（去 KVC textFields，建框存指针 TFHELPER）+ 0xcbe6d4 崩溃（pvt_send receiver NOP 恒 HTSDKProcessor）"
-                      "+ 注册文案（手机号或英文数字注册 · 私服认证，账号 placeholder 手机号/账号）；自动登录+注册链路+中文UI；"
-                      "未签名包需重签安装；sha256 18b31df29c9f5656f32ca0cb1d6a31aed8d5fc7b5ae11ac8c686ff0a94267561；CFBundleVersion=27；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37697163,
+        "changelog": ("build28（遗弃之地 1.16 A13，2026-12-13）：根治登录崩溃+卡100%——URL值错（SAVECREDS取错栈槽+TFHELPER裸指针没retain）、崩溃（stringWithFormat %@死对象）、"
+                      "卡100%（ucenter completionHandler只ret响应被丢弃→token不进客户端）；修：TFHELPER retain+PVT_SAN校验+SAVECREDS偏移+PVT_DONE真completionHandler+pvt_send x5=0；"
+                      "未签名包需重签安装；sha256 f5820249812c1cb49ecf0c942bd724f46c9bc0340b08bc4763d15438b09fcd5a；CFBundleVersion=28；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
