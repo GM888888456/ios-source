@@ -20,20 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A15",
+        "name": "遗弃之地 1.16 A16",
         "version": "1.0.16",
-        "build": "30",
+        "build": "31",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A15（build30）：定点修登录链（3处实锤bug：PVT_DONE覆盖URL格式串搬零区+参数序取NSData+PVT_SAN空串返回nil）；"
+        "desc": ("遗弃之地 1.16 A16（build31）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]崩→凭据没存→自动登录失效；修tf0=框1/tf1=框2）+原生诊断（DIAG 11日志点NSLog）+SAVECREDS nil防护；"
                  "自动登录+注册链路+中文UI；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；"
-                 "sha256 b6a28b2dd1baa843b272a1c01fb0d01fb2b2018ab5fc4163d477b64dba7d5012；CFBundleVersion=30；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b30/yqzd_pvt_v1.0.16_b30.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b30/yqzd_pvt_v1.0.16_b30.ipa",
+                 "sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b31/yqzd_pvt_v1.0.16_b31.ipa",
         "size": "36MB",
-        "size_bytes": 37697364,
-        "changelog": ("build30（遗弃之地 1.16 A15，2026-12-14）：定点修登录链——PVT_DONE覆盖URL格式串搬零区0xCBEB94+参数序mov x19,x1取NSData+PVT_SAN空串isa=0返回nil；"
-                      "自动登录+注册链路+中文UI；未签名包需重签安装；sha256 b6a28b2dd1baa843b272a1c01fb0d01fb2b2018ab5fc4163d477b64dba7d5012；CFBundleVersion=30；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698317,
+        "changelog": ("build31（遗弃之地 1.16 A16，2026-12-14）：tf0根因修复（TFHELPER tf0=alert本身→[tf0 text]=[UIAlertController text] unrecognized→崩在GET前→凭据没存→自动登录失效；修tf0=框1/tf1=框2）"
+                      "+原生诊断（DIAG 11日志点NSLog，Console搜B31看最后一步）+SAVECREDS nil防护；自动登录+注册链路+中文UI；"
+                      "未签名包需重签安装；sha256 c41579b58cea75e6f1c67962068c8bf6f527d0387886eaefcad7a7f3cb0c4320；CFBundleVersion=31；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
