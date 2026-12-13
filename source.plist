@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>18</string>
+			<string>19</string>
 			<key>buildVersion</key>
-			<string>18</string>
+			<string>19</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>update</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -461,17 +461,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>18</string>
+			<string>19</string>
 			<key>buildVersion</key>
-			<string>18</string>
+			<string>19</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -483,23 +483,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -509,43 +509,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A3（build18）：ASLR/Block 指针修复（ADRP+ADD PC-relative），修 build17 _Block_copy 崩溃（163409.ips 实锤）；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A4（build19）：KSCrash __bss 重叠修复——cave CFString 结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动），修 build16/17/18 _g_userInfoJSON 写脏 0xd→strlen(0xd) 二次崩溃掩盖原始崩溃；修后若再崩新 .ips 含完整原始崩溃；连 103.149.93.127:8443 私服：全功能+匿名登录+GM 聊天指令，与官方共存，需私服可达；未签名包，安装前需重签；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A3</string>
+			<string>遗弃之地 1.16 A4</string>
 			<key>update</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b18/yqzd_pvt_v1.0.16_b18.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b19/yqzd_pvt_v1.0.16_b19.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build18（遗弃之地 1.16 A3，2026-12-13）：ASLR/Block 指针修复——ADRP+ADD PC-relative，修 build17 _Block_copy 崩溃（163409.ips 实锤）；未签名包需重签安装；sha256 2007d49b7da1fe487982b56a9c9ed6ed92c4e749f2b0b4b2288abccd65b356da；CFBundleVersion=18；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build19（遗弃之地 1.16 A4，2026-12-13）：KSCrash __bss 重叠修复——cave CFString 结构体与 KSCrash 全局 __bss 重叠（_g_userInfoJSON 写脏 0xd→KSCrash strlen(0xd) 二次崩溃掩盖原始崩溃）；重叠结构体搬 __bss 空闲带（10 处补丁，KSCrash 代码零改动）；修后若再崩新 .ips 含完整原始崩溃；未签名包需重签安装；sha256 1d733739e279b4505d67d5b5dacac23612834f1d342cf293db0d89734aa2ae8b；CFBundleVersion=19；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
