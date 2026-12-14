@@ -44,15 +44,18 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34：资源本地化（66 bundle 入 assets）+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+                 "修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 bfcc712663eedfad9dc4fe7058e9f50eba3a64f9f4d7a3fe28efc942a936f260；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim4/yqzd_local_v1.0.16_b34_slim4.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim4/yqzd_local_v1.0.16_b34_slim4.ipa",
-        "size": "267MB",
-        "size_bytes": 279565279,
-        "changelog": ("本地版 build34（2026-12-14）：资源本地化+删登录+删网络+聊天框本地 GM；无服务器无登录直接进游戏；与私服版共存；"
-                      "未签名包需重签安装；sha256 bfcc712663eedfad9dc4fe7058e9f50eba3a64f9f4d7a3fe28efc942a936f260；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                 "sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa",
+        "size": "271MB",
+        "size_bytes": 284375524,
+        "changelog": ("本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；"
+                      "引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；"
+                      "无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；"
+                      "sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
