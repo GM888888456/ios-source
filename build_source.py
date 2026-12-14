@@ -20,20 +20,19 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A26",
+        "name": "遗弃之地 1.16 A27",
         "version": "1.0.16",
-        "build": "41",
+        "build": "42",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A26（build41 · 私服版）：RA 还原提前到 trampoline（不依赖 x25 跨链，修 dispatch EXC_BREAKPOINT）；cave 账号密码登录+私服+服务端阶段标记；"
+        "desc": ("遗弃之地 1.16 A27（build42 · 私服版）：禁阶段标记（11 bl DIAG2→nop，修 dispatch 断言源之一）；cave 账号密码登录+私服；"
                  "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；"
-                 "sha256 be41bb277249fdec6753b287a05345d89acce8b87c744f81f212e0bc18d694d1；CFBundleVersion=41；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b41/yqzd_pvt_v1.0.16_b41.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b41/yqzd_pvt_v1.0.16_b41.ipa",
+                 "sha256 620472e95a933f4998389ca445ad1ebf5a18429a88cd18f85b0c47be763c3f8d；CFBundleVersion=42；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b42/yqzd_pvt_v1.0.16_b42.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b42/yqzd_pvt_v1.0.16_b42.ipa",
         "size": "36MB",
-        "size_bytes": 37698898,
-        "changelog": ("build41（遗弃之地 1.16 A26，2026-12-14）：RA 还原提前到 trampoline（0xCBF900 mov x30,x25 + b gate-body；gate-tail epi ret；不依赖 x25 跨链，修 dispatch EXC_BREAKPOINT）；"
-                      "cave 账号密码登录+私服+服务端阶段标记；与本地版共存；未签名包需重签安装；sha256 be41bb277249fdec6753b287a05345d89acce8b87c744f81f212e0bc18d694d1；CFBundleVersion=41；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698859,
+        "changelog": ("build42（遗弃之地 1.16 A27，2026-12-14）：禁阶段标记（11 bl DIAG2→nop）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 620472e95a933f4998389ca445ad1ebf5a18429a88cd18f85b0c47be763c3f8d；CFBundleVersion=42；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
