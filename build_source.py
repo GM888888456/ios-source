@@ -20,20 +20,20 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A20",
+        "name": "遗弃之地 1.16 A21",
         "version": "1.0.16",
-        "build": "35",
+        "build": "36",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A20（build35 · 私服版）：修 PAC 崩溃（tfhelper trampoline 砸 x0/x30→栈保存恢复）；cave 账号密码登录+私服+服务端阶段标记；"
+        "desc": ("遗弃之地 1.16 A21（build36 · 私服版）：修空 stage（MARK_CORE NUL 截断→sub x3 回指 NUL）；cave 账号密码登录+私服+服务端阶段标记；"
                  "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；"
-                 "sha256 b2f575bf9089ab5daae939c2800dfe5a4f76fc446541d46342134e69fff3a5fb；CFBundleVersion=35；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b35/yqzd_pvt_v1.0.16_b35.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b35/yqzd_pvt_v1.0.16_b35.ipa",
+                 "sha256 7dee1c6c133973488b132f6c9d8e3df6fde492c8288f31332e663a2746c443b7；CFBundleVersion=36；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b36/yqzd_pvt_v1.0.16_b36.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b36/yqzd_pvt_v1.0.16_b36.ipa",
         "size": "36MB",
-        "size_bytes": 37698527,
-        "changelog": ("build35（遗弃之地 1.16 A20，2026-12-14）：修 PAC 崩溃（tfhelper trampoline 砸 x0/x30→栈保存/恢复 x0+x30）；"
-                      "cave 账号密码登录+私服+服务端阶段标记；与本地版共存；未签名包需重签安装；sha256 b2f575bf9089ab5daae939c2800dfe5a4f76fc446541d46342134e69fff3a5fb；CFBundleVersion=35；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698534,
+        "changelog": ("build36（遗弃之地 1.16 A21，2026-12-14）：修空 stage（MARK_CORE 纯 C 拷贝 NUL 截断→插 sub x3,x3,#1 回指 NUL，stage 非空）；"
+                      "cave 账号密码登录+私服+服务端阶段标记；与本地版共存；未签名包需重签安装；sha256 7dee1c6c133973488b132f6c9d8e3df6fde492c8288f31332e663a2746c443b7；CFBundleVersion=36；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
