@@ -46,13 +46,13 @@ APPS = [
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
         "desc": ("遗弃之地 本地版（单机）build34：资源本地化（66 bundle 入 assets）+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 878b32bee8ab37213a79560c06a3b6545417f6f71b56c48d6124062b8aed4b90；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim3b/yqzd_local_v1.0.16_b34_slim3.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim3b/yqzd_local_v1.0.16_b34_slim3.ipa",
+                 "sha256 bfcc712663eedfad9dc4fe7058e9f50eba3a64f9f4d7a3fe28efc942a936f260；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim4/yqzd_local_v1.0.16_b34_slim4.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim4/yqzd_local_v1.0.16_b34_slim4.ipa",
         "size": "267MB",
         "size_bytes": 279565279,
         "changelog": ("本地版 build34（2026-12-14）：资源本地化+删登录+删网络+聊天框本地 GM；无服务器无登录直接进游戏；与私服版共存；"
-                      "未签名包需重签安装；sha256 878b32bee8ab37213a79560c06a3b6545417f6f71b56c48d6124062b8aed4b90；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                      "未签名包需重签安装；sha256 bfcc712663eedfad9dc4fe7058e9f50eba3a64f9f4d7a3fe28efc942a936f260；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
