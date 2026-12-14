@@ -20,20 +20,20 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A29",
+        "name": "遗弃之地 1.16 A30",
         "version": "1.0.16",
-        "build": "44",
+        "build": "45",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；"
+        "desc": ("遗弃之地 1.16 A30（build45 · 私服版）：修 MANAGER priority 根因——SMURLSessionManager 主队列派发改用真 _dispatch_async（去 Cannot raise oneself to manager）；cave 账号密码登录+私服；"
                  "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；"
-                 "sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa",
+                 "sha256 b9a04238f1c2adb4e60b72c3ed637a34d8aa6d70a16e8e46f8cfc3cc3201af53；CFBundleVersion=45；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b45/yqzd_pvt_v1.0.16_b45.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b45/yqzd_pvt_v1.0.16_b45.ipa",
         "size": "36MB",
-        "size_bytes": 37699068,
-        "changelog": ("build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；"
-                      "未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37699069,
+        "changelog": ("build45（遗弃之地 1.16 A30，2026-12-14）：修 MANAGER priority 根因（SMURLSessionManager 主队列派发改真 _dispatch_async）；cave 账号密码登录+私服；与本地版共存；"
+                      "未签名包需重签安装；sha256 b9a04238f1c2adb4e60b72c3ed637a34d8aa6d70a16e8e46f8cfc3cc3201af53；CFBundleVersion=45；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
