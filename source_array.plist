@@ -28,6 +28,30 @@
 	</dict>
 	<dict>
 		<key>bundleIdentifier</key>
+		<string>com.hortor.yqzd.local</string>
+		<key>desc</key>
+		<string>遗弃之地 本地版（单机）build34：资源本地化（66 bundle 入 assets）+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 840036c1f611ae202e6c47d71e73c402eab952386538ce863902ba7d8309c4d3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+		<key>description</key>
+		<string>遗弃之地 本地版（单机）build34：资源本地化（66 bundle 入 assets）+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 840036c1f611ae202e6c47d71e73c402eab952386538ce863902ba7d8309c4d3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34/yqzd_local_v1.0.16_b34.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34/yqzd_local_v1.0.16_b34.ipa</string>
+		<key>name</key>
+		<string>遗弃之地 本地版</string>
+		<key>size</key>
+		<string>552MB</string>
+		<key>version</key>
+		<string>1.0.16</string>
+		<key>versionName</key>
+		<string>1.0.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
 		<string>com.kairosoft.gm103E</string>
 		<key>desc</key>
 		<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
