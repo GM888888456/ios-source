@@ -20,20 +20,20 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A24",
+        "name": "遗弃之地 1.16 A25",
         "version": "1.0.16",
-        "build": "39",
+        "build": "40",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A24（build39 · 私服版）：x25 携带 RA 硬断 autologin 循环（gate-tail ret 回 native RA）；cave 账号密码登录+私服+服务端阶段标记；"
+        "desc": ("遗弃之地 1.16 A25（build40 · 私服版）：guard addAction nil（cbz 跳过，不崩）；cave 账号密码登录+私服+服务端阶段标记；"
                  "连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；"
-                 "sha256 8eeee0776dcb0632e899bec606b4b76e18ac9630494eaebef1688dd80063c853；CFBundleVersion=39；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b39/yqzd_pvt_v1.0.16_b39.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b39/yqzd_pvt_v1.0.16_b39.ipa",
+                 "sha256 93634662e54baca47ccf4123a36b25463a0c313357d3d0ba94dc863fb973ed47；CFBundleVersion=40；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b40/yqzd_pvt_v1.0.16_b40.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b40/yqzd_pvt_v1.0.16_b40.ipa",
         "size": "36MB",
-        "size_bytes": 37698875,
-        "changelog": ("build39（遗弃之地 1.16 A24，2026-12-14）：x25 携带 RA 硬断 autologin 循环（gate-tramp mov x25,x30 存 RA；gate-tail epi b RA_STUB mov x30,x25;ret 回 native RA）；"
-                      "cave 账号密码登录+私服+服务端阶段标记；与本地版共存；未签名包需重签安装；sha256 8eeee0776dcb0632e899bec606b4b76e18ac9630494eaebef1688dd80063c853；CFBundleVersion=39；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37698878,
+        "changelog": ("build40（遗弃之地 1.16 A25，2026-12-14）：guard addAction nil（0xCBE41C/0xCBE444 bl GUARD cbz x24 跳过，不崩）；"
+                      "cave 账号密码登录+私服+服务端阶段标记；与本地版共存；未签名包需重签安装；sha256 93634662e54baca47ccf4123a36b25463a0c313357d3d0ba94dc863fb973ed47；CFBundleVersion=40；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
