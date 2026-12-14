@@ -100,9 +100,9 @@
 			<key>appName</key>
 			<string>遗弃之地 本地版</string>
 			<key>appSize</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -120,23 +120,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>fileSize</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -146,11 +146,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.local</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -158,31 +158,31 @@
 			<key>name</key>
 			<string>遗弃之地 本地版</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>sizeText</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -643,9 +643,9 @@
 			<key>appName</key>
 			<string>遗弃之地 本地版</string>
 			<key>appSize</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -663,23 +663,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>fileSize</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -689,11 +689,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.local</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -701,31 +701,31 @@
 			<key>name</key>
 			<string>遗弃之地 本地版</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>sizeText</key>
-			<string>271MB</string>
+			<string>272MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim5：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城（main_ui redirect 依赖容错+force 降级+补回 ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim5/yqzd_local_v1.0.16_b34_slim5.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim5（2026-12-14）：修黑屏进主城——main_ui 19 个 redirect 依赖指向被砍 bundle 致引擎 throw、MainUI 加载失败；引擎 redirect 容错+force 降级+补回 4 小 bundle（ui_wheel/ui_achieve/ui_walkin/item_dynamic_res）；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 6022fa6d9c539f475c38feb14050e06aca85bdf07395fc0a1763e2f486c4349f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
