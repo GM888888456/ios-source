@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>43</string>
+			<string>44</string>
 			<key>buildVersion</key>
-			<string>43</string>
+			<string>44</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>update</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>43</string>
+			<string>44</string>
 			<key>buildVersion</key>
-			<string>43</string>
+			<string>44</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A28（build43 · 私服版）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A29（build44 · 私服版）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0，finished 正确传入主队列异步派发）；cave 账号密码登录+私服；连 103.149.93.127:8443 私服，需私服可达；未签名包，安装前需重签；与本地版（com.hortor.yqzd.local）共存；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A28</string>
+			<string>遗弃之地 1.16 A29</string>
 			<key>update</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b43/yqzd_pvt_v1.0.16_b43.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b44/yqzd_pvt_v1.0.16_b44.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build43（遗弃之地 1.16 A28，2026-12-14）：修 BTHttpManager httpPOST 回调 dispatch（去 QoS self-raise，修 Cannot raise oneself to manager）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 dd75bb189917f06cae4610de53f6b6cdb86cc8cc140cbc14aec6c04dfcfc019c；CFBundleVersion=43；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build44（遗弃之地 1.16 A29，2026-12-14）：修 build43 BTHttpManager 回调 trampoline 寄存器 bug（ldr x1→ldr x0）；cave 账号密码登录+私服；与本地版共存；未签名包需重签安装；sha256 1e67e132c4cc08ca9e8a3069149a2260d6aaddf27148e50b2ba7dd553f624f62；CFBundleVersion=44；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
