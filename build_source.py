@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A38",
+        "name": "遗弃之地 1.16 A39",
         "version": "1.0.16",
-        "build": "53",
+        "build": "54",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A38（build53 · 私服版）：修复 T_invoke 异步返回（adr x30 钉住返回点，正确出栈）并对 finished/response/error 三捕获全量 retain/release，杜绝资源加载回调栈错位与悬垂闪退。"
-                 "账号密码登录私服；未签名，安装前需重签；与本地版共存；已通过 ARM64 Unicorn 回归，待真机验证。"
-                 "SHA-256 534e07cdeb3b7cad286016568add523547538ce3b11ddb24010cebfe96335c82；CFBundleVersion=53；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b53/yqzd_pvt_v1.0.16_b53.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b53/yqzd_pvt_v1.0.16_b53.ipa",
+        "desc": ("遗弃之地 1.16 A39（build54 · 私服版）：对照本地版逐字节还原 BTHttpManager 成功/失败回调为原生实现（成功尾调用 br x3、失败 blr x8+清理），资源加载不再经自定义 T_invoke，对齐已验证路径。"
+                 "账号密码登录私服；未签名，安装前需重签；与本地版共存；未签名包需重签。"
+                 "SHA-256 55d3184a969a6549709cdceed95f96782fda16503881b0923adb49a8fd3ef61b；CFBundleVersion=54；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b54/yqzd_pvt_v1.0.16_b54.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b54/yqzd_pvt_v1.0.16_b54.ipa",
         "size": "36MB",
-        "size_bytes": 37699115,
-        "changelog": ("build53（遗弃之地 1.16 A38）：T_invoke adr x30 修正返回 + 三捕获 retain/release，修资源加载异步回调闪退。"
-                      "ARM64 Unicorn 回归通过，真机待验证；未签名，需重签。"
-                      "SHA-256 534e07cdeb3b7cad286016568add523547538ce3b11ddb24010cebfe96335c82；CFBundleVersion=53；BundleID com.hortor.yqzd.pvt。"),
+        "size_bytes": 37699077,
+        "changelog": ("build54（遗弃之地 1.16 A39）：BTHttpManager 成功/失败回调还原为本地版原生字节，资源加载走已验证原生路径，修 logo 后闪退。"
+                      "未签名，需重签；与本地版共存。"
+                      "SHA-256 55d3184a969a6549709cdceed95f96782fda16503881b0923adb49a8fd3ef61b；CFBundleVersion=54；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
