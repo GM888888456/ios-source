@@ -20,13 +20,13 @@
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
+            "versionDescription": "本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
             "bundleId": "com.hortor.yqzd.local",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa"
         },
         {
             "name": "晴空农场物语",

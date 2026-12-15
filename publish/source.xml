@@ -102,7 +102,7 @@
 			<key>appSize</key>
 			<string>416MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -120,23 +120,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>fileSize</key>
 			<string>416MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -146,11 +146,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.local</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -158,31 +158,31 @@
 			<key>name</key>
 			<string>遗弃之地 本地版</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
 			<string>416MB</string>
 			<key>sizeText</key>
 			<string>416MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -645,7 +645,7 @@
 			<key>appSize</key>
 			<string>416MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -663,23 +663,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>fileSize</key>
 			<string>416MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -689,11 +689,11 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.local</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -701,31 +701,31 @@
 			<key>name</key>
 			<string>遗弃之地 本地版</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
 			<string>416MB</string>
 			<key>sizeText</key>
 			<string>416MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

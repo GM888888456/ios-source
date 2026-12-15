@@ -45,18 +45,19 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim10：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
                  "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
+                 "新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
+                 "sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim10.ipa",
         "size": "416MB",
-        "size_bytes": 435936299,
-        "changelog": ("本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；"
-                      "补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；"
-                      "启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；"
-                      "sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "size_bytes": 435936381,
+        "changelog": ("本地版 build34 slim10（2026-12-16）：修新手关 10101 卡在转盘引导对话——UIBattleTurnTable 直接 startTurn（绕过引导 10015），"
+                      "GuideManager.runAction 异常自动 skipGuide 兜底；沿用 slim9 的删网络依赖+补依赖资源+ fighter.base 修复；"
+                      "启动失败保留加载页并显示卡点；未签名包需重签安装；"
+                      "sha256 3396ede374c7dbe36699c8a204e01e3277127dd34acbd57670a1bd306fa30e0b；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
