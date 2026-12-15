@@ -8,19 +8,19 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A41</string>
+			<string>遗弃之地 1.16 A42</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>version</key>
@@ -155,19 +155,19 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A41</string>
+			<string>遗弃之地 1.16 A42</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>version</key>
@@ -302,19 +302,19 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A41</string>
+			<string>遗弃之地 1.16 A42</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>version</key>
@@ -451,19 +451,19 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A41（build56 · 私服版）：会话完成派发标志回退资源安全的 DETACHED(0x2)（NO_QOS 会破坏完成块上下文致资源加载闪退），enqueue_detached 堆拷贝+dispatch_async。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 83cda54a4cca7e2c391fdbe83860453a916797eda6d34e9cbdb0c38b951cedee；CFBundleVersion=56；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b56/yqzd_pvt_v1.0.16_b56.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A41</string>
+			<string>遗弃之地 1.16 A42</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>version</key>
