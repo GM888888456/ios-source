@@ -6,19 +6,19 @@
 		<key>bundleIdentifier</key>
 		<string>com.hortor.yqzd.pvt</string>
 		<key>desc</key>
-		<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
 		<key>description</key>
-		<string>遗弃之地 1.16 A42（build57 · 私服版）：修 logo 后启动闪退——完成跳板捕获 nil 裸解引用，客户端三处加 nil 守卫（会话跳板/成功/失败块），服务端清单预seed 67 项 bundleVers。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 c9afa06e579fe287098cdeefd2257b447e8ea5bd9b4661ed419ceee42c93a97f；CFBundleVersion=57；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b57/yqzd_pvt_v1.0.16_b57.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
 		<key>name</key>
-		<string>遗弃之地 1.16 A42</string>
+		<string>遗弃之地 1.16 A43</string>
 		<key>size</key>
 		<string>36MB</string>
 		<key>version</key>
