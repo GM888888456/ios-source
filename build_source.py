@@ -45,18 +45,18 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim7：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
-                 "修黑屏进主城（getNoviceState/getMaxWawe 读假角色缺失的 .stage 抛错→enter 停摆→看门狗黑屏；现 getMaxWawe 容错+假角色补 .stage）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim9：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+                 "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 3caa8fb11b54a3c764bba1510b03ab737597aa7eb50d776e86c38ef1e90a1ac2；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim7/yqzd_local_v1.0.16_b34_slim7.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim7/yqzd_local_v1.0.16_b34_slim7.ipa",
-        "size": "272MB",
-        "size_bytes": 284677838,
-        "changelog": ("本地版 build34 slim7（2026-12-15）：修 slim6 黑屏——新手路径 getNoviceState→getMaxWawe 读 w.stage.levelStage.clearId，本地假角色无 .stage → TypeError → enter 停摆 → 30s 看门狗 → 黑屏；"
-                      "getMaxWawe try/catch→0、假角色补 .stage、enter 加 [ol] 日志；引擎 E1–E4 + 5 bundle 同 slim6；"
-                      "无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；"
-                      "sha256 3caa8fb11b54a3c764bba1510b03ab737597aa7eb50d776e86c38ef1e90a1ac2；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                 "sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim9.ipa",
+        "size": "416MB",
+        "size_bytes": 435936299,
+        "changelog": ("本地版 build34 slim9（2026-12-15）：删净启动链网络依赖（战斗重连跳过、推送/信息流容错、登录 UI 不再提前隐藏加载页）；"
+                      "补回 audio/pet_dynamic_res/res_movie_clip 三个依赖包 + 17 个 res_remote 原生 + 13 个动画分块 + 3 个字体；新手关 fighter 补 base 修战斗时钟；"
+                      "启动失败保留加载页并显示卡点，成功才进游戏；未签名包需重签安装；"
+                      "sha256 63ab69be08870b5b96818d78666e72574d2a3cd365a407bbe3f1ebbea8238bf3；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
