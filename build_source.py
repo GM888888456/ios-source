@@ -44,18 +44,18 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim6：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
-                 "修黑屏进主城+修真机 Metal 渲染崩溃（补回 res_remote pack 的 movie-clip/sf-label 材质）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim7：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+                 "修黑屏进主城（getNoviceState/getMaxWawe 读假角色缺失的 .stage 抛错→enter 停摆→看门狗黑屏；现 getMaxWawe 容错+假角色补 .stage）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim6/yqzd_local_v1.0.16_b34_slim6.ipa",
+                 "sha256 3caa8fb11b54a3c764bba1510b03ab737597aa7eb50d776e86c38ef1e90a1ac2；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim7/yqzd_local_v1.0.16_b34_slim7.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim7/yqzd_local_v1.0.16_b34_slim7.ipa",
         "size": "272MB",
-        "size_bytes": 284677169,
-        "changelog": ("本地版 build34 slim6（2026-12-14）：修 slim5 真机崩溃（iPhone15/iOS27 启动~25s，EXC_BAD_ACCESS @ setRenderPipelineState）——"
-                      "res_remote 里 8 个渲染材质/特效（movie-clip/sf-label）被砍后 force 变 null、渲染器绑空管线状态崩溃；补回 res_remote pack（1.2MB，8 材质全在），贴图仍缺、用到时空贴图降级；"
+        "size_bytes": 284677838,
+        "changelog": ("本地版 build34 slim7（2026-12-15）：修 slim6 黑屏——新手路径 getNoviceState→getMaxWawe 读 w.stage.levelStage.clearId，本地假角色无 .stage → TypeError → enter 停摆 → 30s 看门狗 → 黑屏；"
+                      "getMaxWawe try/catch→0、假角色补 .stage、enter 加 [ol] 日志；引擎 E1–E4 + 5 bundle 同 slim6；"
                       "无服务器无登录直接进游戏；与私服版共存；未签名包需重签安装；"
-                      "sha256 d00a64e167ece8c5c3cb649e7436aa3e5ef7cec8fa61b69e2de1476a0cd2ee02；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                      "sha256 3caa8fb11b54a3c764bba1510b03ab737597aa7eb50d776e86c38ef1e90a1ac2；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
