@@ -552,7 +552,7 @@
 			<key>appSize</key>
 			<string>1MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -576,17 +576,17 @@
 			<key>description</key>
 			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>fileSize</key>
 			<string>1MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -596,11 +596,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-src</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -608,7 +608,7 @@
 			<key>name</key>
 			<string>轻松签 esign 签名工具+引擎源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -626,7 +626,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -642,7 +642,7 @@
 			<key>appSize</key>
 			<string>18MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -666,17 +666,17 @@
 			<key>description</key>
 			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>fileSize</key>
 			<string>18MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -686,11 +686,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-swift</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -698,7 +698,7 @@
 			<key>name</key>
 			<string>轻松签 Swift 设备端源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -716,7 +716,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -732,7 +732,7 @@
 			<key>appSize</key>
 			<string>7MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -756,17 +756,17 @@
 			<key>description</key>
 			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>fileSize</key>
 			<string>7MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -776,11 +776,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-python</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -788,7 +788,7 @@
 			<key>name</key>
 			<string>轻松签 Python 源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -806,7 +806,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -822,7 +822,7 @@
 			<key>appSize</key>
 			<string>110KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -846,17 +846,17 @@
 			<key>description</key>
 			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>fileSize</key>
 			<string>110KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -866,11 +866,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qnq-src</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -878,7 +878,7 @@
 			<key>name</key>
 			<string>全能签 TianTianSign 源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -896,7 +896,7 @@
 			<key>updateDescription</key>
 			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -912,7 +912,7 @@
 			<key>appSize</key>
 			<string>50KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -936,17 +936,17 @@
 			<key>description</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>fileSize</key>
 			<string>50KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -956,11 +956,11 @@
 			<key>identifier</key>
 			<string>com.esign.res.dylib1</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -968,7 +968,7 @@
 			<key>name</key>
 			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -986,7 +986,7 @@
 			<key>updateDescription</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1002,7 +1002,7 @@
 			<key>appSize</key>
 			<string>50KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -1026,17 +1026,17 @@
 			<key>description</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>fileSize</key>
 			<string>50KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -1046,11 +1046,11 @@
 			<key>identifier</key>
 			<string>com.esign.res.dylib2</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -1058,7 +1058,7 @@
 			<key>name</key>
 			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -1076,7 +1076,7 @@
 			<key>updateDescription</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1635,7 +1635,7 @@
 			<key>appSize</key>
 			<string>1MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -1659,17 +1659,17 @@
 			<key>description</key>
 			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>fileSize</key>
 			<string>1MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -1679,11 +1679,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-src</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -1691,7 +1691,7 @@
 			<key>name</key>
 			<string>轻松签 esign 签名工具+引擎源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -1709,7 +1709,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1725,7 +1725,7 @@
 			<key>appSize</key>
 			<string>18MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -1749,17 +1749,17 @@
 			<key>description</key>
 			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>fileSize</key>
 			<string>18MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -1769,11 +1769,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-swift</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -1781,7 +1781,7 @@
 			<key>name</key>
 			<string>轻松签 Swift 设备端源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -1799,7 +1799,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1815,7 +1815,7 @@
 			<key>appSize</key>
 			<string>7MB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -1839,17 +1839,17 @@
 			<key>description</key>
 			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>fileSize</key>
 			<string>7MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -1859,11 +1859,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qsq-python</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -1871,7 +1871,7 @@
 			<key>name</key>
 			<string>轻松签 Python 源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -1889,7 +1889,7 @@
 			<key>updateDescription</key>
 			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1905,7 +1905,7 @@
 			<key>appSize</key>
 			<string>110KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -1929,17 +1929,17 @@
 			<key>description</key>
 			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>fileSize</key>
 			<string>110KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -1949,11 +1949,11 @@
 			<key>identifier</key>
 			<string>com.esign.tools.qnq-src</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -1961,7 +1961,7 @@
 			<key>name</key>
 			<string>全能签 TianTianSign 源码</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -1979,7 +1979,7 @@
 			<key>updateDescription</key>
 			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -1995,7 +1995,7 @@
 			<key>appSize</key>
 			<string>50KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -2019,17 +2019,17 @@
 			<key>description</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>fileSize</key>
 			<string>50KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -2039,11 +2039,11 @@
 			<key>identifier</key>
 			<string>com.esign.res.dylib1</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -2051,7 +2051,7 @@
 			<key>name</key>
 			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -2069,7 +2069,7 @@
 			<key>updateDescription</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>
@@ -2085,7 +2085,7 @@
 			<key>appSize</key>
 			<string>50KB</string>
 			<key>appUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -2109,17 +2109,17 @@
 			<key>description</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>downloadURL</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>downloadUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>fileSize</key>
 			<string>50KB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://gh-proxy.com/https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>githubUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
 			<key>iconURL</key>
@@ -2129,11 +2129,11 @@
 			<key>identifier</key>
 			<string>com.esign.res.dylib2</string>
 			<key>installUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>ipa</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>ipaUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>minOSVersion</key>
 			<string>12.0</string>
 			<key>minimumOSVersion</key>
@@ -2141,7 +2141,7 @@
 			<key>name</key>
 			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
 			<key>packageUrl</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
@@ -2159,7 +2159,7 @@
 			<key>updateDescription</key>
 			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
 			<key>url</key>
-			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 			<key>version</key>
 			<string>2026.12.16</string>
 			<key>versionName</key>

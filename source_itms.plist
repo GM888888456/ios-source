@@ -251,7 +251,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -291,7 +291,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -331,7 +331,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -371,7 +371,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -411,7 +411,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
 				</dict>
 				<dict>
 					<key>kind</key>
@@ -451,7 +451,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+					<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
 				</dict>
 				<dict>
 					<key>kind</key>
