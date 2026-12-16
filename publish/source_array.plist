@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.hortor.yqzd.pvt</string>
+		<key>desc</key>
+		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=60 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 7e74b528bf2f8a877832c7a843ad287cc0468228a954843150bb04fe599a23bd；CFBundleVersion=60；BundleID com.hortor.yqzd.pvt。</string>
+		<key>description</key>
+		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=60 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 7e74b528bf2f8a877832c7a843ad287cc0468228a954843150bb04fe599a23bd；CFBundleVersion=60；BundleID com.hortor.yqzd.pvt。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b60/yqzd_pvt_v1.0.16_b60.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b60/yqzd_pvt_v1.0.16_b60.ipa</string>
+		<key>name</key>
+		<string>遗弃之地 1.16 A45</string>
+		<key>size</key>
+		<string>36MB</string>
+		<key>version</key>
+		<string>1.0.16</string>
+		<key>versionName</key>
+		<string>1.0.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.hortor.yqzd.local</string>
+		<key>desc</key>
+		<string>遗弃之地 本地版（单机）build34 slim25：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 52d2825fce12421ae1ff066d4ce4aefa4c020ab28f43e0eb0a6133319276a22f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+		<key>description</key>
+		<string>遗弃之地 本地版（单机）build34 slim25：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 52d2825fce12421ae1ff066d4ce4aefa4c020ab28f43e0eb0a6133319276a22f；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim25.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim25.ipa</string>
+		<key>name</key>
+		<string>遗弃之地 本地版</string>
+		<key>size</key>
+		<string>416MB</string>
+		<key>version</key>
+		<string>1.0.16</string>
+		<key>versionName</key>
+		<string>1.0.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.kairosoft.gm103E</string>
+		<key>desc</key>
+		<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+		<key>description</key>
+		<string>晴空农场物语（Pocket Harvest）v2.0.0 简中+真横屏 v8：横屏对因修复——根因为真旋转走独立配置机制（CheckScreenRotation/CONFIG_ORIENTATION/正式版门控）而非 orientation 字段；v8 强制点组合最大化（orientation 双字段+静态初值=4 + autorotate 旋转权限全开）。1326 条简中保留。CFBundleVersion bump 至 8。arm64 thin，ldid 重签，全能签/轻松签签名后即可安装。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/ph-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa</string>
+		<key>name</key>
+		<string>晴空农场物语</string>
+		<key>size</key>
+		<string>13MB</string>
+		<key>version</key>
+		<string>2.0.0</string>
+		<key>versionName</key>
+		<string>2.0.0</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.nhncorp.skundeadck</string>
+		<key>desc</key>
+		<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+		<key>description</key>
+		<string>亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa</string>
+		<key>name</key>
+		<string>亡灵杀手：夏侯惇</string>
+		<key>size</key>
+		<string>66MB</string>
+		<key>version</key>
+		<string>3.3.0.5</string>
+		<key>versionName</key>
+		<string>3.3.0.5</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>online.xkit.harness</string>
+		<key>desc</key>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+		<key>description</key>
+		<string>DeepSeek Harness 复刻版 iOS 客户端：手机全屏连接自己电脑上运行的 Harness；多连接管理/钥匙串存储/每连接独立网站数据/外观双向同步/十种界面语言。一比一复刻 App Store DeepHarness（online.xkit.harness）。arm64，iOS 17+。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa</string>
+		<key>name</key>
+		<string>DeepSeek Harness</string>
+		<key>size</key>
+		<string>309KB</string>
+		<key>version</key>
+		<string>0.2.0</string>
+		<key>versionName</key>
+		<string>0.2.0</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.shaobo.astrbotconsole</string>
+		<key>desc</key>
+		<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+		<key>description</key>
+		<string>AstrBot 控制台 iOS 客户端（AstrBotConsole）：连接自建 AstrBot 实例，管理会话与插件。arm64，iOS 17+。</string>
+		<key>downloadUrl</key>
+		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa</string>
+		<key>name</key>
+		<string>AstrBot 控制台</string>
+		<key>size</key>
+		<string>126KB</string>
+		<key>version</key>
+		<string>0.1.0</string>
+		<key>versionName</key>
+		<string>0.1.0</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.tools.qsq-src</string>
+		<key>desc</key>
+		<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+		<key>description</key>
+		<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/esign-cli-and-engine.tar.gz</string>
+		<key>name</key>
+		<string>轻松签 esign 签名工具+引擎源码</string>
+		<key>size</key>
+		<string>1MB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.tools.qsq-swift</string>
+		<key>desc</key>
+		<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+		<key>description</key>
+		<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-swift.tar.gz</string>
+		<key>name</key>
+		<string>轻松签 Swift 设备端源码</string>
+		<key>size</key>
+		<string>18MB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.tools.qsq-python</string>
+		<key>desc</key>
+		<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+		<key>description</key>
+		<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/qingsongqian-easysign-python.tar.gz</string>
+		<key>name</key>
+		<string>轻松签 Python 源码</string>
+		<key>size</key>
+		<string>7MB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.tools.qnq-src</string>
+		<key>desc</key>
+		<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+		<key>description</key>
+		<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/quannengqian-tiantian-src.tar.gz</string>
+		<key>name</key>
+		<string>全能签 TianTianSign 源码</string>
+		<key>size</key>
+		<string>110KB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.res.dylib1</string>
+		<key>desc</key>
+		<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+		<key>description</key>
+		<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo1.dylib</string>
+		<key>name</key>
+		<string>越狱依赖 dylib 资源 1（有根/无根）</string>
+		<key>size</key>
+		<string>50KB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+	<dict>
+		<key>bundleIdentifier</key>
+		<string>com.esign.res.dylib2</string>
+		<key>desc</key>
+		<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+		<key>description</key>
+		<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+		<key>downloadUrl</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
+		<key>icon</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>iconUrl</key>
+		<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+		<key>ipa</key>
+		<string>https://raw.githubusercontent.com/GM888888456/ios-source/main/files/demo2.dylib</string>
+		<key>name</key>
+		<string>越狱依赖 dylib 资源 2（有根/无根）</string>
+		<key>size</key>
+		<string>50KB</string>
+		<key>version</key>
+		<string>2026.12.16</string>
+		<key>versionName</key>
+		<string>2026.12.16</string>
+	</dict>
+</array>
+</plist>
