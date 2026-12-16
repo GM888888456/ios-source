@@ -45,19 +45,19 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim15：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim17：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
                  "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
                  "新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 5e1ef88939d8e027b81b2b4ed67576d38c1644103458a2b201c9ccd3b8c51b70；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim15.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim15.ipa",
+                 "sha256 3ed7d61e890c4cf7e5cf46d82a9ce651544eef5b759a333d072a3a34fd4ad6bc；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim17.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim17.ipa",
         "size": "416MB",
-        "size_bytes": 435936379,
-        "changelog": ("本地版 build34 slim15（2026-12-16）：修卡引导界面最后一环——Start 状态对非 pvp/帧同步战斗直接开局（去掉基地就绪信号依赖），沿用 slim14 的 createTeam 容错+信号补发+过场日志；"
+        "size_bytes": 435936638,
+        "changelog": ("本地版 build34 slim17（2026-12-16）：修卡新手引导——createTeam 分步容错（英雄实体必生成=假实体兜底）、setForceId 缺 cardDrawRuntime 守卫、Guide 12s 看门狗、Start 去基地依赖直接开局；"
                       "聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；"
                       "启动失败保留加载页并显示卡点；未签名包需重签安装；"
-                      "sha256 5e1ef88939d8e027b81b2b4ed67576d38c1644103458a2b201c9ccd3b8c51b70；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                      "sha256 3ed7d61e890c4cf7e5cf46d82a9ce651544eef5b759a333d072a3a34fd4ad6bc；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
