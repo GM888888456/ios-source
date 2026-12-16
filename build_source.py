@@ -93,15 +93,15 @@ APPS = [
         "build": "41",                 # CFBundleVersion
         "bid": "com.nhncorp.skundeadck",
         "icon": f"{PAGES_BASE}/icons/us-icon-120.png",
-        "desc": ("亡灵杀手：夏侯惇 arm64 移植版（UnityFramework 合并，v3.3.0.5 build 41）。"
-                 "注意：此包曾在部分设备安装失败（install-fail）；若装不上请更换签名工具/证书重试，"
-                 "或等待修复更新。官方解密包 v1.0.1 为 32 位 armv7 二进制，iOS 11+ 无法安装，故不收录。"),
-        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v1/UndeadSlayer_ios_port.ipa",
-        "size": "66MB",
-        "size_bytes": 69019172,
-        "changelog": ("arm64 合并 UnityFramework 移植版；install-fail 待修，如实标注。"
-                      "官方 v1.0.1 解密包为 armv7 32 位，iOS 11+ 装不上，不收录。"),
+        "desc": ("亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。"
+                 "ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），"
+                 "并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。"),
+        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa",
+        "size": "65MB",
+        "size_bytes": 67355947,
+        "changelog": ("ios-port-v2：修复签前 Mach-O 准备失败（清零旧 LC_CODE_SIGNATURE，主程序+UnityFramework）；"
+                      "补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
