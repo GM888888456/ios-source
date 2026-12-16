@@ -1,0 +1,39 @@
+{
+  "name": "全能签源",
+  "sourceicon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+  "apps": [
+    {
+      "name": "全能签 TianTianSign 源码",
+      "type": "4",
+      "version": "2026.12.16",
+      "versionDate": "2026-12-16T23:55:00+08:00",
+      "versionDescription": "Swift+SigningCore zsign 桥接（tsign_resign_app）",
+      "bundleId": "com.esign.tools.qnq-src",
+      "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+      "downUrl": "https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz",
+      "minIos": "12.0"
+    },
+    {
+      "name": "越狱依赖 dylib 资源(有根/无根) 1",
+      "type": "4",
+      "version": "2026.12.16",
+      "versionDate": "2026-12-16T23:55:00+08:00",
+      "versionDescription": "注入测试用 arm64 dylib",
+      "bundleId": "com.esign.res.dylib1",
+      "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+      "downUrl": "https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib",
+      "minIos": "12.0"
+    },
+    {
+      "name": "越狱依赖 dylib 资源(有根/无根) 2",
+      "type": "4",
+      "version": "2026.12.16",
+      "versionDate": "2026-12-16T23:55:00+08:00",
+      "versionDescription": "注入测试用 arm64 dylib",
+      "bundleId": "com.esign.res.dylib2",
+      "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+      "downUrl": "https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib",
+      "minIos": "12.0"
+    }
+  ]
+}
