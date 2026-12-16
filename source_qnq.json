@@ -1,91 +1,91 @@
 {
- "name": "GM888888456 游戏源",
- "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
- "apps": [
-  {
-   "name": "遗弃之地 1.16 A51",
-   "type": "4",
-   "version": "1.0.16",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 ff9b1f36c3d1d1f25f4c228c1914ea47ca27c145099cf05823d398562bc8a6c0；CFBundleVersion=66；BundleID com.hortor.yqzd.pvt。",
-   "bundleId": "com.hortor.yqzd.pvt",
-   "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b66/yqzd_pvt_v1.0.16_b66.ipa",
-   "minIos": "13.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b66/yqzd_pvt_v1.0.16_b66.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b66/yqzd_pvt_v1.0.16_b66.ipa"
-  },
-  {
-   "name": "遗弃之地 本地版",
-   "type": "4",
-   "version": "1.0.16",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "本地版 build34 slim30（2026-12-17）：修卡第五波根因——updateRounds 波次构建拆 __olBuildRounds 并整体 try（配置缺失不中断推进）；波次标签跟随真实相位（P 调试后缀保留）；沿用 slim29 上屏调试+统计容错；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 134426248a0010dc9132a09fd7747ea3255666827cd2a6053500f433ec8e5aa4；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
-   "bundleId": "com.hortor.yqzd.local",
-   "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
-   "minIos": "13.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa"
-  },
-  {
-   "name": "晴空农场物语",
-   "type": "4",
-   "version": "2.0.0",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。",
-   "bundleId": "com.kairosoft.gm103E",
-   "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
-   "minIos": "7.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa"
-  },
-  {
-   "name": "亡灵杀手：夏侯惇",
-   "type": "4",
-   "version": "3.3.0.5",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。",
-   "bundleId": "com.nhncorp.skundeadck",
-   "icon": "https://gm888888456.github.io/ios-source/icons/us-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
-   "minIos": "13.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa"
-  },
-  {
-   "name": "DeepSeek Harness",
-   "type": "4",
-   "version": "0.2.0",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
-   "bundleId": "online.xkit.harness",
-   "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-   "minIos": "17.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa"
-  },
-  {
-   "name": "AstrBot 控制台",
-   "type": "4",
-   "version": "0.1.0",
-   "versionDate": "2026-12-12T21:00:00+08:00",
-   "versionDescription": "v0.1.0：源内首个版本。",
-   "bundleId": "com.shaobo.astrbotconsole",
-   "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-   "minIos": "17.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa"
-  }
- ],
- "news": [
-  {
-   "title": "源更新",
-   "content": "遗弃之地 1.16 A51 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
-   "time": "2026-12-12"
-  }
- ]
+    "name": "GM888888456 游戏源",
+    "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
+    "apps": [
+        {
+            "name": "遗弃之地 1.16 A52",
+            "type": "4",
+            "version": "1.0.16",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 5cdd013cf6f9ad23d2327749bda011a374a9d457fbada056a84e905514d75959；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。",
+            "bundleId": "com.hortor.yqzd.pvt",
+            "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b67/yqzd_pvt_v1.0.16_b67.ipa",
+            "minIos": "13.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b67/yqzd_pvt_v1.0.16_b67.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b67/yqzd_pvt_v1.0.16_b67.ipa"
+        },
+        {
+            "name": "遗弃之地 本地版",
+            "type": "4",
+            "version": "1.0.16",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "本地版 build34 slim30（2026-12-17）：修卡第五波根因——updateRounds 波次构建拆 __olBuildRounds 并整体 try（配置缺失不中断推进）；波次标签跟随真实相位（P 调试后缀保留）；沿用 slim29 上屏调试+统计容错；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 134426248a0010dc9132a09fd7747ea3255666827cd2a6053500f433ec8e5aa4；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
+            "bundleId": "com.hortor.yqzd.local",
+            "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
+            "minIos": "13.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa"
+        },
+        {
+            "name": "晴空农场物语",
+            "type": "4",
+            "version": "2.0.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v8：横屏对因修复（真旋转走独立配置机制；强制点组合最大化：orientation 双字段+静态初值=4+autorotate 权限全开）+1326 条简中；CFBundleVersion bump 至 8；取代 v7/v6/v5/v4/v3/v2/v1 旧版。",
+            "bundleId": "com.kairosoft.gm103E",
+            "icon": "https://gm888888456.github.io/ios-source/icons/ph-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
+            "minIos": "7.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/PocketHarvest/releases/download/v2.0.0-zh-landscape-v8/PocketHarvest_v2.0.0_zh_landscape_v8_arm64.ipa"
+        },
+        {
+            "name": "亡灵杀手：夏侯惇",
+            "type": "4",
+            "version": "3.3.0.5",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "ios-port-v2c：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2，签名块紧贴 linkedit 无尾部填充）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。",
+            "bundleId": "com.nhncorp.skundeadck",
+            "icon": "https://gm888888456.github.io/ios-source/icons/us-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
+            "minIos": "13.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa"
+        },
+        {
+            "name": "DeepSeek Harness",
+            "type": "4",
+            "version": "0.2.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v0.2.0：源内首个版本（复刻版，含 de/zh-Hans/ja/en 等十语言）。",
+            "bundleId": "online.xkit.harness",
+            "icon": "https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+            "minIos": "17.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/deepharness-ios/releases/download/v0.2.0/DeepHarness-0.2.0.ipa"
+        },
+        {
+            "name": "AstrBot 控制台",
+            "type": "4",
+            "version": "0.1.0",
+            "versionDate": "2026-12-12T21:00:00+08:00",
+            "versionDescription": "v0.1.0：源内首个版本。",
+            "bundleId": "com.shaobo.astrbotconsole",
+            "icon": "https://gm888888456.github.io/ios-source/icons/astrbot-icon-120.png",
+            "downUrl": "https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+            "minIos": "17.0",
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/Astrbot-iOS/releases/download/v0.1.0/AstrBotConsole-0.1.0.ipa"
+        }
+    ],
+    "news": [
+        {
+            "title": "源更新",
+            "content": "遗弃之地 1.16 A52 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "time": "2026-12-12"
+        }
+    ]
 }
