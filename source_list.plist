@@ -148,6 +148,150 @@
 			<key>versionName</key>
 			<string>0.1.0</string>
 		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-src</string>
+			<key>desc</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>description</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 esign 签名工具+引擎源码</string>
+			<key>size</key>
+			<string>1MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-swift</string>
+			<key>desc</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>description</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Swift 设备端源码</string>
+			<key>size</key>
+			<string>18MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-python</string>
+			<key>desc</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>description</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Python 源码</string>
+			<key>size</key>
+			<string>7MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qnq-src</string>
+			<key>desc</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>description</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>name</key>
+			<string>全能签 TianTianSign 源码</string>
+			<key>size</key>
+			<string>110KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib1</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib2</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
 	</array>
 	<key>items</key>
 	<array>
@@ -295,6 +439,150 @@
 			<key>versionName</key>
 			<string>0.1.0</string>
 		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-src</string>
+			<key>desc</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>description</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 esign 签名工具+引擎源码</string>
+			<key>size</key>
+			<string>1MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-swift</string>
+			<key>desc</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>description</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Swift 设备端源码</string>
+			<key>size</key>
+			<string>18MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-python</string>
+			<key>desc</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>description</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Python 源码</string>
+			<key>size</key>
+			<string>7MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qnq-src</string>
+			<key>desc</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>description</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>name</key>
+			<string>全能签 TianTianSign 源码</string>
+			<key>size</key>
+			<string>110KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib1</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib2</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
 	</array>
 	<key>list</key>
 	<array>
@@ -441,6 +729,150 @@
 			<string>0.1.0</string>
 			<key>versionName</key>
 			<string>0.1.0</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-src</string>
+			<key>desc</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>description</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 esign 签名工具+引擎源码</string>
+			<key>size</key>
+			<string>1MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-swift</string>
+			<key>desc</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>description</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Swift 设备端源码</string>
+			<key>size</key>
+			<string>18MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-python</string>
+			<key>desc</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>description</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Python 源码</string>
+			<key>size</key>
+			<string>7MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qnq-src</string>
+			<key>desc</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>description</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>name</key>
+			<string>全能签 TianTianSign 源码</string>
+			<key>size</key>
+			<string>110KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib1</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib2</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
 		</dict>
 	</array>
 	<key>name</key>
@@ -590,6 +1022,150 @@
 			<string>0.1.0</string>
 			<key>versionName</key>
 			<string>0.1.0</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-src</string>
+			<key>desc</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>description</key>
+			<string>轻松签 esign：CLI+校验器+zsign C++引擎（SuperBlob/CodeDirectory/CMS 全套，含自签 p12 链补丁）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/esign-cli-and-engine.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 esign 签名工具+引擎源码</string>
+			<key>size</key>
+			<string>1MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-swift</string>
+			<key>desc</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>description</key>
+			<string>轻松签 Swift 设备端：Vendor/ZSign + Vendor/OpenSSL + Core/Resigning 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-swift.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Swift 设备端源码</string>
+			<key>size</key>
+			<string>18MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qsq-python</string>
+			<key>desc</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>description</key>
+			<string>轻松签 Python 版：app_signer/code_signing/dylib_injector/entitlements_manager/tweaks 全套。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/easysign-qingsongqian/main/dist/qingsongqian-easysign-python.tar.gz</string>
+			<key>name</key>
+			<string>轻松签 Python 源码</string>
+			<key>size</key>
+			<string>7MB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.tools.qnq-src</string>
+			<key>desc</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>description</key>
+			<string>全能签（甜甜签）：Swift UI + SigningCore（zsign submodule + tsign_* C 桥接）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/dist/quannengqian-tiantian-src.tar.gz</string>
+			<key>name</key>
+			<string>全能签 TianTianSign 源码</string>
+			<key>size</key>
+			<string>110KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib1</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo1.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 1（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
+		</dict>
+		<dict>
+			<key>bundleIdentifier</key>
+			<string>com.esign.res.dylib2</string>
+			<key>desc</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>description</key>
+			<string>注入测试用 arm64 dylib（越狱依赖改写验证用）。</string>
+			<key>downloadUrl</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>icon</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>iconUrl</key>
+			<string>https://gm888888456.github.io/ios-source/icons/dsh-icon-120.png</string>
+			<key>ipa</key>
+			<string>https://raw.githubusercontent.com/GM888888456/quannengqian-resources/main/resources/demo2.dylib</string>
+			<key>name</key>
+			<string>越狱依赖 dylib 资源 2（有根/无根）</string>
+			<key>size</key>
+			<string>50KB</string>
+			<key>version</key>
+			<string>2026.12.16</string>
+			<key>versionName</key>
+			<string>2026.12.16</string>
 		</dict>
 	</array>
 </dict>
