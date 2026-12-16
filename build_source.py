@@ -45,19 +45,19 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim27：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim28：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
                  "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
                  "新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 e5fe104474c1a76cebc6e7ada3aaf7175001ee3420439d726c2561097825d033；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim27.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim27.ipa",
+                 "sha256 029506bb08e951cc49d7906221d6c1dfe824053b1f7c92f8f35ae79a53927c9c；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim28.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim28.ipa",
         "size": "416MB",
-        "size_bytes": 435937711,
-        "changelog": ("本地版 build34 slim27（2026-12-17）：mecha Signal 逐监听 try 容错（phaseBegin 中断不再跳过视图监听→波次标签正常换）；updatePhase 满相位补通关分支（isFinish+PASS 结算）；沿用 slim26 到点推进与状态上屏；"
+        "size_bytes": 435937590,
+        "changelog": ("本地版 build34 slim28（2026-12-17）：修 libdispatch QoS voucher 崩溃（EXC_BREAKPOINT @ _dispatch_set_priority_and_mach_voucher_slow）——AppSDK code-cave 移植 build59 方案：objc_retainBlock+dispatch_block_create(NO_QOS)+dispatch_async+双 release，eager bind pthread_set_qos_class_self_np；沿用 slim27 全部 JS 修复；"
                       "聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；"
                       "启动失败保留加载页并显示卡点；未签名包需重签安装；"
-                      "sha256 e5fe104474c1a76cebc6e7ada3aaf7175001ee3420439d726c2561097825d033；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                      "sha256 029506bb08e951cc49d7906221d6c1dfe824053b1f7c92f8f35ae79a53927c9c；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
