@@ -282,7 +282,7 @@
 			<key>appSize</key>
 			<string>65MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -300,23 +300,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>desc</key>
 			<string>亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。</string>
 			<key>description</key>
 			<string>亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>fileSize</key>
 			<string>65MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
 			<key>iconURL</key>
@@ -326,11 +326,11 @@
 			<key>identifier</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -338,11 +338,11 @@
 			<key>name</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>size</key>
 			<string>65MB</string>
 			<key>sizeText</key>
@@ -352,17 +352,17 @@
 			<key>title</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>update</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>updateDescription</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>version</key>
 			<string>3.3.0.5</string>
 			<key>versionName</key>
 			<string>3.3.0.5</string>
 			<key>whatsNew</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -825,7 +825,7 @@
 			<key>appSize</key>
 			<string>65MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
@@ -843,23 +843,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>desc</key>
 			<string>亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。</string>
 			<key>description</key>
 			<string>亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>fileSize</key>
 			<string>65MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
 			<key>iconURL</key>
@@ -869,11 +869,11 @@
 			<key>identifier</key>
 			<string>com.nhncorp.skundeadck</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
@@ -881,11 +881,11 @@
 			<key>name</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>size</key>
 			<string>65MB</string>
 			<key>sizeText</key>
@@ -895,17 +895,17 @@
 			<key>title</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>update</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>updateDescription</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
 			<key>version</key>
 			<string>3.3.0.5</string>
 			<key>versionName</key>
 			<string>3.3.0.5</string>
 			<key>whatsNew</key>
-			<string>ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
+			<string>ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
