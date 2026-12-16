@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A49",
+        "name": "遗弃之地 1.16 A50",
         "version": "1.0.16",
-        "build": "64",
+        "build": "65",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。"
+        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa",
+                 "SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa",
         "size": "36MB",
-        "size_bytes": 37698950,
+        "size_bytes": 37698979,
         "changelog": ("build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",

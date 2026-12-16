@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>64</string>
+			<string>65</string>
 			<key>buildVersion</key>
-			<string>64</string>
+			<string>65</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>update</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>64</string>
+			<string>65</string>
 			<key>buildVersion</key>
-			<string>64</string>
+			<string>65</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=64 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=65 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A49</string>
+			<string>遗弃之地 1.16 A50</string>
 			<key>update</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b64/yqzd_pvt_v1.0.16_b64.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b65/yqzd_pvt_v1.0.16_b65.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 9d19b7e94b887d06bd6c3c0e9bb93dbaac1b252c8df1d07e6a51fb95799dcf1c；CFBundleVersion=64；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 6451b8deec8ef0a8b921dfecca7c2a253a17a691fb3e0e36cddfe168aeed8f08；CFBundleVersion=65；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
