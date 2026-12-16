@@ -27,14 +27,14 @@ APPS = [
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
         "desc": ("遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
+                 "SHA-256 949c287ad804c08deb1cb62b01171fc5d06292147cfd7fb6a2ad1149c68cdfa4；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa",
         "size": "36MB",
-        "size_bytes": 37698968,
+        "size_bytes": 37698974,
         "changelog": ("build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 949c287ad804c08deb1cb62b01171fc5d06292147cfd7fb6a2ad1149c68cdfa4；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
