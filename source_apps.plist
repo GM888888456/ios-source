@@ -84,13 +84,13 @@
 			<key>description</key>
 			<string>亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
 			<key>iconUrl</key>
 			<string>https://gm888888456.github.io/ios-source/icons/us-icon-120.png</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa</string>
+			<string>https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa</string>
 			<key>name</key>
 			<string>亡灵杀手：夏侯惇</string>
 			<key>size</key>

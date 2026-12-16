@@ -49,10 +49,10 @@
    "versionDescription": "ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。",
    "bundleId": "com.nhncorp.skundeadck",
    "icon": "https://gm888888456.github.io/ios-source/icons/us-icon-120.png",
-   "downUrl": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa",
+   "downUrl": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
    "minIos": "13.0",
-   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa",
-   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa"
+   "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
+   "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa"
   },
   {
    "name": "DeepSeek Harness",

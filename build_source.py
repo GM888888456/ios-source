@@ -96,11 +96,11 @@ APPS = [
         "desc": ("亡灵杀手：夏侯惇 arm64 破解移植版（UnityFramework 合并，v3.3.0.5 build 41，免费内购）。"
                  "ios-port-v2 修复版：已清零 UnityFramework/主程序旧内嵌签名（修复 embedded 签名校验失败），"
                  "并内置 AppIcon 60x60@2x/@3x 与 CFBundleIcons（不再是白图标）。官方解密包 v1.0.1 为 32 位 armv7，iOS 11+ 无法安装，不收录。"),
-        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2b_fixed.ipa",
+        "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2c_fixed.ipa",
         "size": "65MB",
-        "size_bytes": 67873163,
-        "changelog": ("ios-port-v2b：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；"
+        "size_bytes": 67548654,
+        "changelog": ("ios-port-v2c：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2，签名块紧贴 linkedit 无尾部填充）；"
                       "补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。"),
         "author": "GM888888456",
         "category": "游戏",
