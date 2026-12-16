@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>58</string>
+			<string>59</string>
 			<key>buildVersion</key>
-			<string>58</string>
+			<string>59</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>update</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>appSize</key>
 			<string>36MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>58</string>
+			<string>59</string>
 			<key>buildVersion</key>
-			<string>58</string>
+			<string>59</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>fileSize</key>
 			<string>36MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>36MB</string>
 			<key>sizeText</key>
 			<string>36MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.16 A43</string>
+			<string>遗弃之地 1.16 A44</string>
 			<key>update</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。未签名，需重签；与本地版共存。SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。未签名，需重签；与本地版共存。SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

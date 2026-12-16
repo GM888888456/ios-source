@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.16 A43",
+        "name": "遗弃之地 1.16 A44",
         "version": "1.0.16",
-        "build": "58",
+        "build": "59",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A43（build58 · 私服版）：会话派发 objc_retainBlock 堆拷贝后裸 dispatch_async，让主队列 item 取默认 QoS、真正剥掉 MANAGER voucher（修 drain 设优先级闪退）；还原三处守卫为原生指令。"
+        "desc": ("遗弃之地 1.16 A44（build59 · 私服版）：会话派发 dispatch_async 前插入 pthread_set_qos_class_self_np(DEFAULT) 压当前线程 QoS，使主队列 item 不再继承 MANAGER，修 drain 设优先级闪退；新增该符号 eager bind。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b58/yqzd_pvt_v1.0.16_b58.ipa",
+                 "SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b59/yqzd_pvt_v1.0.16_b59.ipa",
         "size": "36MB",
-        "size_bytes": 37698897,
-        "changelog": ("build58（遗弃之地 1.16 A43）：objc_retainBlock+裸 dispatch_async 剥 MANAGER QoS，修 _dispatch_main_queue_drain 闪退；守卫还原原生。"
+        "size_bytes": 37698968,
+        "changelog": ("build59（遗弃之地 1.16 A44）：dispatch_async 前 pthread_set_qos_class_self_np(DEFAULT) 剥 MANAGER，新增 eager bind。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 2b7d296a7118a145b5fae338308a9a38f5c95f4c4dfd6e6fc67a739c916ca1df；CFBundleVersion=58；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 b0d2a0ad51150c5b7edfe8ceccc1d48a57e7080c74c5d7e749851ba00fcdc60f；CFBundleVersion=59；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
