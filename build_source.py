@@ -99,8 +99,8 @@ APPS = [
         "ipa": "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/UndeadSlayer/releases/download/ios-port-v2/UndeadSlayer_ios_port_v2_fixed.ipa",
         "size": "65MB",
-        "size_bytes": 67355947,
-        "changelog": ("ios-port-v2：修复签前 Mach-O 准备失败（清零旧 LC_CODE_SIGNATURE，主程序+UnityFramework）；"
+        "size_bytes": 67873163,
+        "changelog": ("ios-port-v2：修复签前 Mach-O 准备失败（主程序+UnityFramework 重铸合法 ad-hoc 内嵌签名，CodeDirectory v2）；"
                       "补齐应用图标（AppIcon60x60@2x/@3x + CFBundleIcons）；破解版（免费内购）。"),
         "author": "GM888888456",
         "category": "游戏",
