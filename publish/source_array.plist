@@ -6,19 +6,19 @@
 		<key>bundleIdentifier</key>
 		<string>com.hortor.yqzd.pvt</string>
 		<key>desc</key>
-		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=69 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 af9e91b8828bfaebb37ce118d3c8777d720141c5e39aedce6e9d2dc1eb170a97；CFBundleVersion=69；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=70 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 100653257b3e6f0fe970005d7bd57979d5a6bfe02c35b6bc228649843ccb8449；CFBundleVersion=70；BundleID com.hortor.yqzd.pvt。</string>
 		<key>description</key>
-		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=69 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 af9e91b8828bfaebb37ce118d3c8777d720141c5e39aedce6e9d2dc1eb170a97；CFBundleVersion=69；BundleID com.hortor.yqzd.pvt。</string>
+		<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=70 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 100653257b3e6f0fe970005d7bd57979d5a6bfe02c35b6bc228649843ccb8449；CFBundleVersion=70；BundleID com.hortor.yqzd.pvt。</string>
 		<key>downloadUrl</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b69-lean/yqzd_pvt_v1.0.7_b69_lean.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b70-netfix/yqzd_pvt_v1.0.7_b70_netfix.ipa</string>
 		<key>icon</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>iconUrl</key>
 		<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 		<key>ipa</key>
-		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b69-lean/yqzd_pvt_v1.0.7_b69_lean.ipa</string>
+		<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b70-netfix/yqzd_pvt_v1.0.7_b70_netfix.ipa</string>
 		<key>name</key>
-		<string>遗弃之地 1.0.7 A54 轻量版</string>
+		<string>遗弃之地 1.0.7 A55 联网修复</string>
 		<key>size</key>
 		<string>36MB</string>
 		<key>version</key>
