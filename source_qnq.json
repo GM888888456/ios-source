@@ -7,7 +7,7 @@
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 5cdd013cf6f9ad23d2327749bda011a374a9d457fbada056a84e905514d75959；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 814f9d207de494d949b184cdb671619abf23fd13062a5a9706286e28ebe47e73；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b67/yqzd_pvt_v1.0.16_b67.ipa",
