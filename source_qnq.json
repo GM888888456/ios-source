@@ -3,17 +3,17 @@
     "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
     "apps": [
         {
-            "name": "遗弃之地 1.0.16 A64 状态机看门狗",
+            "name": "遗弃之地 1.0.16 A65 启动诊断上报",
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa"
         },
         {
             "name": "遗弃之地 本地版",
@@ -84,7 +84,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 1.0.16 A64 状态机看门狗 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 1.0.16 A65 启动诊断上报 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]
