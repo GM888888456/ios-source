@@ -27,14 +27,14 @@ APPS = [
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
         "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=74 以强制刷新全能签旧 b59 缓存。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 2f946039238cff9c6c06a9760dd584bf0182733c33a0fc78f79d9f46dc23d1ac；CFBundleVersion=74；BundleID com.hortor.yqzd.pvt。"),
+                 "SHA-256 e3089d8683e9c86747be3d0c94aea8315cae89942c05947cda864a5d8aca2f5a；CFBundleVersion=74；BundleID com.hortor.yqzd.pvt。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b74/yqzd_pvt_v1.0.16_b74.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b74/yqzd_pvt_v1.0.16_b74.ipa",
         "size": "36MB",
-        "size_bytes": 147868508,
+        "size_bytes": 39425364,
         "changelog": ("build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 2f946039238cff9c6c06a9760dd584bf0182733c33a0fc78f79d9f46dc23d1ac；CFBundleVersion=74；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 e3089d8683e9c86747be3d0c94aea8315cae89942c05947cda864a5d8aca2f5a；CFBundleVersion=74；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
