@@ -8,9 +8,9 @@
 			<key>bundleIdentifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>desc</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=67 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 814f9d207de494d949b184cdb671619abf23fd13062a5a9706286e28ebe47e73；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=67 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 0c6ea66d2a6956096ac6e211c45a2b492723f07319ab6e90341794ecdd9e9db7；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=67 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 814f9d207de494d949b184cdb671619abf23fd13062a5a9706286e28ebe47e73；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=67 以强制刷新全能签旧 b59 缓存。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 0c6ea66d2a6956096ac6e211c45a2b492723f07319ab6e90341794ecdd9e9db7；CFBundleVersion=67；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadUrl</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b67/yqzd_pvt_v1.0.16_b67.ipa</string>
 			<key>icon</key>
