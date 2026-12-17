@@ -3,17 +3,17 @@
     "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
     "apps": [
         {
-            "name": "遗弃之地 1.0.16 A62 internal本地双保险",
+            "name": "遗弃之地 1.0.16 A63 跳过logo",
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 78c8e0403dbdf6d2a25c5532bfb053ab2436268e9dfe260616bc0c9425602587；CFBundleVersion=77；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b77-internallocal/yqzd_pvt_v1.0.16_b77_internallocal.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b77-internallocal/yqzd_pvt_v1.0.16_b77_internallocal.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b77-internallocal/yqzd_pvt_v1.0.16_b77_internallocal.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa"
         },
         {
             "name": "遗弃之地 本地版",
@@ -84,7 +84,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 1.0.16 A62 internal本地双保险 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 1.0.16 A63 跳过logo 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]
