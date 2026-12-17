@@ -25,16 +25,15 @@ APPS = [
         "build": "80",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；"
-                 "沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。"
+        "desc": ("遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；"
+                 "沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。"
                  "SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。"),
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa",
         "size": "38MB",
         "size_bytes": 39426139,
-        "changelog": ("build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。"
-                      "未签名，需重签；与本地版共存。"
-                      "SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。"),
+        "changelog": ("build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。"
+                                            "SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",

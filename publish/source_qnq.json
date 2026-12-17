@@ -7,7 +7,7 @@
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa",
