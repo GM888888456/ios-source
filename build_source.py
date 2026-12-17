@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.0.16 A60",
+        "name": "遗弃之地 1.0.16 A61 清缓存",
         "version": "1.0.16",
-        "build": "75",
+        "build": "76",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=75 以强制刷新全能签旧 b59 缓存。"
+        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=76 以强制刷新全能签旧 b59 缓存。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 bf67acb2745568a339d440beca1ff38d22ff5ab3cde725bf36ea9cb8c2b34eff；CFBundleVersion=75；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b75/yqzd_pvt_v1.0.16_b75.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b75/yqzd_pvt_v1.0.16_b75.ipa",
+                 "SHA-256 4c0c3f676d05b52a94cc6036a503776f6b154d29a40fb30563dbd869e5636fb2；CFBundleVersion=76；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b76-cacheflush/yqzd_pvt_v1.0.16_b76_cacheflush.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b76-cacheflush/yqzd_pvt_v1.0.16_b76_cacheflush.ipa",
         "size": "36MB",
-        "size_bytes": 39425370,
+        "size_bytes": 39425369,
         "changelog": ("build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 bf67acb2745568a339d440beca1ff38d22ff5ab3cde725bf36ea9cb8c2b34eff；CFBundleVersion=75；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 4c0c3f676d05b52a94cc6036a503776f6b154d29a40fb30563dbd869e5636fb2；CFBundleVersion=76；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
