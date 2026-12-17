@@ -31,7 +31,7 @@ APPS = [
         "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b68-bootdiag/yqzd_pvt_v1.0.7_b68_bootdiag.ipa",
         "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b68-bootdiag/yqzd_pvt_v1.0.7_b68_bootdiag.ipa",
         "size": "36MB",
-        "size_bytes": 147869000,
+        "size_bytes": 147868877,
         "changelog": ("build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。"
                       "未签名，需重签；与本地版共存。"
                       "SHA-256 e368e29e38f0ae279825080794513e5b0317652424c34123b7c7809e08ce7ed2；CFBundleVersion=68；BundleID com.hortor.yqzd.pvt。"),
