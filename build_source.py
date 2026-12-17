@@ -20,21 +20,21 @@ GH_PROXY = "https://gh-proxy.com/"
 APPS = [
     # ================= 分类：游戏 =================
     {
-        "name": "遗弃之地 1.0.7 A55 联网修复",
+        "name": "遗弃之地 1.0.7 A56 依赖排序",
         "version": "1.0.16",
-        "build": "70",
+        "build": "71",
         "bid": "com.hortor.yqzd.pvt",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=70 以强制刷新全能签旧 b59 缓存。"
+        "desc": ("遗弃之地 1.16 A45（build60 · 私服版）：与 build59 相同的 pthread QoS 剥 MANAGER 修复（48 字节对齐 LINKEDIT），CFBundleVersion=71 以强制刷新全能签旧 b59 缓存。"
                  "账号密码登录私服；未签名，安装前需重签；与本地版共存。"
-                 "SHA-256 100653257b3e6f0fe970005d7bd57979d5a6bfe02c35b6bc228649843ccb8449；CFBundleVersion=70；BundleID com.hortor.yqzd.pvt。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b70-netfix/yqzd_pvt_v1.0.7_b70_netfix.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b70-netfix/yqzd_pvt_v1.0.7_b70_netfix.ipa",
+                 "SHA-256 5a96fc7c9a939043f6df3a21bb004544d2b555e6351570866ebcda56506ffe75；CFBundleVersion=71；BundleID com.hortor.yqzd.pvt。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b71-topsort/yqzd_pvt_v1.0.7_b71_topsort.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b71-topsort/yqzd_pvt_v1.0.7_b71_topsort.ipa",
         "size": "36MB",
-        "size_bytes": 36339048,
+        "size_bytes": 36339056,
         "changelog": ("build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。"
                       "未签名，需重签；与本地版共存。"
-                      "SHA-256 100653257b3e6f0fe970005d7bd57979d5a6bfe02c35b6bc228649843ccb8449；CFBundleVersion=70；BundleID com.hortor.yqzd.pvt。"),
+                      "SHA-256 5a96fc7c9a939043f6df3a21bb004544d2b555e6351570866ebcda56506ffe75；CFBundleVersion=71；BundleID com.hortor.yqzd.pvt。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
