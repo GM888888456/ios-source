@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>appSize</key>
 			<string>38MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>78</string>
+			<string>79</string>
 			<key>buildVersion</key>
-			<string>78</string>
+			<string>79</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>fileSize</key>
 			<string>38MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>38MB</string>
 			<key>sizeText</key>
 			<string>38MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>update</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>appSize</key>
 			<string>38MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>78</string>
+			<string>79</string>
 			<key>buildVersion</key>
-			<string>78</string>
+			<string>79</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>fileSize</key>
 			<string>38MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>38MB</string>
 			<key>sizeText</key>
 			<string>38MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A62（build77 · 私服版）：main.js 直接 filter 掉 internal 出 remoteBundles（双保险，清单/缓存异常也强制包内加载）；沿用 b76 的 gamecaches 版本 1.2 强清缓存与 b75 可达性/URL 重定向补丁。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A63 跳过logo</string>
+			<string>遗弃之地 1.0.16 A64 状态机看门狗</string>
 			<key>update</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b78-skiplogo/yqzd_pvt_v1.0.16_b78_skiplogo.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b79-statewatch/yqzd_pvt_v1.0.16_b79_statewatch.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 b5840938667eb8330f5696ec8264a73e5c0064e35f526fe8680f7415c654865e；CFBundleVersion=78；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build77（遗弃之地 1.0.16 A62）：internal 强制包内加载双保险 + b76 清缓存 + b75 可达性/URL 重定向。未签名，需重签；与本地版共存。SHA-256 cfcc96749f06786f7497f0be5d30f43ddf032daab141ee977674ebdabc7a4ae3；CFBundleVersion=79；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
