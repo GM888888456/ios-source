@@ -20,13 +20,13 @@
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "本地版 build34 slim30（2026-12-17）：修卡第五波根因——updateRounds 波次构建拆 __olBuildRounds 并整体 try（配置缺失不中断推进）；波次标签跟随真实相位（P 调试后缀保留）；沿用 slim29 上屏调试+统计容错；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 134426248a0010dc9132a09fd7747ea3255666827cd2a6053500f433ec8e5aa4；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
+            "versionDescription": "本地版 build34 slim31（2026-12-17）：门控原因上屏（秒数后缀 R=nostart/stateX/finish）+自愈：startProcess 缺失补真、状态非 Running 切回；沿用 slim30 波次容错+标签跟随；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 77c9106ea146642a8b43f05ce6a8e9711306bc7fb8136bd125ddc98290376ee0；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
             "bundleId": "com.hortor.yqzd.local",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim31.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim30.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim31.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim31.ipa"
         },
         {
             "name": "晴空农场物语",
