@@ -20,13 +20,13 @@
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "本地版 build34 slim45（2026-12-17）：修存档不进活角色——authUser setValue 类型不符被 _b6 吞掉回落默认档；roleLogin 成功路径 setValue 后按真实 schema 强制覆写活实例(stage/hero/roleBase/attrLevel/guide/unlockModuleIds/energy)并落日志；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 302013497fdc32ebe8d5e2f32b9c17d5e946e4c27a618ce397e979fdd7652e04；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
+            "versionDescription": "本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。",
             "bundleId": "com.hortor.yqzd.local",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim45.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim45.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim45.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa"
         },
         {
             "name": "晴空农场物语",
