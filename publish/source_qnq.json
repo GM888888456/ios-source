@@ -3,17 +3,17 @@
     "sourceicon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
     "apps": [
         {
-            "name": "遗弃之地 1.0.7 A53 诊断版",
+            "name": "遗弃之地 1.0.7 A54 轻量版",
             "type": "4",
             "version": "1.0.16",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 e368e29e38f0ae279825080794513e5b0317652424c34123b7c7809e08ce7ed2；CFBundleVersion=68；BundleID com.hortor.yqzd.pvt。",
+            "versionDescription": "build60（遗弃之地 1.16 A45）：同 build59 对齐版二进制，版本号递增强制刷新下载缓存。未签名，需重签；与本地版共存。SHA-256 af9e91b8828bfaebb37ce118d3c8777d720141c5e39aedce6e9d2dc1eb170a97；CFBundleVersion=69；BundleID com.hortor.yqzd.pvt。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
-            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b68-bootdiag/yqzd_pvt_v1.0.7_b68_bootdiag.ipa",
+            "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b69-lean/yqzd_pvt_v1.0.7_b69_lean.ipa",
             "minIos": "13.0",
-            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b68-bootdiag/yqzd_pvt_v1.0.7_b68_bootdiag.ipa",
-            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b68-bootdiag/yqzd_pvt_v1.0.7_b68_bootdiag.ipa"
+            "githubProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b69-lean/yqzd_pvt_v1.0.7_b69_lean.ipa",
+            "ghProxyUrl": "https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.7-b69-lean/yqzd_pvt_v1.0.7_b69_lean.ipa"
         },
         {
             "name": "遗弃之地 本地版",
@@ -84,7 +84,7 @@
     "news": [
         {
             "title": "源更新",
-            "content": "遗弃之地 1.0.7 A53 诊断版 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
+            "content": "遗弃之地 1.0.7 A54 轻量版 1.0.16；遗弃之地 本地版 1.0.16；晴空农场物语 2.0.0；亡灵杀手：夏侯惇 3.3.0.5；DeepSeek Harness 0.2.0；AstrBot 控制台 0.1.0",
             "time": "2026-12-12"
         }
     ]
