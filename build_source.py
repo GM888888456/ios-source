@@ -45,19 +45,19 @@ APPS = [
         "build": "34",
         "bid": "com.hortor.yqzd.local",
         "icon": f"{PAGES_BASE}/icons/yqzd-icon-120.png",
-        "desc": ("遗弃之地 本地版（单机）build34 slim32：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
+        "desc": ("遗弃之地 本地版（单机）build34 slim33：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；"
                  "补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；"
                  "新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；"
                  "无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；"
-                 "sha256 adb91380449cf6241dad7b2dd5563165533d27e88ee5ad108cce4a450e31ba3c；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
-        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim32.ipa",
-        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim32.ipa",
+                 "sha256 1c262bf70e4b2bd3475562a5918aec7e848fc86142106be59e14216fa41878b1；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+        "ipa": "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim33.ipa",
+        "proxy": GH_PROXY + "https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim33.ipa",
         "size": "416MB",
-        "size_bytes": 435938279,
-        "changelog": ("本地版 build34 slim32（2026-12-17）：按大佬方案跳过新手教学——getNoviceState 恒 false，直接走非新手分支进主城（MainUI 链），绕开教学战状态机/波次/引导全链；沿用 slim31 门控自愈与全部容错；"
+        "size_bytes": 435938218,
+        "changelog": ("本地版 build34 slim33（2026-12-17）：主城全解锁——开关全真（initSwitches）、模块解锁/显示恒真、点击遮罩 1s 自愈；登录满级 999+遗弃券(10051)10万+限定阴契(400005-400012)各99；沿用 slim32 跳教学；"
                       "聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；"
                       "启动失败保留加载页并显示卡点；未签名包需重签安装；"
-                      "sha256 adb91380449cf6241dad7b2dd5563165533d27e88ee5ad108cce4a450e31ba3c；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
+                      "sha256 1c262bf70e4b2bd3475562a5918aec7e848fc86142106be59e14216fa41878b1；CFBundleVersion=34；BundleID com.hortor.yqzd.local。"),
         "author": "GM888888456",
         "category": "游戏",
         "min_os": "13.0",
