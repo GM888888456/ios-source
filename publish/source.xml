@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>appSize</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>81</string>
+			<string>1</string>
 			<key>buildVersion</key>
-			<string>81</string>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>fileSize</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>size</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>sizeText</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>update</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>updateDescription</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>version</key>
-			<string>1.0.16</string>
+			<string>0.1.78</string>
 			<key>versionName</key>
-			<string>1.0.16</string>
+			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>appSize</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>81</string>
+			<string>1</string>
 			<key>buildVersion</key>
-			<string>81</string>
+			<string>1</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>fileSize</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>size</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>sizeText</key>
-			<string>38MB</string>
+			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A66 入口修复</string>
+			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>update</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>updateDescription</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>version</key>
-			<string>1.0.16</string>
+			<string>0.1.78</string>
 			<key>versionName</key>
-			<string>1.0.16</string>
+			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
