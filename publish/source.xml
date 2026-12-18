@@ -8,17 +8,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>appSize</key>
 			<string>38MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>80</string>
+			<string>81</string>
 			<key>buildVersion</key>
-			<string>80</string>
+			<string>81</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -30,23 +30,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>fileSize</key>
 			<string>38MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -56,43 +56,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>38MB</string>
 			<key>sizeText</key>
 			<string>38MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>update</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -120,11 +120,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa</string>
 			<key>downloadUrl</key>
@@ -162,19 +162,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
 			<string>416MB</string>
 			<key>sizeText</key>
 			<string>416MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa</string>
 			<key>version</key>
@@ -182,7 +182,7 @@
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -551,17 +551,17 @@
 			<key>appIcon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>appName</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>appSize</key>
 			<string>38MB</string>
 			<key>appUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>author</key>
 			<string>GM888888456</string>
 			<key>build</key>
-			<string>80</string>
+			<string>81</string>
 			<key>buildVersion</key>
-			<string>80</string>
+			<string>81</string>
 			<key>bundleID</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>bundleId</key>
@@ -573,23 +573,23 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>desc</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>downloadUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>fileSize</key>
 			<string>38MB</string>
 			<key>ghProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>githubProxyUrl</key>
-			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://gh-proxy.com/https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>githubUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>icon</key>
 			<string>https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png</string>
 			<key>iconURL</key>
@@ -599,43 +599,43 @@
 			<key>identifier</key>
 			<string>com.hortor.yqzd.pvt</string>
 			<key>installUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>ipa</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>ipaUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>minOSVersion</key>
 			<string>13.0</string>
 			<key>minimumOSVersion</key>
 			<string>13.0</string>
 			<key>name</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>packageUrl</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>size</key>
 			<string>38MB</string>
 			<key>sizeText</key>
 			<string>38MB</string>
 			<key>summary</key>
-			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 1.0.16 A65（build80 · 私服版）：状态机自包含基类重写 + update(dt) 契约修正 + 看门狗 stall/状态迁移/JS 异常上报 /bootlog；沿用 internal 本地双保险、gamecaches 1.2 强清缓存、可达性/URL 重定向。账号密码登录私服；未签名，安装前需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
-			<string>遗弃之地 1.0.16 A65 启动诊断上报</string>
+			<string>遗弃之地 1.0.16 A66 入口修复</string>
 			<key>update</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>updateDescription</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 			<key>url</key>
-			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b80-bootlog/yqzd_pvt_v1.0.16_b80_bootlog.ipa</string>
+			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v1.0.16-b81-fix/yqzd_pvt_v1.0.16_b81_fix.ipa</string>
 			<key>version</key>
 			<string>1.0.16</string>
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 e5a4990958129282e47e3030feec441a3216870d62904c81ecedd9fecc3c9b24；CFBundleVersion=80；BundleID com.hortor.yqzd.pvt。</string>
+			<string>build80（遗弃之地 1.0.16 A65）：状态机重写 + bootlog 诊断上报。未签名，需重签；与本地版共存。SHA-256 bfdf26607fc34623cb24238553d781b4085c402cf0fefda5872c1f3c24d9bc70；CFBundleVersion=81；BundleID com.hortor.yqzd.pvt。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -663,11 +663,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>desc</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>description</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa</string>
 			<key>downloadUrl</key>
@@ -705,19 +705,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>size</key>
 			<string>416MB</string>
 			<key>sizeText</key>
 			<string>416MB</string>
 			<key>summary</key>
-			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>遗弃之地 本地版（单机）build34 slim46：资源本地化+删登录+删网络+聊天框本地 GM（/gold /diamond /ticket /wudi /energy /item /level /maxlevel /all /who /help）；补回 audio/pet_dynamic_res/res_movie_clip 及首屏引用纹理/字体/动画分块；新手关 fighter 补 base；加载页保留到真正进游戏，启动失败显示卡点；新手关 10101 直接开局（绕过卡死的转盘引导 10015，引导动作异常自动跳过）；无服务器无登录直接进游戏；与私服版（com.hortor.yqzd.pvt）共存；未签名包，安装前需重签；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>title</key>
 			<string>遗弃之地 本地版</string>
 			<key>update</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>updateDescription</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/local-v1.0.16-b34-slim8-test/yqzd_local_v1.0.16_b34_slim46.ipa</string>
 			<key>version</key>
@@ -725,7 +725,7 @@
 			<key>versionName</key>
 			<string>1.0.16</string>
 			<key>whatsNew</key>
-			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=34；BundleID com.hortor.yqzd.local。</string>
+			<string>本地版 build34 slim46（2026-12-18）：覆写改三处保险——setValue 前/后/_b6 catch 内各调 __olApplyRole，setValue 抛异常也必写入真实存档；落日志 [ol] role apply ok；含清理器复查；聊天框 GM 增加 /exp 经验指令；沿用引导全局跳过+转盘直接开局+删网络依赖+补依赖资源+fighter.base 修复；启动失败保留加载页并显示卡点；未签名包需重签安装；sha256 0ab7d501b8026de5c835d4d555c97b1c36a8e3eaa80751eede9ccb94a226e2f5；CFBundleVersion=81；BundleID com.hortor.yqzd.local。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
