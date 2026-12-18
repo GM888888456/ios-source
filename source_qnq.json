@@ -7,7 +7,7 @@
             "type": "4",
             "version": "0.1.78",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。",
+            "versionDescription": "build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa",

@@ -30,11 +30,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>desc</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>downloadUrl</key>
@@ -72,19 +72,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>size</key>
 			<string>37MB</string>
 			<key>sizeText</key>
 			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
 			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>update</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>updateDescription</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>version</key>
@@ -92,7 +92,7 @@
 			<key>versionName</key>
 			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -573,11 +573,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>desc</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>downloadUrl</key>
@@ -615,19 +615,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>size</key>
 			<string>37MB</string>
 			<key>sizeText</key>
 			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B01 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级内置 settings、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）、引擎启动/Bundle 下载/首场景/登录 UI 可见性诊断；账号密码登录私服；未签名，安装前需重签；版本计数重置为 B01，覆盖安装请先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1；CFBundleVersion=1；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
 			<string>遗弃之地 0.1.78 B01 启动链路修复</string>
 			<key>update</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>updateDescription</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b01/yqzd_pvt_v0.1.78_b01.ipa</string>
 			<key>version</key>
@@ -635,7 +635,7 @@
 			<key>versionName</key>
 			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 35883121f95cbac311ffa79457ce7570a47e65cd7e6e2fff16d23efd1f30e854。</string>
+			<string>build B01（0.1.78）：启动链路诊断与超时保护；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 53ede7317da69d525c3d8d74d805f091701d1df4276e1ae58bdd9d4b75421ce1。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
