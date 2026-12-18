@@ -30,11 +30,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>desc</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b02/yqzd_pvt_v0.1.78_b02.ipa</string>
 			<key>downloadUrl</key>
@@ -72,19 +72,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>size</key>
 			<string>37MB</string>
 			<key>sizeText</key>
 			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
 			<string>遗弃之地 0.1.78 B02 启动链路修复</string>
 			<key>update</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>updateDescription</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b02/yqzd_pvt_v0.1.78_b02.ipa</string>
 			<key>version</key>
@@ -92,7 +92,7 @@
 			<key>versionName</key>
 			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>
@@ -573,11 +573,11 @@
 			<key>category</key>
 			<string>游戏</string>
 			<key>changelog</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>desc</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>description</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>downloadURL</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b02/yqzd_pvt_v0.1.78_b02.ipa</string>
 			<key>downloadUrl</key>
@@ -615,19 +615,19 @@
 			<key>publisher</key>
 			<string>GM888888456</string>
 			<key>releaseNotes</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>size</key>
 			<string>37MB</string>
 			<key>sizeText</key>
 			<string>37MB</string>
 			<key>summary</key>
-			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
+			<string>遗弃之地 0.1.78（B02 · 私服版 · 新工程计数）：启动链路专项修复——全链路 BootDiagnostics 阶段日志(/bootlog 设备关联)、Manifest 8s 超时+HTTP 状态校验+每 CDN 2 次重试+安全降级、HSDK 原生桥接 10s/20s 超时保护与回调队列清理（不静默放行）；B02 新增 jsb-adapter 下载链诊断（BUNDLE_DL_CONFIG/SCRIPT、ASSET_SCRIPT/ASSET_DL、DL_ORPHAN）与加固：缓存文件存在性校验、require 失败自动清缓存重试、同 URL 回调链式合并、缓存版本 1.4 强清、BOOT_STALL 15/30/45s 看门狗；服务端 keepAliveTimeout 65s。账号密码登录私服；未签名，安装前需重签；版本计数 B02，覆盖安装请先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b；CFBundleVersion=2；BundleID com.hortor.yqzd.pvt。</string>
 			<key>title</key>
 			<string>遗弃之地 0.1.78 B02 启动链路修复</string>
 			<key>update</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>updateDescription</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 			<key>url</key>
 			<string>https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b02/yqzd_pvt_v0.1.78_b02.ipa</string>
 			<key>version</key>
@@ -635,7 +635,7 @@
 			<key>versionName</key>
 			<string>0.1.78</string>
 			<key>whatsNew</key>
-			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。</string>
+			<string>build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。</string>
 		</dict>
 		<dict>
 			<key>appIcon</key>

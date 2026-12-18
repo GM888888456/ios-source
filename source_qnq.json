@@ -7,7 +7,7 @@
             "type": "4",
             "version": "0.1.78",
             "versionDate": "2026-12-12T21:00:00+08:00",
-            "versionDescription": "build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 10ee5ff7a1d77ee83aef9996c57bafdd068138aa8bce4d72f11f5dd89eab0c88。",
+            "versionDescription": "build B02（0.1.78）：jsb-adapter 下载链全阶段诊断与缓存/回调加固、BOOT_STALL 看门狗、detail JSON 序列化；/bootlog 全阶段上报（Manifest/HSDK/Bundle/场景/登录 UI）；未签名需重签；覆盖安装先删除旧版。SHA-256 5b995f0f083d8330e276258e58598608ef7fa74c54ae525c3058fff42df4957b。",
             "bundleId": "com.hortor.yqzd.pvt",
             "icon": "https://gm888888456.github.io/ios-source/icons/yqzd-icon-120.png",
             "downUrl": "https://github.com/GM888888456/AbandonedLand/releases/download/pvt-v0.1.78-b02/yqzd_pvt_v0.1.78_b02.ipa",
